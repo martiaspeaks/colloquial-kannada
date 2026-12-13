@@ -1,0 +1,115 @@
+formal	spoken	level	kind	note
+ನನಗೆ	ನಂಗೆ	neutral	word
+ನಿನಗೆ	ನಿಂಗೆ	neutral	word
+ನಮಗೆ	ನಮಿಗೆ	neutral	word	becomes ನಮಿಗ್ before another word
+ನಿಮಗೆ	ನಿಮಿಗೆ	neutral	word	becomes ನಿಮಿಗ್ before another word (ನಿಮಿಗ್ ಕಾಲ್ ಮಾಡ್ತೀನಿ)
+ಅವನು	ಅವ್ನು	neutral	word
+ಅವಳು	ಅವ್ಳು	neutral	word
+ಅವರು	ಅವ್ರು	neutral	word
+ಇವನು	ಇವ್ನು	neutral	word
+ಇವಳು	ಇವ್ಳು	neutral	word
+ಇವರು	ಇವ್ರು	neutral	word
+ಅವನಿಗೆ	ಅವ್ನಿಗೆ	neutral	word
+ಅವಳಿಗೆ	ಅವ್ಳಿಗೆ	neutral	word
+ಅವರಿಗೆ	ಅವ್ರಿಗೆ	neutral	word
+ಇವರಿಗೆ	ಇವ್ರಿಗೆ	neutral	word
+ಅವನ	ಅವ್ನ	neutral	word
+ಅವಳ	ಅವ್ಳ	neutral	word
+ಅವರ	ಅವ್ರ	neutral	word
+ಅವನನ್ನು	ಅವ್ನನ್ನ	neutral	word
+ಅವಳನ್ನು	ಅವ್ಳನ್ನ	neutral	word
+ಅವರನ್ನು	ಅವ್ರನ್ನ	neutral	word
+ನನ್ನನ್ನು	ನನ್ನ	neutral	word
+ನಿನ್ನನ್ನು	ನಿನ್ನ	neutral	word
+ಏನನ್ನು	ಏನ್	neutral	word
+ಎಲ್ಲರೂ	ಎಲ್ರೂ	neutral	word
+ಎಲ್ಲವೂ	ಎಲ್ಲಾ	neutral	word
+ಯಾವುದು	ಯಾವ್ದು	neutral	word
+ಯಾವುದೇ	ಯಾವ್ದೇ	neutral	word
+ಏಕೆ	ಯಾಕೆ	neutral	word
+ಏಕೆಂದರೆ	ಯಾಕಂದ್ರೆ	neutral	word
+ಆದ್ದರಿಂದ	ಅದಕ್ಕೆ	neutral	word
+ಹಾಗಾಗಿ	ಅದಕ್ಕೆ	neutral	word
+ಎಂದು	ಅಂತ	neutral	word	quotative "that / as"
+ಎಂದರೆ	ಅಂದ್ರೆ	neutral	word
+ಎನ್ನುವ	ಅನ್ನೋ	neutral	word
+ಎಂಬ	ಅನ್ನೋ	neutral	word
+ಎಂದನು	ಅಂದ	neutral	word
+ಎಂದರು	ಅಂದ್ರು	neutral	word
+ಅಲ್ಲವೇ	ಅಲ್ವಾ	neutral	word
+ಅಲ್ಲವೆ	ಅಲ್ವಾ	neutral	word
+ಹೌದೇ	ಹೌದಾ	neutral	word
+ನಿಮ್ಗೆ	ನಿಮಿಗೆ	neutral	word	older spelling in this skill; ನಿಮಿಗ್ is how it is said
+ನಮ್ಗೆ	ನಮಿಗೆ	neutral	word	
+ಇಂದು	ಇವತ್ತು	neutral	word
+ಇಂದೇ	ಇವತ್ತೇ	neutral	word
+ಈಗಲೇ	ಈಗ್ಲೇ	neutral	word
+ಈಗಲೂ	ಈಗ್ಲೂ	neutral	word
+ಬೇಗನೆ	ಬೇಗ	neutral	word
+ನಿಧಾನವಾಗಿ	ನಿಧಾನಕ್ಕೆ	neutral	word
+ಬಹಳ	ತುಂಬಾ	neutral	word
+ಅತ್ಯಂತ	ತುಂಬಾ	neutral	word
+ತಿಳಿದಿದೆ	ಗೊತ್ತು	neutral	word
+ತಿಳಿದಿಲ್ಲ	ಗೊತ್ತಿಲ್ಲ	neutral	word
+ತಿಳಿಯಿತು	ಗೊತ್ತಾಯ್ತು	neutral	word
+ತಿಳಿಸಿ	ಹೇಳಿ	neutral	word	"inform me" → "tell me"
+ಪರವಾಗಿಲ್ಲ	ಪರ್ವಾಗಿಲ್ಲ	neutral	word
+ಇಲ್ಲದಿದ್ದರೆ	ಇಲ್ಲಾಂದ್ರೆ	neutral	word
+ಹಾಗೆಯೇ	ಹಾಗೇ	neutral	word
+ಹೀಗೆಯೇ	ಹೀಗೇ	neutral	word
+ಜೊತೆಯಲ್ಲಿ	ಜೊತೆ	neutral	word
+ಒಟ್ಟಿಗೆ	ಜೊತೆಗೆ	neutral	word
+ನಂತರ	ಆಮೇಲೆ	neutral	word	standalone "afterwards"; ದ ನಂತರ is handled by a rule
+ಬಳಿಕ	ಆಮೇಲೆ	neutral	word
+ಕುಳಿತುಕೊ	ಕೂತ್ಕೊ	neutral	prefix
+ತೆಗೆದುಕೊ	ತಗೊ	neutral	prefix
+ಕರೆದುಕೊ	ಕರ್ಕೊ	neutral	prefix
+ಕಳುಹಿಸ	ಕಳಿಸ	neutral	prefix
+ಪ್ರಾರಂಭಿಸ	ಶುರು ಮಾಡ	neutral	prefix	ಪ್ರಾರಂಭಿಸುತ್ತೇವೆ → ಶುರು ಮಾಡ್ತೀವಿ
+ಪ್ರಾರಂಭವಾಗ	ಶುರುವಾಗ	neutral	prefix
+ಸಾಧ್ಯವಿಲ್ಲ	ಆಗಲ್ಲ	neutral	word	usually needs restructuring: ನಂಗೆ X ಮಾಡಕ್ ಆಗಲ್ಲ
+ಸಾಧ್ಯವಿದೆ	ಆಗುತ್ತೆ	neutral	word
+ಚಿಂತಿಸಬೇಡಿ	ಟೆನ್ಷನ್ ತಗೋಬೇಡಿ	mix	word
+ಚಿಂತೆ ಮಾಡಬೇಡಿ	ಟೆನ್ಷನ್ ತಗೋಬೇಡಿ	mix	phrase
+ನನ್ನ	ನನ್	casual	preword	only before a noun: ನನ್ ಹೆಸರು. Review output.
+ನಿಮ್ಮ	ನಿಮ್	casual	preword	only before a noun: ನಿಮ್ ಆರ್ಡರ್. Review output.
+ಏನು	ಏನ್	casual	preword	before a verb: ಏನ್ ಮಾಡ್ತಿದೀರಾ. Keep ಏನು at sentence end.
+ಮತ್ತು	ಮತ್ತೆ	casual	word	often better dropped: ನಾನೂ ಅವ್ನೂ
+ಸುಮ್ಮನೆ	ಸುಮ್ನೆ	casual	word
+ಒಂದು ನಿಮಿಷ	ಒಂದ್ ನಿಮಿಷ	casual	phrase
+ಹಣ	ದುಡ್ಡು	casual	word
+ತೊಂದರೆ ಇಲ್ಲ	ಪರ್ವಾಗಿಲ್ಲ	casual	phrase
+ಸಮಯ	ಟೈಮ್	mix	word
+ದೂರವಾಣಿ	ಫೋನ್	mix	word
+ಕರೆ ಮಾಡ	ಕಾಲ್ ಮಾಡ	mix	prefix	ಕರೆ ಮಾಡುತ್ತೇನೆ → ಕಾಲ್ ಮಾಡ್ತೀನಿ
+ಕರೆ	ಕಾಲ್	mix	word
+ಸಮಸ್ಯೆ	ಪ್ರಾಬ್ಲಮ್	mix	word
+ವಿಳಾಸ	ಅಡ್ರೆಸ್	mix	word
+ಖಾತೆ	ಅಕೌಂಟ್	mix	word
+ಪಾವತಿ	ಪೇಮೆಂಟ್	mix	word
+ಸಂಖ್ಯೆ	ನಂಬರ್	mix	word
+ಕಚೇರಿ	ಆಫೀಸ್	mix	word
+ಶಾಲೆ	ಸ್ಕೂಲ್	mix	word
+ಶಾಲೆಗೆ	ಸ್ಕೂಲ್ಗೆ	mix	word
+ವೈದ್ಯರು	ಡಾಕ್ಟ್ರು	mix	word
+ವಿದ್ಯುತ್	ಕರೆಂಟ್	mix	word
+ವಾಹನ	ಗಾಡಿ	casual	word
+ಮಾಹಿತಿ	ಡೀಟೇಲ್ಸ್	mix	word
+ಧನ್ಯವಾದಗಳು	ಥ್ಯಾಂಕ್ಸ್	mix	word
+ಧನ್ಯವಾದ	ಥ್ಯಾಂಕ್ಸ್	mix	word
+ಕ್ಷಮಿಸಿ	ಸಾರಿ	mix	word
+ದಯವಿಟ್ಟು	ಪ್ಲೀಸ್	mix	word	ದಯವಿಟ್ಟು is still fine in polite service speech
+ಸಹಾಯ ಮಾಡ	ಹೆಲ್ಪ್ ಮಾಡ	mix	prefix
+ಪ್ರಯತ್ನಿಸ	ಟ್ರೈ ಮಾಡ	mix	prefix	ಪ್ರಯತ್ನಿಸುತ್ತೇನೆ → ಟ್ರೈ ಮಾಡ್ತೀನಿ
+ಉಪಯೋಗಿಸ	ಯೂಸ್ ಮಾಡ	mix	prefix
+ಖಚಿತಪಡಿಸ	ಕನ್ಫರ್ಮ್ ಮಾಡ	mix	prefix
+ರದ್ದುಗೊಳಿಸ	ಕ್ಯಾನ್ಸಲ್ ಮಾಡ	mix	prefix
+ನಿರೀಕ್ಷಿಸ	ವೇಟ್ ಮಾಡ	mix	prefix
+ತಡವಾಗಿ	ಲೇಟ್ ಆಗಿ	mix	word
+ತಡವಾಯಿತು	ಲೇಟ್ ಆಯ್ತು	mix	word
+ಖಂಡಿತವಾಗಿ	ಪಕ್ಕಾ	casual	word
+ಏನನ್ನೂ	ಏನೂ	neutral	word	
+ಯಾರನ್ನೂ	ಯಾರ್ನೂ	casual	word	
+ಸಂದೇಶ	ಮೆಸೇಜ್	mix	word	
+ತಂಡವು	ಟೀಮ್	mix	word	
+ತಂಡ	ಟೀಮ್	mix	word	

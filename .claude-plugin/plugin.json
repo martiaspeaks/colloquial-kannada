@@ -1,0 +1,21 @@
+{
+  "name": "colloquial-kannada",
+  "description": "Write, convert and check spoken, conversational Kannada instead of bookish written Kannada. For voice agents, TTS scripts, dubbing, reels, Kanglish chat and cleaning Kannada STT transcripts.",
+  "version": "0.1.0",
+  "author": {
+    "name": "martiaspeaks"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/martiaspeaks/colloquial-kannada",
+  "homepage": "https://github.com/martiaspeaks/colloquial-kannada",
+  "keywords": [
+    "kannada",
+    "colloquial",
+    "spoken",
+    "tts",
+    "stt",
+    "voice-agent",
+    "kanglish",
+    "indic"
+  ]
+}

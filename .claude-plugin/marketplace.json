@@ -1,0 +1,14 @@
+{
+  "name": "colloquial-kannada",
+  "description": "Spoken (colloquial) Kannada skill for Claude",
+  "owner": {
+    "name": "martiaspeaks"
+  },
+  "plugins": [
+    {
+      "name": "colloquial-kannada",
+      "source": "./",
+      "description": "Write, convert and check spoken, conversational Kannada instead of bookish written Kannada. For voice agents, TTS scripts, dubbing, reels, Kanglish chat and cleaning Kannada STT transcripts."
+    }
+  ]
+}
