@@ -25,7 +25,13 @@ Then run:
 python3 skills/colloquial-kannada/scripts/kn_colloquial.py test
 ```
 
-All cases must pass. If your change breaks an existing case, say why in the PR: maybe the old case was wrong.
+Then rebuild the script-free copy for the Claude directory:
+
+```bash
+python3 tools/build_directory.py
+```
+
+All cases must pass, and CI fails if `directory/` is out of date. If the build stops with "expected 1 match", you edited a passage that the directory copy rewrites: update the matching entry in `tools/build_directory.py`. If your change breaks an existing case, say why in the PR: maybe the old case was wrong.
 
 If a correction changes the default register, also update the tables in `SKILL.md` and `references/morphology.md` and the examples in `references/agent-prompt.md` so the docs and the script agree.
 

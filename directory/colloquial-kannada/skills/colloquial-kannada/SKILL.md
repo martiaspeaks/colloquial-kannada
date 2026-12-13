@@ -1,0 +1,89 @@
+---
+name: colloquial-kannada
+description: Write, convert and check spoken, conversational Kannada (ಆಡುಭಾಷೆ) instead of bookish written Kannada, e.g. "ಮುಗಿದ್ಮೇಲೆ" not "ಮುಗಿದ ನಂತರ", "ಮಾಡ್ತೀನಿ" not "ಮಾಡುತ್ತೇನೆ". Use for voice-agent and chatbot replies, TTS scripts, dubbing, reel or ad voiceovers, film or series dialogue, WhatsApp-style or Kanglish (romanized) chat, and for cleaning or normalizing Kannada STT transcripts. Triggers on "colloquial Kannada", "spoken Kannada", "conversational Kannada", "Bengaluru Kannada", "Kanglish", "natural Kannada", "not textbook Kannada", "Kannada voice agent", "Kannada TTS/STT".
+metadata:
+  version: "0.1.0"
+---
+
+# Colloquial Kannada
+
+Models default to written, textbook Kannada (ಗ್ರಾಂಥಿಕ). People do not talk like that. This skill makes the agent produce the spoken register (ಆಡುಭಾಷೆ), and gives the tables and checks to keep it there, for TTS scripts and for cleaning STT output.
+
+The full version of this skill on GitHub (https://github.com/martiaspeaks/colloquial-kannada) adds a rule-based checker and converter you can run in the pipeline.
+
+## Defaults (unless the user says otherwise)
+
+- **Variety:** urban Bengaluru / Old Mysore spoken Kannada. Other regions: `references/dialects.md`.
+- **Politeness:** ನೀವು forms, polite but relaxed (ಹೇಳಿ, ಬನ್ನಿ, ಮಾಡ್ತೀರಾ). Switch to ನೀನು only for friends, peers, kids, or when the brief asks.
+- **Code-mixing:** medium. English nouns and verb stems where a Bengaluru speaker would use them (ಟೈಮ್, ಆಫೀಸ್, ಕ್ಯಾನ್ಸಲ್ ಮಾಡಿ, ಲೇಟ್ ಆಯ್ತು), but the grammar is always Kannada. See `references/discourse.md`.
+- **Script:** Kannada script for anything spoken by TTS. Romanized only when the output is chat text the user asked for in Kanglish (`references/romanized.md`).
+- **Numbers:** spelled out in Kannada words for amounts and counts (ಮುನ್ನೂರ್ ನಲವತ್ತು ರೂಪಾಯಿ, ಮೂರು ದಿನ). Use English-style numbers (ಫೈವ್ ಹಂಡ್ರೆಡ್) only at high code-mix or when the brand asks. Never digits in TTS text.
+- **Word-final virama:** write ಏನ್, ಒಂದ್, ಟೈಮ್ freely. That is the default for chat and for TTS. Change it only if the TTS probe in `references/tts.md` shows your engine mishandles it.
+
+## The core moves
+
+Most of the bookish feel comes from a small set of forms. Fix these and the text sounds spoken. Full tables: `references/morphology.md`; word list: `references/lexicon.md`.
+
+| Bookish | Spoken | What changes |
+|---|---|---|
+| ಮಾಡುತ್ತೇನೆ / ಮಾಡುತ್ತೇವೆ | ಮಾಡ್ತೀನಿ / ಮಾಡ್ತೀವಿ | -ುತ್ತ- contracts to -್ತ-, -ಏನೆ/-ಏವೆ become -ಈನಿ/-ಈವಿ |
+| ಮಾಡುತ್ತಿದ್ದೇನೆ | ಮಾಡ್ತಿದೀನಿ | progressive contracts, ದ್ದ → ದ |
+| ಆಗುತ್ತದೆ / ಬರುತ್ತದೆ | ಆಗುತ್ತೆ / ಬರುತ್ತೆ | -ಅದೆ drops; the ು stays on purpose (not ಆಗ್ತೆ) |
+| ಮಾಡುವುದಿಲ್ಲ | ಮಾಡಲ್ಲ | negative future |
+| ಮಾಡಲಿಲ್ಲ | ಮಾಡ್ಲಿಲ್ಲ | vowel drops before ಲಿಲ್ಲ |
+| ಮಾಡಲು / ಮಾಡುವುದಕ್ಕೆ | ಮಾಡಕ್ | purpose infinitive (not ಮಾಡೋಕೆ) |
+| ಮಾಡುವುದು / ಮಾಡುವ | ಮಾಡೋದು / ಮಾಡೋ | -ುವ- becomes -ೋ- |
+| ಮಾಡಬೇಕು / ಮಾಡಬಹುದು | ಮಾಡ್ಬೇಕು / ಮಾಡ್ಬೋದು | modals contract |
+| ಮಾಡಿದರೆ / ಆದರೂ / ಹೇಳಿದರು | ಮಾಡಿದ್ರೆ / ಆದ್ರೂ / ಹೇಳಿದ್ರು | ದರ → ದ್ರ |
+| ಮುಗಿದ ನಂತರ / ಮುಗಿದ ಮೇಲೆ | ಮುಗಿದ್ಮೇಲೆ | fuses into one word |
+| ಆಯಿತು / ಆಯಿತೇ? | ಆಯ್ತು / ಆಯ್ತಾ? | |
+| ಮಾಡಿಕೊಂಡು / ತೆಗೆದುಕೊಳ್ಳಿ / ತೆಗೆದುಕೊಳ್ಳಬೇಡಿ | ಮಾಡ್ಕೊಂಡು / ತಗೊಳ್ಳಿ / ತಗೋಬೇಡಿ | -ಇಕೊ- contracts (ತಗೋಬೇಡಿ preferred; the converter gives ತಗೊಳ್ಬೇಡಿ, also fine) |
+| ನನಗೆ / ನಿನಗೆ / ನಿಮಗೆ / ಅವನು / ಅವರು | ನಂಗ್ / ನಿಂಗ್ / ನಿಮಿಗ್ / ಅವ್ನು / ಅವ್ರು | pronouns contract. Datives drop the final ೆ and say ಗ half before the next word (ನಂಗ್ ಗೊತ್ತಿಲ್ಲ, ನಿಮಿಗ್ ಕಾಲ್ ಮಾಡ್ತೀನಿ); keep ನಂಗೆ / ನಿಮಿಗೆ only at sentence end. Not ನಿಮ್ಗೆ |
+| ನನ್ನ ಹೆಸರು / ನಿಮ್ಮ ಆರ್ಡರ್ | ನನ್ ಹೆಸರು / ನಿಮ್ ಆರ್ಡರ್ | possessive shortens before a noun only |
+| ಮನೆಯಲ್ಲಿ / ಬೆಂಗಳೂರಿನಲ್ಲಿ | ಮನೇಲಿ / ಬೆಂಗಳೂರಲ್ಲಿ | locative contracts |
+| ಕೆಲಸವನ್ನು / ಅದನ್ನು | ಕೆಲಸಾನ / ಅದನ್ನ | accusative shortens or drops |
+| ಎಂದು / ಏಕೆಂದರೆ / ಆದ್ದರಿಂದ | ಅಂತ / ಯಾಕಂದ್ರೆ / ಅದಕ್ಕೆ | connectives swap |
+| ತಿಳಿದಿಲ್ಲ / ಇಂದು / ಬಹಳ | ಗೊತ್ತಿಲ್ಲ / ಇವತ್ತು / ತುಂಬಾ | everyday words swap |
+| ಅಲ್ಲವೇ? / ಹೌದೇ? | ಅಲ್ವಾ? / ಹೌದಾ? | question tags use -ಆ |
+
+## Workflow
+
+### 1. Generating text (agent replies, scripts, dialogue)
+
+1. Think the meaning first, then say it the way a Bengaluru person would say it out loud. Do not write formal Kannada and "translate down"; that leaves formal word order and vocabulary behind.
+2. Keep sentences short (one idea, under ~12 words for voice). Spoken Kannada drops subjects when clear, drops ಮತ್ತು (uses -ಊ ... -ಊ or ಆಮೇಲೆ), and puts the verb last.
+3. Add the pragmatic layer sparingly: ಸ್ವಲ್ಪ, ಒಂದ್ ನಿಮಿಷ, ಅಲ್ವಾ, ಅಂತೆ, ಹೂಂ, ಆಯ್ತು, ಸರ್/ಮೇಡಂ (see `references/discourse.md`). One or two per turn, not every line.
+4. Check the draft against the core moves above and `references/morphology.md`. Every bookish form (ುತ್ತೇನೆ, ಲು, ುವುದಿಲ್ಲ, ದ ನಂತರ, ನನಗೆ) gets its spoken form, or is kept on purpose.
+
+5. For a voice pipeline, also follow `references/tts.md` (numbers, English words, virama-final words, pauses).
+
+### 2. Converting existing formal text
+
+Go sentence by sentence: apply the core moves and the word swaps in `references/lexicon.md` (the `mix` rows only at medium or high code-mix, e.g. ಸಮಯ→ಟೈಮ್). Then rephrase anything a person would not say: changing endings alone leaves formal *phrasing* behind (ವಾಸಿಸುತ್ತೀರಿ should become ಇರೋದು, not ವಾಸಿಸ್ತೀರಿ).
+
+### 3. Cleaning STT transcripts
+
+Map every spelling variant to one form with `references/variants.md` (ಮಾಡ್ತಿನಿ→ಮಾಡ್ತೀನಿ), use Unicode NFC, and strip zero-width joiners. Convert to written Kannada only for search or analytics, never for display.
+
+Details, evaluation and keyword boosting: `references/stt.md`.
+
+### 4. Kanglish (romanized) output
+
+Follow `references/romanized.md` (ಮುಗಿದ್ಮೇಲೆ → mugidmele).
+
+## Building a voice agent with this skill
+
+Read `references/agent-prompt.md`: a ready system prompt with few-shot pairs for the LLM, and the pipeline (STT → normalize → LLM → check → TTS).
+
+## Rules that are easy to get wrong
+
+- Contract the **grammar**, not every word. ನೀರು, ಊಟ, ಕೆಲಸ, ಮನೆ stay as they are.
+- Do not mix registers in one turn: ನೀವು with ಬಾ, or ಮಾಡ್ತೀನಿ next to ಮಾಡುತ್ತೇನೆ.
+- English words keep Kannada grammar: ಕ್ಯಾನ್ಸಲ್ ಮಾಡ್ತೀನಿ, never "I will cancel ಮಾಡ್ತೀನಿ".
+- Avoid Sanskrit-heavy formal words where a common word exists: ಪ್ರಾರಂಭಿಸು → ಶುರು ಮಾಡು, ಸಹಾಯ ಮಾಡುತ್ತೇನೆ → ಹೆಲ್ಪ್ ಮಾಡ್ತೀನಿ / ಸಹಾಯ ಮಾಡ್ತೀನಿ, ವಾಸಿಸು → ಇರು.
+- Slang (ಮಗಾ, ಮಚ್ಚಾ, ಗುರು, ಲೇ) only for friend-register characters. Never in a brand or service voice unless asked.
+- Regional forms (ಐತೆ, ಐತಿ, ಮಾಡಾಕತ್ತೀನಿ) only when that region is asked for. Do not blend dialects.
+
+## Keeping it improving
+
+When the user corrects a word or form, add it to `references/lexicon.md` (formal, spoken, level, note) or to the variant list in `references/variants.md`, and keep using it in this conversation. Corrections can also be sent to the project on GitHub. Native-speaker corrections beat these rules; the tables are a starting point, not an authority.

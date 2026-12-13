@@ -9,3 +9,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: python3 skills/colloquial-kannada/scripts/kn_colloquial.py test
+      - run: python3 tools/build_directory.py --check

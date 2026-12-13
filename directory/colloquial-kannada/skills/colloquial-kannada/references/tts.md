@@ -1,0 +1,75 @@
+# Writing colloquial Kannada for TTS
+
+A TTS engine reads exactly what you write. If the text says ಮಾಡುತ್ತೇನೆ, it says ಮಾಡುತ್ತೇನೆ. So the colloquial form must be in the text itself, spelled the way it is said. These rules are engine-agnostic; verify each on your engine with the probe set below before trusting it.
+
+## 1. Spelling
+
+- Use Kannada script, NFC normalized, no zero-width joiners (run `normalize` on the final text).
+- Write contracted forms with the virama (್): ಮಾಡ್ತೀನಿ, ಮುಗಿದ್ಮೇಲೆ, ಹೋಗ್ಬೇಕು.
+- **Virama at word end** (ಏನ್, ಒಂದ್, ಟೈಮ್, ಸಖತ್) is where engines differ most: some say it cleanly, some add a vowel ("ಏನು", "ಟೈಮು"), some stall. If your engine adds a vowel:
+  - for Kannada words, join to the next word (ಏನ್ಮಾಡ್ತಿದೀರಾ) or write the full form (ಏನು) and accept the slightly fuller sound;
+  - for English words, ending with -ಉ is authentic Kannada pronunciation anyway (ಟೈಮು, ಫೋನು), so it is acceptable for a casual voice.
+- English words: write them in Kannada script (ಆಫೀಸ್, ಕ್ಯಾನ್ಸಲ್) for one consistent Kannada accent. Write them in Latin only if the engine switches to a natural English accent mid-sentence and you want that. Test both.
+- Avoid abbreviations and symbols: write ರೂಪಾಯಿ not ₹, ಡಾಕ್ಟರ್ not ಡಾ., ಕಿಲೋಮೀಟರ್ not ಕಿ.ಮೀ.
+
+## 2. Numbers, dates, times
+
+Spell them out the way the persona would say them. Never leave digits for the engine to expand: it will choose formal Kannada number words, or English, unpredictably.
+
+| Context | Kannada-style | English-style (common in Bengaluru) |
+|---|---|---|
+| Price ₹500 | ಐನೂರು ರೂಪಾಯಿ | ಫೈವ್ ಹಂಡ್ರೆಡ್ ರುಪೀಸ್ |
+| Time 10:30 | ಹತ್ತೂವರೆ | ಟೆನ್ ಥರ್ಟಿ |
+| Date 5 Dec | ಡಿಸೆಂಬರ್ ಐದು | ಡಿಸೆಂಬರ್ ಫಿಫ್ತ್ |
+| Phone number | digit by digit, grouped (ಒಂಬತ್ತು ಎಂಟು ಏಳು, ...) | (nine eight seven ...) in Kannada script |
+| OTP / codes | digit by digit with a comma between groups | same |
+| Counts | ಎರಡು ದಿನ, ಮೂರು ಜನ | rarely English |
+
+Pick one style per product and write it into the agent prompt.
+
+## 3. Prosody through punctuation
+
+- One idea per sentence, under ~12 words. Long Kannada sentences with chained participles (ಮಾಡಿ, ಹೋಗಿ, ತಗೊಂಡು, ...) make engines run out of breath and flatten intonation.
+- Comma = short pause; full stop = falling end; `?` = rising; `...` = trailing / hesitation (use sparingly).
+- Yes/no questions need the -ಆ ending AND a `?`: ಊಟ ಆಯ್ತಾ?
+- Put the address term at the end for warmth: ಆಯ್ತು ಸರ್. ಹೇಳಿ ಮೇಡಂ.
+- Avoid brackets, slashes, bullet points and emoji in TTS text.
+
+## 4. Pronunciation fixes
+
+When the engine mispronounces a specific word (brand names, place names, a contracted form it keeps "correcting"):
+1. Try a respelling first (ಬೆಂಗ್ಳೂರು vs ಬೆಂಗಳೂರು, ಸಖತ್ vs ಸಖತ್ತು).
+2. If the engine supports a pronunciation dictionary or alias list (ElevenLabs has pronunciation dictionaries, for example), add the word there so every script gets the fix.
+3. Record the fix in `lexicon.md` or a project note so the agent writes it that way next time.
+
+## 5. Probe set
+
+Run these through any new engine or voice before production and listen for: added vowels after ್, formal re-expansion, stress on the wrong syllable, English words in the wrong accent.
+
+```
+ಹಾಂ, ಹೇಳಿ ಸರ್. ಏನ್ ಹೆಲ್ಪ್ ಬೇಕು?
+ಕೆಲಸ ಮುಗಿದ್ಮೇಲೆ ನಿಮಿಗ್ ಕಾಲ್ ಮಾಡ್ತೀನಿ.
+ನಂಗ್ ಗೊತ್ತಿಲ್ಲ, ಒಂದ್ ನಿಮಿಷ ಚೆಕ್ ಮಾಡ್ತೀನಿ.
+ನಿಮ್ ಆರ್ಡರ್ ನಾಳೆ ಬರುತ್ತೆ, ಟೆನ್ಷನ್ ತಗೋಬೇಡಿ.
+ಅವ್ನು ಬರ್ತಾನಂತೆ, ಆದ್ರೆ ಸ್ವಲ್ಪ ಲೇಟ್ ಆಗುತ್ತೆ ಅಲ್ವಾ?
+ಊಟ ಆಯ್ತಾ? ಇವತ್ತು ಸಖತ್ ಟ್ರಾಫಿಕ್ ಇತ್ತು.
+ನಿಮ್ ಬಿಲ್ ಐನೂರ್ ಐವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.
+ನಾವು ಆರ್ಡರ್ ಕ್ಯಾನ್ಸಲ್ ಮಾಡ್ಬೋದು, ಆದ್ರೆ ರಿಫಂಡ್ಗೆ ಮೂರು ದಿನ ಬೇಕು.
+ನಂಗ್ ಇವತ್ತು ಬರಕ್ ಆಗಲ್ಲ, ನಾಳೆ ನೋಡಕ್ ಬರ್ತೀನಿ.
+```
+
+## Verified engines
+
+| Date | Engine / model / voice | Result |
+|---|---|---|
+| 2026-12-12 | ElevenLabs eleven_v4, "Kampana - Polite Helpful Agent" (wfWsQvhfrjjDqNkSrkBN) | Word-final half consonants say correctly as written: ನಂಗ್, ನಿಮಿಗ್, ಬರಕ್, ನೋಡಕ್. No joining or respelling needed. Native speaker approved lines 2, 3, 9 of the probe. |
+
+## 6. Pipeline
+
+```
+LLM reply  →  check against the core moves (fail → regenerate)
+           →  normalize (NFC, strip joiners, unify spellings)
+           →  TTS
+```
+
+The full version of this skill on GitHub (https://github.com/martiaspeaks/colloquial-kannada) adds a rule-based checker and converter you can run in the pipeline.
