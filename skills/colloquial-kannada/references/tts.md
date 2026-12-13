@@ -62,6 +62,7 @@ Run these through any new engine or voice before production and listen for: adde
 
 | Date | Engine / model / voice | Result |
 |---|---|---|
+| 2026-12-13 | ElevenLabs eleven_v4, "Benne - Natural Funny Actor" (lEcOLYA6uGqpioOUzUlR) | Kannada names written in Latin get an English vowel: "Kanteerava" came out as Khan/Can, "Vidhana Soudha" got a full final -a, "Follow maadi" stayed bookish. Write every Kannada word and place name in Kannada script (ಕಂಠೀರವ, ವಿಧಾನ್ ಸೌಧ, ಫಾಲೋ ಮಾಡ್ ಗುರು); English words can stay Latin. Native check pending on the re-voiced lines. |
 | 2026-12-12 | ElevenLabs eleven_v4, "Kampana - Polite Helpful Agent" (wfWsQvhfrjjDqNkSrkBN) | Word-final half consonants say correctly as written: ನಂಗ್, ನಿಮಿಗ್, ಬರಕ್, ನೋಡಕ್. No joining or respelling needed. Native speaker approved lines 2, 3, 9 of the probe. |
 
 ## 6. Pipeline
