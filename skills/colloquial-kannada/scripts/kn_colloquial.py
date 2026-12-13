@@ -182,13 +182,10 @@ MORPH_RULES = [
     _r("ನ್ತ", "ಂತ"),
 ]
 
-# Casual-only fusions (skipped at --level neutral). Native-checked, Bengaluru, Dec 2026 (ಮೀಟ್ರಿಲ್ಲ, ನಂಬ್ರಿಲ್ವಾ, ಡ್ರೈವ್ರಿಲ್ಲ, ಮಾಡ್ ಗುರು, ಹೇಳ್ ಗುರು, ಬಾ ಮಗಾ).
+# Casual-only rules (skipped at --level neutral). Native-checked, Bengaluru, Dec 2026 (ಮಾಡ್ ಗುರು, ಹೇಳ್ ಗುರು, ಬಾ ಮಗಾ).
 VOCATIVES = "ಗುರು|ಮಗಾ|ಮಚ್ಚಾ|ಮಚ್ಚ|ಬ್ರೋ"
 POLITE_IMPERATIVES = "ಮಾಡಿ|ಹೇಳಿ|ನೋಡಿ|ಕೊಡಿ|ಹೋಗಿ|ಕೇಳಿ|ಬಿಡಿ|ಓದಿ|ಹಾಕಿ|ಇಡಿ"
 CASUAL_RULES = [
-    # English noun in -ಅರ್ + ಇಲ್ಲ fuses and drops the ಅ: ಮೀಟರ್ ಇಲ್ಲ → ಮೀಟ್ರಿಲ್ಲ, ನಂಬರ್ ಇಲ್ವಾ → ನಂಬ್ರಿಲ್ವಾ.
-    # The consonant before ರ್ must not start the word, so one-syllable ಸರ್ ಇಲ್ಲ stays.
-    _r(f"(?<={K})({C})ರ್ ಇಲ್(ಲ|ವಾ){EOW}", r"\1್ರಿಲ್\2"),
     # A friend vocative (ಗುರು, ಮಗಾ) takes the bare ನೀನು imperative, never the polite -ಇ form:
     # ಫಾಲೋ ಮಾಡಿ ಗುರು → ಫಾಲೋ ಮಾಡ್ ಗುರು, ಬನ್ನಿ ಮಗಾ → ಬಾ ಮಗಾ.
     _r(f"{SOW}({'|'.join(w[:-1] for w in POLITE_IMPERATIVES.split('|'))})ಿ (?=(?:{VOCATIVES}){EOW})", r"\1್ "),

@@ -119,3 +119,4 @@ Word and phrase swaps. `level`: neutral (always), casual (friends), mix (English
 | ತಂಡವು | ಟೀಮ್ | mix | word |  |
 | ತಂಡ | ಟೀಮ್ | mix | word |  |
 | ವಿಧಾನ ಸೌಧ | ವಿಧಾನ್ ಸೌಧ | neutral | prefix | place name, said clipped (native speaker, 2026-12-13) |
+| ಮೀಟರ್ ಇಲ್ಲ | ಮೀಟ್ರಿಲ್ಲ | casual | phrase | the one approved exception: English words do not fuse with ಇಲ್ಲ (ನಂಬರ್ ಇಲ್ಲ, ಡ್ರೈವರ್ ಇಲ್ಲ stay apart) (native speaker, 2026-12-13) |

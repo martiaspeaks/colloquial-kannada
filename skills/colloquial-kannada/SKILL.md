@@ -45,7 +45,7 @@ Most of the bookish feel comes from a small set of forms. Fix these and the text
 | ಎಂದು / ಏಕೆಂದರೆ / ಆದ್ದರಿಂದ | ಅಂತ / ಯಾಕಂದ್ರೆ / ಅದಕ್ಕೆ | connectives swap |
 | ತಿಳಿದಿಲ್ಲ / ಇಂದು / ಬಹಳ | ಗೊತ್ತಿಲ್ಲ / ಇವತ್ತು / ತುಂಬಾ | everyday words swap |
 | ಅಲ್ಲವೇ? / ಹೌದೇ? | ಅಲ್ವಾ? / ಹೌದಾ? | question tags use -ಆ |
-| ಮೀಟರ್ ಇಲ್ಲ / ನಂಬರ್ ಇಲ್ವಾ? | ಮೀಟ್ರಿಲ್ಲ / ನಂಬ್ರಿಲ್ವಾ? | English -ಅರ್ noun fuses with ಇಲ್ಲ and drops the ಅ (casual) |
+| ಮೀಟರ್ ಇಲ್ಲ | ಮೀಟ್ರಿಲ್ಲ | one approved exception. English words do not fuse with ಇಲ್ಲ: ನಂಬರ್ ಇಲ್ಲ, ಡ್ರೈವರ್ ಇಲ್ಲ stay apart |
 | ಫಾಲೋ ಮಾಡಿ ಗುರು / ಬನ್ನಿ ಮಗಾ | ಫಾಲೋ ಮಾಡ್ ಗುರು / ಬಾ ಮಗಾ | a friend vocative takes the bare ನೀನು imperative, never polite -ಇ |
 
 ## Workflow
@@ -98,6 +98,7 @@ Read `references/agent-prompt.md`: a ready system prompt with few-shot pairs for
 - Contract the **grammar**, not every word. ನೀರು, ಊಟ, ಕೆಲಸ, ಮನೆ stay as they are.
 - Do not mix registers in one turn: ನೀವು with ಬಾ, or ಮಾಡ್ತೀನಿ next to ಮಾಡುತ್ತೇನೆ.
 - English words keep Kannada grammar: ಕ್ಯಾನ್ಸಲ್ ಮಾಡ್ತೀನಿ, never "I will cancel ಮಾಡ್ತೀನಿ".
+- English words stay whole: never fuse or clip them into the next Kannada word (ನಂಬರ್ ಇಲ್ಲ, not ನಂಬ್ರಿಲ್ಲ). The only approved exception so far is ಮೀಟ್ರಿಲ್ಲ.
 - Avoid Sanskrit-heavy formal words where a common word exists: ಪ್ರಾರಂಭಿಸು → ಶುರು ಮಾಡು, ಸಹಾಯ ಮಾಡುತ್ತೇನೆ → ಹೆಲ್ಪ್ ಮಾಡ್ತೀನಿ / ಸಹಾಯ ಮಾಡ್ತೀನಿ, ವಾಸಿಸು → ಇರು.
 - Slang (ಮಗಾ, ಮಚ್ಚಾ, ಗುರು, ಲೇ) only for friend-register characters. Never in a brand or service voice unless asked.
 - Regional forms (ಐತೆ, ಐತಿ, ಮಾಡಾಕತ್ತೀನಿ) only when that region is asked for. Do not blend dialects.

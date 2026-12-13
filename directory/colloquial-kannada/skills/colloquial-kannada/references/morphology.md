@@ -143,11 +143,11 @@ Accusative is often dropped entirely for non-human objects: ಪುಸ್ತಕ �
 | ಹೇಗೆ? | ಹೇಗೆ? (ಹೆಂಗೆ in casual / rural speech) |
 | ಏಕೆ? | ಯಾಕೆ? |
 
-## 10. Casual fusions (auto, skipped at `--level neutral`)
+## 10. Casual forms (auto, skipped at `--level neutral`)
 
 | Written | Spoken | Note |
 |---|---|---|
-| ಮೀಟರ್ ಇಲ್ಲ | ಮೀಟ್ರಿಲ್ಲ | English noun in -ಅರ್ + ಇಲ್ಲ / ಇಲ್ವಾ: the ಅ drops and the words join (ನಂಬ್ರಿಲ್ವಾ, ಡ್ರೈವ್ರಿಲ್ಲ). One-syllable ಸರ್ ಇಲ್ಲ stays. |
+| ಮೀಟರ್ ಇಲ್ಲ | ಮೀಟ್ರಿಲ್ಲ | this word only (lexicon). English words do not fuse with ಇಲ್ಲ, so ನಂಬರ್ ಇಲ್ಲ and ಡ್ರೈವರ್ ಇಲ್ಲ stay apart. |
 | ಫಾಲೋ ಮಾಡಿ ಗುರು | ಫಾಲೋ ಮಾಡ್ ಗುರು | before ಗುರು / ಮಗಾ / ಮಚ್ಚಾ / ಬ್ರೋ the verb takes the bare ನೀನು imperative (ಹೇಳ್ ಗುರು, ಬಾ ಮಗಾ). Polite ಹೇಳಿ ಸರ್ stays. |
 
 ## 11. Things the rules cannot do
