@@ -1,61 +1,61 @@
-id	area	english	kannada
-1	North	Hebbal	ಹೆಬ್ಬಾಳ
-2	North	Yelahanka	ಯಲಹಂಕ
-3	North	Jalahalli	ಜಾಲಹಳ್ಳಿ
-4	North	Tindlu	ತಿಂಡ್ಲು
-5	North	Abbigere	ಅಬ್ಬಿಗೆರೆ
-6	North	Vidyaranyapura	ವಿದ್ಯಾರಣ್ಯಪುರ
-7	North	Sahakarnagar	ಸಹಕಾರನಗರ
-8	North	Kodigehalli	ಕೊಡಿಗೇಹಳ್ಳಿ
-9	North	Thanisandra	ಥಣಿಸಂದ್ರ
-10	North	Hennur	ಹೆಣ್ಣೂರು
-11	North	RT Nagar	ಆರ್ ಟಿ ನಗರ
-12	North	Mathikere	ಮತ್ತಿಕೆರೆ
-13	North	Hesaraghatta	ಹೆಸರಘಟ್ಟ
-14	North	Devanahalli	ದೇವನಹಳ್ಳಿ
-15	Central	Sampangi Ramanagar	ಸಂಪಂಗಿ ರಾಮನಗರ
-16	Central	Malleshwaram	ಮಲ್ಲೇಶ್ವರಂ
-17	Central	Seshadripuram	ಶೇಷಾದ್ರಿಪುರಂ
-18	Central	Sadashivanagar	ಸದಾಶಿವನಗರ
-19	Central	Shivajinagar	ಶಿವಾಜಿನಗರ
-20	Central	Gandhinagar	ಗಾಂಧಿನಗರ
-21	Central	Chickpet	ಚಿಕ್ಕಪೇಟೆ
-22	Central	Chamarajpet	ಚಾಮರಾಜಪೇಟೆ
-23	Central	KR Market	ಕೆ ಆರ್ ಮಾರ್ಕೆಟ್
-24	Central	Majestic	ಮೆಜೆಸ್ಟಿಕ್
-25	Central	Lalbagh	ಲಾಲ್ಬಾಗ್
-26	Central	Cubbon Park	ಕಬ್ಬನ್ ಪಾರ್ಕ್
-27	Central	Mekhri Circle	ಮೇಖ್ರಿ ಸರ್ಕಲ್
-28	South	Basavanagudi	ಬಸವನಗುಡಿ
-29	South	Jayanagar	ಜಯನಗರ
-30	South	JP Nagar	ಜೆ ಪಿ ನಗರ
-31	South	Banashankari	ಬನಶಂಕರಿ
-32	South	Kumaraswamy Layout	ಕುಮಾರಸ್ವಾಮಿ ಲೇಔಟ್
-33	South	Uttarahalli	ಉತ್ತರಹಳ್ಳಿ
-34	South	Bannerghatta	ಬನ್ನೇರುಘಟ್ಟ
-35	South	Begur	ಬೇಗೂರು
-36	South	Bommanahalli	ಬೊಮ್ಮನಹಳ್ಳಿ
-37	South	Silk Board	ಸಿಲ್ಕ್ ಬೋರ್ಡ್
-38	South	Madiwala	ಮಡಿವಾಳ
-39	South	Koramangala	ಕೋರಮಂಗಲ
-40	South	Kanakapura	ಕನಕಪುರ
-41	East	Indiranagar	ಇಂದಿರಾನಗರ
-42	East	Halasuru	ಹಲಸೂರು
-43	East	Domlur	ದೊಮ್ಮಲೂರು
-44	East	Ejipura	ಈಜಿಪುರ
-45	East	Bellandur	ಬೆಳ್ಳಂದೂರು
-46	East	Marathahalli	ಮಾರತ್ತಹಳ್ಳಿ
-47	East	Banaswadi	ಬಾಣಸವಾಡಿ
-48	East	Kammanahalli	ಕಮ್ಮನಹಳ್ಳಿ
-49	East	Kalyan Nagar	ಕಲ್ಯಾಣನಗರ
-50	East	KR Puram	ಕೆ ಆರ್ ಪುರಂ
-51	East	Hoskote	ಹೊಸಕೋಟೆ
-52	West	Rajajinagar	ರಾಜಾಜಿನಗರ
-53	West	Vijayanagar	ವಿಜಯನಗರ
-54	West	Yeshwanthpur	ಯಶವಂತಪುರ
-55	West	Peenya	ಪೀಣ್ಯ
-56	West	Nagarbhavi	ನಾಗರಬಾವಿ
-57	West	Kengeri	ಕೆಂಗೇರಿ
-58	West	Magadi Road	ಮಾಗಡಿ ರೋಡ್
-59	West	Nelamangala	ನೆಲಮಂಗಲ
-60	West	Doddaballapura	ದೊಡ್ಡಬಳ್ಳಾಪುರ
+id	area	english	kannada	spoken
+1	North	Hebbal	ಹೆಬ್ಬಾಳ	ಹೆಬ್ಬಾಳ
+2	North	Yelahanka	ಯಲಹಂಕ	ಯಲಹಂಕ
+3	North	Jalahalli	ಜಾಲಹಳ್ಳಿ	ಜಾಲ್ಹಳ್ಳಿ
+4	North	Tindlu	ತಿಂಡ್ಲು	ತಿಂಡ್ಲು
+5	North	Abbigere	ಅಬ್ಬಿಗೆರೆ	ಅಬ್ಬಿಗೆರೆ
+6	North	Vidyaranyapura	ವಿದ್ಯಾರಣ್ಯಪುರ	ವಿದ್ಯಾರಣ್ಯಪುರ
+7	North	Sahakarnagar	ಸಹಕಾರನಗರ	ಸಹಕಾರ್ನಗರ್
+8	North	Kodigehalli	ಕೋಡಿಗೇಹಳ್ಳಿ	ಕೋಡಿಗೇಹಳ್ಳಿ
+9	North	Thanisandra	ಥಣಿಸಂದ್ರ	ಥಣಿಸಂದ್ರ
+10	North	Hennur	ಹೆಣ್ಣೂರು	ಹೆಣ್ಣೂರು
+11	North	RT Nagar	ಆರ್ ಟಿ ನಗರ	ಆರ್ ಟಿ ನಗರ್
+12	North	Mathikere	ಮತ್ತಿಕೆರೆ	ಮತ್ತಿಕೆರೆ
+13	North	Hesaraghatta	ಹೆಸರಘಟ್ಟ	ಹೆಸರ್ಘಟ್ಟ
+14	North	Devanahalli	ದೇವನಹಳ್ಳಿ	ದೇವನ್ಹಳ್ಳಿ
+15	Central	Sampangi Ramanagar	ಸಂಪಂಗಿ ರಾಮನಗರ	ಸಂಪಂಗಿ ರಾಮ್ನಗರ್
+16	Central	Malleshwaram	ಮಲ್ಲೇಶ್ವರಂ	ಮಲ್ಲೇಶ್ವರ
+17	Central	Seshadripuram	ಶೇಷಾದ್ರಿಪುರಂ	ಶೇಷಾದ್ರಿಪುರ
+18	Central	Sadashivanagar	ಸದಾಶಿವನಗರ	ಸದಾಶಿವ್ನಗರ್
+19	Central	Shivajinagar	ಶಿವಾಜಿನಗರ	ಶಿವಾಜಿನಗರ್
+20	Central	Gandhinagar	ಗಾಂಧಿನಗರ	ಗಾಂಧಿನಗರ್
+21	Central	Chickpet	ಚಿಕ್ಕಪೇಟೆ	ಚಿಕ್ಪೇಟೆ
+22	Central	Chamarajpet	ಚಾಮರಾಜಪೇಟೆ	ಚಾಮ್ರಾಜ್ಪೇಟೆ
+23	Central	KR Market	ಕೆ ಆರ್ ಮಾರ್ಕೆಟ್	ಕೆ ಆರ್ ಮಾರ್ಕೆಟ್
+24	Central	Majestic	ಮೆಜೆಸ್ಟಿಕ್	ಮೆಜೆಸ್ಟಿಕ್
+25	Central	Lalbagh	ಲಾಲ್ಬಾಗ್	ಲಾಲ್ಬಾಗ್
+26	Central	Cubbon Park	ಕಬ್ಬನ್ ಪಾರ್ಕ್	ಕಬ್ಬನ್ ಪಾರ್ಕ್
+27	Central	Mekhri Circle	ಮೇಖ್ರಿ ಸರ್ಕಲ್	ಮೇಖ್ರಿ ಸರ್ಕಲ್
+28	South	Basavanagudi	ಬಸವನಗುಡಿ	ಬಸವನಗುಡಿ
+29	South	Jayanagar	ಜಯನಗರ	ಜಯನಗರ್
+30	South	JP Nagar	ಜೆ ಪಿ ನಗರ	ಜೆ ಪಿ ನಗರ್
+31	South	Banashankari	ಬನಶಂಕರಿ	ಬನಶಂಕರಿ
+32	South	Kumaraswamy Layout	ಕುಮಾರಸ್ವಾಮಿ ಲೇಔಟ್	ಕುಮಾರಸ್ವಾಮಿ ಲೇಔಟ್
+33	South	Uttarahalli	ಉತ್ತರಹಳ್ಳಿ	ಉತ್ತರ್ಹಳ್ಳಿ
+34	South	Bannerghatta	ಬನ್ನೇರುಘಟ್ಟ	ಬನ್ನೇರ್ಘಟ್ಟ
+35	South	Begur	ಬೇಗೂರು	ಬೇಗೂರು
+36	South	Bommanahalli	ಬೊಮ್ಮನಹಳ್ಳಿ	ಬೊಮ್ಮನ್ಹಳ್ಳಿ
+37	South	Silk Board	ಸಿಲ್ಕ್ ಬೋರ್ಡ್	ಸಿಲ್ಕ್ ಬೋರ್ಡ್
+38	South	Madiwala	ಮಡಿವಾಳ	ಮಡಿವಾಳ
+39	South	Koramangala	ಕೋರಮಂಗಲ	ಕೋರಮಂಗಲ
+40	South	Kanakapura	ಕನಕಪುರ	ಕನಕಪುರ
+41	East	Indiranagar	ಇಂದಿರಾನಗರ	ಇಂದಿರಾನಗರ್
+42	East	Halasuru	ಹಲಸೂರು	ಹಲಸೂರು
+43	East	Domlur	ದೊಮ್ಮಲೂರು	ದೊಮ್ಲೂರು
+44	East	Ejipura	ಈಜಿಪುರ	ಈಜಿಪುರ
+45	East	Bellandur	ಬೆಳ್ಳಂದೂರು	ಬೆಳ್ಳಂದೂರು
+46	East	Marathahalli	ಮಾರತ್ತಹಳ್ಳಿ	ಮಾರತ್ಹಳ್ಳಿ
+47	East	Banaswadi	ಬಾಣಸವಾಡಿ	ಬಾಣಸ್ವಾಡಿ
+48	East	Kammanahalli	ಕಮ್ಮನಹಳ್ಳಿ	ಕಮ್ಮನ್ಹಳ್ಳಿ
+49	East	Kalyan Nagar	ಕಲ್ಯಾಣನಗರ	ಕಲ್ಯಾಣ್ನಗರ್
+50	East	KR Puram	ಕೆ ಆರ್ ಪುರಂ	ಕೆ ಆರ್ ಪುರ
+51	East	Hoskote	ಹೊಸಕೋಟೆ	ಹೊಸ್ಕೋಟೆ
+52	West	Rajajinagar	ರಾಜಾಜಿನಗರ	ರಾಜಾಜಿನಗರ್
+53	West	Vijayanagar	ವಿಜಯನಗರ	ವಿಜಯನಗರ್
+54	West	Yeshwanthpur	ಯಶವಂತಪುರ	ಯಶ್ವಂತ್ಪುರ
+55	West	Peenya	ಪೀಣ್ಯ	ಪೀಣ್ಯ
+56	West	Nagarbhavi	ನಾಗರಬಾವಿ	ನಾಗರ್ಬಾವಿ
+57	West	Kengeri	ಕೆಂಗೇರಿ	ಕೆಂಗೇರಿ
+58	West	Magadi Road	ಮಾಗಡಿ ರೋಡ್	ಮಾಗಡಿ ರೋಡ್
+59	West	Nelamangala	ನೆಲಮಂಗಲ	ನೆಲಮಂಗಲ
+60	West	Doddaballapura	ದೊಡ್ಡಬಳ್ಳಾಪುರ	ದೊಡ್ಡಬಳ್ಳಾಪುರ
