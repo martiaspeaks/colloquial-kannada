@@ -11,6 +11,7 @@ A TTS engine reads exactly what you write. If the text says ಮಾಡುತ್�
   - for English words, ending with -ಉ is authentic Kannada pronunciation anyway (ಟೈಮು, ಫೋನು), so it is acceptable for a casual voice.
 - English words: write them in Kannada script (ಆಫೀಸ್, ಕ್ಯಾನ್ಸಲ್) for one consistent Kannada accent. Write them in Latin only if the engine switches to a natural English accent mid-sentence and you want that. Test both.
 - Avoid abbreviations and symbols: write ರೂಪಾಯಿ not ₹, ಡಾಕ್ಟರ್ not ಡಾ., ಕಿಲೋಮೀಟರ್ not ಕಿ.ಮೀ.
+- **Mixed English and Kannada lines** ("Next ride, ವಿಧಾನ್ ಸೌಧ. ಫಾಲೋ ಮಾಡ್ ಗುರು, ಮೀಟ್ರಿಲ್ಲ."): English can stay in Latin, but every Kannada word and place name must be in Kannada script. In Latin, the engine reads a Kannada name with English vowels (Kanteerava → Khan/Can-teerava, Vidhana Soudha with a full final -a, "Follow maadi" kept bookish).
 
 ## 2. Numbers, dates, times
 
@@ -42,6 +43,14 @@ When the engine mispronounces a specific word (brand names, place names, a contr
 2. If the engine supports a pronunciation dictionary or alias list (ElevenLabs has pronunciation dictionaries, for example), add the word there so every script gets the fix.
 3. Record the fix in `lexicon.md` or a project note so the agent writes it that way next time.
 
+Bengaluru place names a native speaker approved on ElevenLabs eleven_v4:
+
+| Write | Not | Note |
+|---|---|---|
+| ಕಂಠೀರವ | Kanteerava | short ಕ as in ಕನ್ನಡ |
+| ವಿಧಾನ್ ಸೌಧ | Vidhana Soudha, ವಿಧಾನ ಸೌಧ | clipped, as said |
+| ಮೆಜೆಸ್ಟಿಕ್ | Majestic (inside a Kannada phrase) | ಮೆಜೆಸ್ಟಿಕ್ಗೆ |
+
 ## 5. Probe set
 
 Run these through any new engine or voice before production and listen for: added vowels after ್, formal re-expansion, stress on the wrong syllable, English words in the wrong accent.
@@ -62,6 +71,7 @@ Run these through any new engine or voice before production and listen for: adde
 
 | Date | Engine / model / voice | Result |
 |---|---|---|
+| 2026-12-13 | ElevenLabs eleven_v4, "Benne - Natural Funny Actor" (lEcOLYA6uGqpioOUzUlR) | Kannada names written in Latin get an English vowel: "Kanteerava" came out as Khan/Can, "Vidhana Soudha" got a full final -a, "Follow maadi" stayed bookish. Write every Kannada word and place name in Kannada script (ಕಂಠೀರವ, ವಿಧಾನ್ ಸೌಧ, ಫಾಲೋ ಮಾಡ್ ಗುರು); English words can stay Latin. Native speaker approved the re-voiced lines. |
 | 2026-12-12 | ElevenLabs eleven_v4, "Kampana - Polite Helpful Agent" (wfWsQvhfrjjDqNkSrkBN) | Word-final half consonants say correctly as written: ನಂಗ್, ನಿಮಿಗ್, ಬರಕ್, ನೋಡಕ್. No joining or respelling needed. Native speaker approved lines 2, 3, 9 of the probe. |
 
 ## 6. Pipeline

@@ -45,6 +45,8 @@ Most of the bookish feel comes from a small set of forms. Fix these and the text
 | ಎಂದು / ಏಕೆಂದರೆ / ಆದ್ದರಿಂದ | ಅಂತ / ಯಾಕಂದ್ರೆ / ಅದಕ್ಕೆ | connectives swap |
 | ತಿಳಿದಿಲ್ಲ / ಇಂದು / ಬಹಳ | ಗೊತ್ತಿಲ್ಲ / ಇವತ್ತು / ತುಂಬಾ | everyday words swap |
 | ಅಲ್ಲವೇ? / ಹೌದೇ? | ಅಲ್ವಾ? / ಹೌದಾ? | question tags use -ಆ |
+| ಮೀಟರ್ ಇಲ್ಲ / ನಂಬರ್ ಇಲ್ವಾ? | ಮೀಟ್ರಿಲ್ಲ / ನಂಬ್ರಿಲ್ವಾ? | English -ಅರ್ noun fuses with ಇಲ್ಲ and drops the ಅ (casual) |
+| ಫಾಲೋ ಮಾಡಿ ಗುರು / ಬನ್ನಿ ಮಗಾ | ಫಾಲೋ ಮಾಡ್ ಗುರು / ಬಾ ಮಗಾ | a friend vocative takes the bare ನೀನು imperative, never polite -ಇ |
 
 ## Workflow
 
@@ -83,6 +85,8 @@ Read `references/agent-prompt.md`: a ready system prompt with few-shot pairs for
 - Avoid Sanskrit-heavy formal words where a common word exists: ಪ್ರಾರಂಭಿಸು → ಶುರು ಮಾಡು, ಸಹಾಯ ಮಾಡುತ್ತೇನೆ → ಹೆಲ್ಪ್ ಮಾಡ್ತೀನಿ / ಸಹಾಯ ಮಾಡ್ತೀನಿ, ವಾಸಿಸು → ಇರು.
 - Slang (ಮಗಾ, ಮಚ್ಚಾ, ಗುರು, ಲೇ) only for friend-register characters. Never in a brand or service voice unless asked.
 - Regional forms (ಐತೆ, ಐತಿ, ಮಾಡಾಕತ್ತೀನಿ) only when that region is asked for. Do not blend dialects.
+- **Kanglish voice lines** (an English line with Kannada in it): every Kannada word and place name goes in Kannada script; only the English stays in Latin. A Kannada name in Latin letters gets English vowels from the TTS engine: "Kanteerava" comes out Khan- or Can-teerava, where ಕಂಠೀರವ keeps the short ಕ of ಕನ್ನಡ. Spell names the way they are said, not the way they are signposted: ವಿಧಾನ್ ಸೌಧ, not ವಿಧಾನ ಸೌಧ.
+- A user's romanized correction ("madguru", "metrilla") is a pronunciation. Turn it into Kannada script (ಮಾಡ್ ಗುರು, ಮೀಟ್ರಿಲ್ಲ) before it goes to the engine or the lexicon.
 
 ## Keeping it improving
 

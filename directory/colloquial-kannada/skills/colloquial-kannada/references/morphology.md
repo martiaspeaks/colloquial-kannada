@@ -143,7 +143,14 @@ Accusative is often dropped entirely for non-human objects: ಪುಸ್ತಕ �
 | ಹೇಗೆ? | ಹೇಗೆ? (ಹೆಂಗೆ in casual / rural speech) |
 | ಏಕೆ? | ಯಾಕೆ? |
 
-## 10. Things the rules cannot do
+## 10. Casual fusions (auto, skipped at `--level neutral`)
+
+| Written | Spoken | Note |
+|---|---|---|
+| ಮೀಟರ್ ಇಲ್ಲ | ಮೀಟ್ರಿಲ್ಲ | English noun in -ಅರ್ + ಇಲ್ಲ / ಇಲ್ವಾ: the ಅ drops and the words join (ನಂಬ್ರಿಲ್ವಾ, ಡ್ರೈವ್ರಿಲ್ಲ). One-syllable ಸರ್ ಇಲ್ಲ stays. |
+| ಫಾಲೋ ಮಾಡಿ ಗುರು | ಫಾಲೋ ಮಾಡ್ ಗುರು | before ಗುರು / ಮಗಾ / ಮಚ್ಚಾ / ಬ್ರೋ the verb takes the bare ನೀನು imperative (ಹೇಳ್ ಗುರು, ಬಾ ಮಗಾ). Polite ಹೇಳಿ ಸರ್ stays. |
+
+## 11. Things the rules cannot do
 
 These need rewording by the agent, not substitution:
 - Sanskritised verbs: ವಾಸಿಸುತ್ತೀರಿ → ಇರ್ತೀರಾ / ಇರೋದು; ಪ್ರಾರಂಭಿಸುತ್ತೇವೆ → ಶುರು ಮಾಡ್ತೀವಿ; ಸ್ವೀಕರಿಸಿದ್ದೇವೆ → ಬಂದಿದೆ / ಸಿಕ್ಕಿದೆ.

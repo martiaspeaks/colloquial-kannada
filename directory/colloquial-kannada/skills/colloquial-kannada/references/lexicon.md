@@ -118,3 +118,4 @@ Word and phrase swaps. `level`: neutral (always), casual (friends), mix (English
 | ಸಂದೇಶ | ಮೆಸೇಜ್ | mix | word |  |
 | ತಂಡವು | ಟೀಮ್ | mix | word |  |
 | ತಂಡ | ಟೀಮ್ | mix | word |  |
+| ವಿಧಾನ ಸೌಧ | ವಿಧಾನ್ ಸೌಧ | neutral | prefix | place name, said clipped (native speaker, 2026-12-13) |

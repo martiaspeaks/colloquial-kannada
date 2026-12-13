@@ -182,6 +182,19 @@ MORPH_RULES = [
     _r("ನ್ತ", "ಂತ"),
 ]
 
+# Casual-only fusions (skipped at --level neutral). ಮೀಟ್ರಿಲ್ಲ and ಮಾಡ್ ಗುರು are native-checked (Bengaluru, Dec 2026); the wider cases are extensions awaiting a native check.
+VOCATIVES = "ಗುರು|ಮಗಾ|ಮಚ್ಚಾ|ಮಚ್ಚ|ಬ್ರೋ"
+POLITE_IMPERATIVES = "ಮಾಡಿ|ಹೇಳಿ|ನೋಡಿ|ಕೊಡಿ|ಹೋಗಿ|ಕೇಳಿ|ಬಿಡಿ|ಓದಿ|ಹಾಕಿ|ಇಡಿ"
+CASUAL_RULES = [
+    # English noun in -ಅರ್ + ಇಲ್ಲ fuses and drops the ಅ: ಮೀಟರ್ ಇಲ್ಲ → ಮೀಟ್ರಿಲ್ಲ, ನಂಬರ್ ಇಲ್ವಾ → ನಂಬ್ರಿಲ್ವಾ.
+    # The consonant before ರ್ must not start the word, so one-syllable ಸರ್ ಇಲ್ಲ stays.
+    _r(f"(?<={K})({C})ರ್ ಇಲ್(ಲ|ವಾ){EOW}", r"\1್ರಿಲ್\2"),
+    # A friend vocative (ಗುರು, ಮಗಾ) takes the bare ನೀನು imperative, never the polite -ಇ form:
+    # ಫಾಲೋ ಮಾಡಿ ಗುರು → ಫಾಲೋ ಮಾಡ್ ಗುರು, ಬನ್ನಿ ಮಗಾ → ಬಾ ಮಗಾ.
+    _r(f"{SOW}({'|'.join(w[:-1] for w in POLITE_IMPERATIVES.split('|'))})ಿ (?=(?:{VOCATIVES}){EOW})", r"\1್ "),
+    _r(f"{SOW}ಬನ್ನಿ (?=(?:{VOCATIVES}){EOW})", "ಬಾ "),
+]
+
 LU_RULE = re.compile(f"{SOW}{K}*{C}ಲು{EOW}")
 
 
@@ -193,6 +206,9 @@ def convert_text(text: str, level: str = "casual") -> str:
     for pat, rep in MORPH_RULES:
         text = pat.sub(rep, text)
     text = LU_RULE.sub(_lu_purpose, text)
+    if LEVELS[level] >= LEVELS["casual"]:
+        for pat, rep in CASUAL_RULES:
+            text = pat.sub(rep, text)
     return text
 
 
