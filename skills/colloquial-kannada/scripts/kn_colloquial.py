@@ -182,7 +182,7 @@ MORPH_RULES = [
     _r("ನ್ತ", "ಂತ"),
 ]
 
-# Casual-only fusions (skipped at --level neutral). ಮೀಟ್ರಿಲ್ಲ and ಮಾಡ್ ಗುರು are native-checked (Bengaluru, Dec 2026); the wider cases are extensions awaiting a native check.
+# Casual-only fusions (skipped at --level neutral). Native-checked, Bengaluru, Dec 2026 (ಮೀಟ್ರಿಲ್ಲ, ನಂಬ್ರಿಲ್ವಾ, ಡ್ರೈವ್ರಿಲ್ಲ, ಮಾಡ್ ಗುರು, ಹೇಳ್ ಗುರು, ಬಾ ಮಗಾ).
 VOCATIVES = "ಗುರು|ಮಗಾ|ಮಚ್ಚಾ|ಮಚ್ಚ|ಬ್ರೋ"
 POLITE_IMPERATIVES = "ಮಾಡಿ|ಹೇಳಿ|ನೋಡಿ|ಕೊಡಿ|ಹೋಗಿ|ಕೇಳಿ|ಬಿಡಿ|ಓದಿ|ಹಾಕಿ|ಇಡಿ"
 CASUAL_RULES = [
