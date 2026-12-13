@@ -392,6 +392,7 @@ def romanize(text: str, style: str = "plain") -> str:
 # from references/hazards.tsv, and reports what still needs an ear. See references/pronunciation.md.
 
 LATIN_KANNADA = re.compile(r"(?i)\b[a-z]*(?:aa|dh|bh|kh|gh|zh|ksh)[a-z]*\b|\b[a-z]*(?:ee|oo)[a-z]*[aiu]\b")
+AUDIO_TAG = re.compile(r"\[[A-Za-z][A-Za-z ]*\]|/[^/\s][^/]*/")
 ENGINE_STATES = {"ok", "fix", "candidate", "fails", "untested", "error"}
 
 
@@ -442,6 +443,8 @@ def tts_prep(text: str, engine: str = "eleven_v4", candidates: bool = False, ipa
             text = h["find"].sub(h["fix_to"], text)
     notes = []
     for ln, line in enumerate(text.splitlines(), 1):
+        # eleven_v3/v4 audio tags ([pause], [laughs softly]) and inline IPA (/raːma/) are not text to check
+        line = AUDIO_TAG.sub(lambda m: " " * len(m.group(0)), line)
         for h in hazards:
             if not h["find"]:
                 continue
