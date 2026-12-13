@@ -6,6 +6,8 @@ Subcommands
   convert    rewrite written Kannada into spoken Bengaluru-register Kannada (rule-based)
   normalize  clean STT output: unify spelling variants, optionally map to approximate formal
   roman      transliterate Kannada script to Latin (plain or chat/Kanglish style)
+  tts        prepare text for a TTS engine: approved respellings, engine fixes, hazard report
+  pls        export approved respellings as a PLS pronunciation dictionary (ElevenLabs)
   test       run the bundled regression cases in tests/cases.tsv
 
 All commands read a file argument or stdin and write stdout.
@@ -384,6 +386,102 @@ def romanize(text: str, style: str = "plain") -> str:
     return "".join(out)
 
 
+# ---------------------------------------------------------------- tts (pronunciation layer)
+# The engine reads letters faithfully; most "pronunciation" errors are text that does not match
+# speech. This layer applies approved respellings (references/pronounce.tsv), applies engine fixes
+# from references/hazards.tsv, and reports what still needs an ear. See references/pronunciation.md.
+
+LATIN_KANNADA = re.compile(r"(?i)\b[a-z]*(?:aa|dh|bh|kh|gh|zh|ksh)[a-z]*\b|\b[a-z]*(?:ee|oo)[a-z]*[aiu]\b")
+ENGINE_STATES = {"ok", "fix", "candidate", "fails", "untested", "error"}
+
+
+def load_hazards(engine: str):
+    rows = []
+    with (REF / "hazards.tsv").open(encoding="utf-8") as f:
+        reader = csv.DictReader(f, delimiter="\t")
+        if engine not in (reader.fieldnames or []):
+            known = [c for c in reader.fieldnames if c not in ("id", "find", "fix_to", "scope", "note")]
+            raise SystemExit(f"no column for engine {engine!r} in hazards.tsv (have: {', '.join(known)})")
+        for r in reader:
+            state = (r.get(engine) or "untested").strip()
+            if state not in ENGINE_STATES:
+                raise SystemExit(f"hazards.tsv: {r['id']}: unknown state {state!r}")
+            find = (r.get("find") or "").strip()
+            rows.append({"id": r["id"], "find": re.compile(find) if find else None,
+                         "fix_to": (r.get("fix_to") or "").strip(), "scope": r.get("scope", "").strip(),
+                         "state": state, "note": (r.get("note") or "").strip()})
+    return rows
+
+
+def load_pronounce(include_candidates: bool = False):
+    out = []
+    with (REF / "pronounce.tsv").open(encoding="utf-8") as f:
+        for r in csv.DictReader(f, delimiter="\t"):
+            w, say, st = nfc((r.get("written") or "").strip()), nfc((r.get("say") or "").strip()), (r.get("status") or "").strip()
+            if not w or not say or w == say:
+                continue
+            if st != "approved" and not (include_candidates and st == "candidate"):
+                continue
+            if re.search(K, w):
+                pat = re.compile(SOW + re.escape(w) + EOW)
+            else:
+                pat = re.compile(r"(?i)(?<![A-Za-z])" + r"\s+".join(map(re.escape, w.split())) + r"(?![A-Za-z])")
+            out.append((pat, say, (r.get("ipa") or "").strip(), w))
+    out.sort(key=lambda x: -len(x[3]))
+    return out
+
+
+def tts_prep(text: str, engine: str = "eleven_v4", candidates: bool = False, ipa: bool = False):
+    """Return (text for the engine, notes). notes: (line, level, hazard id, match, message)."""
+    text = normalize_text(text, "none")
+    for pat, say, ipa_form, _ in load_pronounce(candidates):
+        text = pat.sub(f"/{ipa_form}/" if (ipa and ipa_form) else say, text)
+    hazards = load_hazards(engine)
+    for h in hazards:
+        if h["find"] and h["fix_to"] and (h["state"] == "fix" or (candidates and h["state"] == "candidate")):
+            text = h["find"].sub(h["fix_to"], text)
+    notes = []
+    for ln, line in enumerate(text.splitlines(), 1):
+        for h in hazards:
+            if not h["find"]:
+                continue
+            for m in h["find"].finditer(line):
+                a, b = m.start(), m.end()
+                while a > 0 and not line[a - 1].isspace():
+                    a -= 1
+                while b < len(line) and not line[b].isspace():
+                    b += 1
+                word = line[a:b].strip(".,?!;:")
+                if h["state"] == "error":
+                    notes.append((ln, "ERROR", h["id"], word, h["note"]))
+                elif h["state"] == "candidate":
+                    fix = h["find"].sub(h["fix_to"], word)
+                    notes.append((ln, "fix?", h["id"], word, f"candidate fix {word} → {fix} (apply with --candidates). {h['note']}"))
+                elif h["state"] in ("fails",) or (h["state"] == "untested" and h["scope"] == "rare"):
+                    notes.append((ln, "listen", h["id"], word, h["note"]))
+        for m in LATIN_KANNADA.finditer(line):
+            notes.append((ln, "check", "latin-kannada", m.group(0),
+                          "looks like a Kannada word in Latin letters; the engine will give it English vowels. "
+                          "Write it in Kannada script, as said, and add it to pronounce.tsv."))
+    # one note per (line, hazard, word)
+    seen, uniq = set(), []
+    for n in notes:
+        if n[:4] not in seen:
+            seen.add(n[:4]); uniq.append(n)
+    return text, uniq
+
+
+def export_pls(lang: str = "kn") -> str:
+    from xml.sax.saxutils import escape
+    out = ['<?xml version="1.0" encoding="UTF-8"?>',
+           f'<lexicon version="1.0" xmlns="http://www.w3.org/2005/01/pronunciation-lexicon" alphabet="ipa" xml:lang="{lang}">']
+    for _, say, ipa_form, written in sorted(load_pronounce(), key=lambda x: x[3]):
+        body = f"<phoneme>{escape(ipa_form)}</phoneme>" if ipa_form else f"<alias>{escape(say)}</alias>"
+        out.append(f"  <lexeme><grapheme>{escape(written)}</grapheme>{body}</lexeme>")
+    out.append("</lexicon>")
+    return "\n".join(out) + "\n"
+
+
 # ---------------------------------------------------------------- test
 
 def run_tests() -> int:
@@ -401,6 +499,9 @@ def run_tests() -> int:
                 got = normalize_text(src, "none")
             elif mode == "roman":
                 got = romanize(src, (r.get("level") or "chat").strip())
+            elif mode == "tts":
+                opts = (r.get("level") or "eleven_v4").strip().split("+")
+                got = tts_prep(src, opts[0], candidates="candidates" in opts)[0]
             else:
                 continue
             total += 1
@@ -442,11 +543,24 @@ def main(argv=None) -> int:
     p.add_argument("file", nargs="?")
     p.add_argument("--style", choices=["plain", "chat"], default="chat")
 
+    p = sub.add_parser("tts", help="prepare text for a TTS engine and report pronunciation hazards")
+    p.add_argument("file", nargs="?")
+    p.add_argument("--engine", default="eleven_v4", help="hazards.tsv column to use (default eleven_v4)")
+    p.add_argument("--candidates", action="store_true", help="also apply fixes not yet approved by ear")
+    p.add_argument("--ipa", action="store_true", help="send IPA for pronounce.tsv rows that have it (eleven_v3/v4 only)")
+    p.add_argument("--strict", action="store_true", help="exit 1 on errors (digits, symbols, abbreviations)")
+
+    p = sub.add_parser("pls", help="export approved pronounce.tsv rows as a PLS lexicon (ElevenLabs pronunciation dictionary)")
+    p.add_argument("--lang", default="kn")
+
     sub.add_parser("test", help="run regression cases")
 
     a = ap.parse_args(argv)
     if a.cmd == "test":
         return run_tests()
+    if a.cmd == "pls":
+        sys.stdout.write(export_pls(a.lang))
+        return 0
     text = read_input(a.file)
     if a.cmd == "convert":
         sys.stdout.write(convert_text(text, a.level))
@@ -454,6 +568,13 @@ def main(argv=None) -> int:
         sys.stdout.write(normalize_text(text, a.to))
     elif a.cmd == "roman":
         sys.stdout.write(romanize(text, a.style))
+    elif a.cmd == "tts":
+        out, notes = tts_prep(text, a.engine, a.candidates, a.ipa)
+        sys.stdout.write(out)
+        for ln, level, hid, word, msg in notes:
+            print(f"line {ln}: [{level}] {hid}: {word}  {msg}", file=sys.stderr)
+        if a.strict and any(n[1] == "ERROR" for n in notes):
+            return 1
     elif a.cmd == "lint":
         findings = lint_text(text, a.level)
         words = max(1, len(re.findall(f"{K}+", text)))

@@ -1,0 +1,16 @@
+id	hazard	text	listen_for
+P01	schwa-cognate	ರಾಮ, ಭೀಮ, ಅರ್ಜುನ, ಕರ್ಣ. ... /raːma/, /bʱiːma/, /ard͡ʒuna/, /karɳa/.	First half: does each name lose its final -a the Hindi way (Raam, Bheem, Arjun, Karn)? Second half is inline IPA: does it fix them?
+P02	schwa-noun	ಕೆಲಸ ಜಾಸ್ತಿ ಇದೆ, ಸಮಯ ಇಲ್ಲ, ಜನ ತುಂಬಾ ಇದಾರೆ.	Final -a kept on ಕೆಲಸ, ಸಮಯ, ಜನ, or clipped to kelas, samay, jan?
+P03	short-e-o	ಎರಡು, ಏಳು. ಕೊಡು, ಓದು. ಎಲ್ಲಿ, ಒಳ್ಳೆ, ಹೊಸ.	Short ಎ and ಒ stay short, distinct from long ಏ and ಓ?
+P04	retroflex-l	ಹಳ್ಳಿ, ಹಲ್ಲಿ. ಬಾಳೆ, ಬಾಲೆ. ಹೇಳಿ, ಮಳೆ.	ಳ heard as retroflex, different from ಲ in each pair?
+P05	retroflex-n	ಕಣ್ಣು, ಕನ್ನಡ. ಹಣ, ಬಾಣ.	ಣ different from ನ?
+P06	retroflex-dental	ಆಟ, ಆತ. ಕಾಡು, ಕಾದು.	ಟ/ಡ (tongue curled) different from ತ/ದ (teeth) in each pair?
+P07	gemination	ಮೊನೆ, ಮೊನ್ನೆ. ಹತ್ತು, ಗೊತ್ತಿಲ್ಲ, ಅಕ್ಕ.	Double consonants held long (ಮೊನ್ನೆ longer than ಮೊನೆ)?
+P08	anusvara	ಅಂತ, ಹಂಗೆ, ಸಂಬಳ, ಸಿಂಹ. ಮೇಡಂ ... ಮೇಡಮ್.	ಂ as a real n/m consonant, or a Hindi-style nasal vowel? Final ಮೇಡಂ vs ಮೇಡಮ್: any difference?
+P09	vocalic-r	ಕೃಷ್ಣ ... ಕ್ರುಷ್ಣ. ಮೃಗ ... ಮ್ರುಗ.	ಋ said "ru" (Kannada) or "ri" (Hindi)? Does the ರು respelling fix it?
+P10	jnya	ಜ್ಞಾನ ... ಜ್ನಾನ. ವಿಜ್ಞಾನ.	ಜ್ಞ the Kannada way, or "gyaan"? Which spelling sounds right?
+P11	visarga	ದುಃಖ ... ದುಕ್ಖ ... ದುಕ್ಕ.	Which of the three sounds like a Kannada speaker?
+P12	final-virama-english	ಟೈಮ್ ಇಲ್ಲ, ಫೋನ್ ಮಾಡು, ಬಸ್ ಬಂತು.	Any extra vowel (ಟೈಮು) or stall after the ್?
+P13	cluster	ಮುಗಿದ್ಮೇಲೆ ಹೋಗ್ಬೇಕು. ಮಾಡ್ಬೋದು. ಹೇಳ್ಕೊಡ್ತೀನಿ.	Contractions said cleanly, no added vowel, no re-expansion?
+P14	initial-glide	ಏನು ... ಯೇನು. ಎಲ್ಲಿ ... ಯೆಲ್ಲಿ. ಒಂದು ... ವೊಂದು.	Which version of each sounds like Bengaluru speech?
+P15	aspiration	ಭಾಷೆ ... ಬಾಷೆ. ಧೈರ್ಯ ... ದೈರ್ಯ.	Is the aspirated form too bookish for a casual voice?

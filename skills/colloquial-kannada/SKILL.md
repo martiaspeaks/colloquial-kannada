@@ -1,6 +1,6 @@
 ---
 name: colloquial-kannada
-description: Write, convert and check spoken, conversational Kannada (ಆಡುಭಾಷೆ) instead of bookish written Kannada, e.g. "ಮುಗಿದ್ಮೇಲೆ" not "ಮುಗಿದ ನಂತರ", "ಮಾಡ್ತೀನಿ" not "ಮಾಡುತ್ತೇನೆ". Use for voice-agent and chatbot replies, TTS scripts, dubbing, reel or ad voiceovers, film or series dialogue, WhatsApp-style or Kanglish (romanized) chat, and for cleaning or normalizing Kannada STT transcripts. Triggers on "colloquial Kannada", "spoken Kannada", "conversational Kannada", "Bengaluru Kannada", "Kanglish", "natural Kannada", "not textbook Kannada", "Kannada voice agent", "Kannada TTS/STT".
+description: Write, convert and check spoken, conversational Kannada (ಆಡುಭಾಷೆ) instead of bookish written Kannada, e.g. "ಮುಗಿದ್ಮೇಲೆ" not "ಮುಗಿದ ನಂತರ", "ಮಾಡ್ತೀನಿ" not "ಮಾಡುತ್ತೇನೆ". Use for voice-agent and chatbot replies, TTS scripts, dubbing, reel or ad voiceovers, film or series dialogue, WhatsApp-style or Kanglish (romanized) chat, for fixing words a Kannada TTS voice mispronounces, and for cleaning or normalizing Kannada STT transcripts. Triggers on "colloquial Kannada", "spoken Kannada", "conversational Kannada", "Bengaluru Kannada", "Kanglish", "natural Kannada", "not textbook Kannada", "Kannada voice agent", "Kannada TTS/STT", "Kannada pronunciation", "mispronounced".
 metadata:
   version: "0.1.0"
 ---
@@ -61,7 +61,13 @@ Most of the bookish feel comes from a small set of forms. Fix these and the text
 python3 "$SKILL_DIR/scripts/kn_colloquial.py" lint draft.txt
 ```
 
-5. For a voice pipeline, also follow `references/tts.md` (numbers, English words, virama-final words, pauses).
+5. For a voice pipeline, also follow `references/tts.md` (numbers, English words, virama-final words, pauses) and `references/pronunciation.md`.
+6. Before any TTS call, run the final text through the pronunciation layer, send what it prints, and fix every `[ERROR]` and `[check]` it reports:
+
+```bash
+python3 "$SKILL_DIR/scripts/kn_colloquial.py" tts script.txt > for_engine.txt
+```
+
 
 ### 2. Converting existing formal text
 
@@ -106,5 +112,7 @@ Read `references/agent-prompt.md`: a ready system prompt with few-shot pairs for
 - A user's romanized correction ("madguru", "metrilla") is a pronunciation. Turn it into Kannada script (ಮಾಡ್ ಗುರು, ಮೀಟ್ರಿಲ್ಲ) before it goes to the engine or the lexicon.
 
 ## Keeping it improving
+
+When a word comes out wrong on the engine, read `references/pronunciation.md` first: most mispronunciations are spelling that does not match speech, not the engine. Add the fix to `references/pronounce.tsv` (status `approved` only once the speaker has heard it right), or to the engine's column in `references/hazards.tsv` for a letter-level bias.
 
 When the user corrects a word or form, add it to `references/lexicon.tsv` (formal, spoken, level, note) or to the variant list in `references/variants.tsv`, then run `python3 "$SKILL_DIR/scripts/kn_colloquial.py" test` to make sure the cases still pass. Native-speaker corrections beat these rules; the tables are a starting point, not an authority.

@@ -36,6 +36,8 @@ EDITS = {
         ('```bash\npython3 "$SKILL_DIR/scripts/kn_colloquial.py" roman --style chat text.txt   # ಮುಗಿದ್ಮೇಲೆ → mugidmele\n```\n\nAll commands read stdin when no file is given and write to stdout.\n',
          "Follow `references/romanized.md` (ಮುಗಿದ್ಮೇಲೆ → mugidmele).\n"),
         ("(STT → normalize → LLM → lint/convert → TTS)", "(STT → normalize → LLM → check → TTS)"),
+        ('6. Before any TTS call, run the final text through the pronunciation layer, send what it prints, and fix every `[ERROR]` and `[check]` it reports:\n\n```bash\npython3 "$SKILL_DIR/scripts/kn_colloquial.py" tts script.txt > for_engine.txt\n```\n',
+         "6. Before any TTS call, apply the approved respellings in `references/pronounce.md` and the engine fixes in `references/hazards.md`, and remove every digit, symbol, abbreviation and Kannada word in Latin letters.\n"),
         ('or to the variant list in `references/variants.tsv`, then run `python3 "$SKILL_DIR/scripts/kn_colloquial.py" test` to make sure the cases still pass.',
          "or to the variant list in `references/variants.md`, and keep using it in this conversation. Corrections can also be sent to the project on GitHub."),
     ],
@@ -56,6 +58,16 @@ EDITS = {
     "references/tts.md": [
         ("```\nLLM reply  →  kn_colloquial.py lint --strict  (fail → regenerate or convert)\n           →  kn_colloquial.py convert --level <your level>   (safety net)\n           →  kn_colloquial.py normalize      (NFC, strip joiners, unify spellings)\n           →  TTS\n```\n\n`convert` is idempotent on already-colloquial text, so running it on every reply is safe.",
          "```\nLLM reply  →  check against the core moves (fail → regenerate)\n           →  normalize (NFC, strip joiners, unify spellings)\n           →  TTS\n```\n\n" + FULL_NOTE),
+    ],
+    "references/pronunciation.md": [
+        ("## Commands\n\n```bash\n" + chr(10).join([
+            'python3 "$SKILL_DIR/scripts/kn_colloquial.py" tts script.txt                 # text for the engine on stdout, hazards on stderr',
+            'python3 "$SKILL_DIR/scripts/kn_colloquial.py" tts --candidates script.txt    # also apply measured-but-unapproved fixes',
+            'python3 "$SKILL_DIR/scripts/kn_colloquial.py" tts --strict script.txt        # exit 1 on digits, symbols, abbreviations',
+            'python3 "$SKILL_DIR/scripts/kn_colloquial.py" pls > kannada.pls              # ElevenLabs pronunciation dictionary',
+            "```\n\n`tts` runs `normalize` first. It then applies the approved rows of `pronounce.tsv`, including Latin-to-Kannada rows (Kanteerava → ಕಂಠೀರವ), and the engine fixes. Finally it lists what is left: `[ERROR]` must be fixed, `[fix?]` is a candidate respelling, `[listen]` is a sound to check by ear, and `[check]` is a Latin word that looks like Kannada.\n"]),
+         "## Checking a script by hand\n\nBefore voicing: apply the approved rows of `pronounce.tsv`, including Latin-to-Kannada rows (Kanteerava → ಕಂಠೀರವ), and the engine fixes in `hazards.tsv`. Then look for what is left: digits, symbols and abbreviations (rewrite as words), candidate respellings (ask the speaker), rare sounds to check by ear (ಃ, ಜ್ಞ, final ಂ), and Latin words that look like Kannada (write them in Kannada script). " + FULL_NOTE + "\n"),
+        ("The probe in `tests/pronunciation_probe.tsv` has 15 short lines", "The probe in the GitHub repo's tests folder has 15 short lines"),
     ],
     "references/romanized.md": [
         ("`kn_colloquial.py roman --style chat` gives a mechanical first pass (ಮುಗಿದ್ಮೇಲೆ → mugidmele). Edit word breaks and English words by hand. `--style plain` keeps long vowels (aa, ee, oo) for readers who want them.",
@@ -92,7 +104,8 @@ def build(dest: Path) -> None:
             if n != 1:
                 sys.exit(f"build_directory: {rel}: expected 1 match, found {n}: {old[:60]!r}")
             text = text.replace(old, new)
-        text = text.replace("lexicon.tsv", "lexicon.md").replace("variants.tsv", "variants.md")
+        for t in ("lexicon", "variants", "pronounce", "hazards"):
+            text = text.replace(f"{t}.tsv", f"{t}.md")
         for bad in ("kn_colloquial", "python3", "SKILL_DIR", ".tsv"):
             if bad in text:
                 sys.exit(f"build_directory: {rel} still mentions {bad!r}; add an edit for it")
@@ -104,6 +117,15 @@ def build(dest: Path) -> None:
     (skill / "references" / "variants.md").write_text(tsv_to_md(
         SRC / "references" / "variants.tsv", "Spelling variants → canonical",
         "STT and chat spellings mapped to one canonical spoken spelling."), encoding="utf-8")
+
+    (skill / "references" / "pronounce.md").write_text(tsv_to_md(
+        SRC / "references" / "pronounce.tsv", "Pronunciation respellings",
+        "What to send the TTS engine in place of a written form. Use only `approved` rows; "
+        "`ipa` is for eleven_v3/v4 inline IPA between slashes."), encoding="utf-8")
+    (skill / "references" / "hazards.tsv".replace(".tsv", ".md")).write_text(tsv_to_md(
+        SRC / "references" / "hazards.tsv", "Pronunciation hazards by engine",
+        "One row per way an engine can get Kannada wrong. `find` is the letter pattern, `fix_to` its respelling, "
+        "and each engine column holds a status from pronunciation.md."), encoding="utf-8")
 
     (dest / ".claude-plugin").mkdir()
     manifest = json.loads((ROOT / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))

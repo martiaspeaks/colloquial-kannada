@@ -38,6 +38,8 @@ Pick one style per product and write it into the agent prompt.
 
 ## 4. Pronunciation fixes
 
+Read `pronunciation.md` first. It covers what a probe measured on eleven_v4, the fix ladder (spelling, respelling, inline IPA, pronunciation dictionary), and how to probe a new voice. In short: the engine reads Kannada letters faithfully, so most errors are text that does not match speech.
+
 When the engine mispronounces a specific word (brand names, place names, a contracted form it keeps "correcting"):
 1. Try a respelling first (ಬೆಂಗ್ಳೂರು vs ಬೆಂಗಳೂರು, ಸಖತ್ vs ಸಖತ್ತು).
 2. If the engine supports a pronunciation dictionary or alias list (ElevenLabs has pronunciation dictionaries, for example), add the word there so every script gets the fix.
@@ -71,6 +73,7 @@ Run these through any new engine or voice before production and listen for: adde
 
 | Date | Engine / model / voice | Result |
 |---|---|---|
+| 2026-12-13 | ElevenLabs eleven_v4, "Benne - Natural Funny Actor" (lEcOLYA6uGqpioOUzUlR), 15-line pronunciation probe | Measured with Praat: final -a kept on names (ರಾಮ, not Raam); ಳ, ಣ, ಟ, ಡ retroflex; double consonants held. ಋ comes out Hindi "ri" (ಕೃಷ್ಣ); ಕ್ರುಷ್ಣ gives "ru". Inline IPA (/raːma/) sounded the same as the script. Short ಎ/ಒ, ಂ, ಜ್ಞ, ಃ and glides still need a native ear. Details: `pronunciation.md`. |
 | 2026-12-13 | ElevenLabs eleven_v4, "Benne - Natural Funny Actor" (lEcOLYA6uGqpioOUzUlR) | Kannada names written in Latin get an English vowel: "Kanteerava" came out as Khan/Can, "Vidhana Soudha" got a full final -a, "Follow maadi" stayed bookish. Write every Kannada word and place name in Kannada script (ಕಂಠೀರವ, ವಿಧಾನ್ ಸೌಧ, ಫಾಲೋ ಮಾಡ್ ಗುರು); English words can stay Latin. Native speaker approved the re-voiced lines. |
 | 2026-12-12 | ElevenLabs eleven_v4, "Kampana - Polite Helpful Agent" (wfWsQvhfrjjDqNkSrkBN) | Word-final half consonants say correctly as written: ನಂಗ್, ನಿಮಿಗ್, ಬರಕ್, ನೋಡಕ್. No joining or respelling needed. Native speaker approved lines 2, 3, 9 of the probe. |
 
