@@ -33,47 +33,47 @@ What to send the TTS engine in place of a written form. Use only `approved` rows
 | Sheshadripuram | ಶೇಷಾದ್ರಿಪುರಂ |  | approved | same |
 | KR Puram | ಕೆ ಆರ್ ಪುರಂ |  | approved | said Kerpuram; keeps the final m. Native speaker, places probe on Benne, 2026-12-13. |
 | K R Puram | ಕೆ ಆರ್ ಪುರಂ |  | approved | same |
-| Jalahalli | ಜಾಲ್ಹಳ್ಳಿ |  | candidate | spoken form not corrected on the places probe, 2026-12-13; confirm before approving |
-| ಜಾಲಹಳ್ಳಿ | ಜಾಲ್ಹಳ್ಳಿ |  | candidate | same |
-| Sahakarnagar | ಸಹಕಾರ್ನಗರ್ |  | candidate | spoken form not corrected on the places probe, 2026-12-13; confirm before approving |
-| ಸಹಕಾರನಗರ | ಸಹಕಾರ್ನಗರ್ |  | candidate | same |
-| RT Nagar | ಆರ್ ಟಿ ನಗರ್ |  | candidate | spoken form not corrected on the places probe, 2026-12-13; confirm before approving |
-| ಆರ್ ಟಿ ನಗರ | ಆರ್ ಟಿ ನಗರ್ |  | candidate | same |
-| Hesaraghatta | ಹೆಸರ್ಘಟ್ಟ |  | candidate | spoken form not corrected on the places probe, 2026-12-13; confirm before approving |
-| ಹೆಸರಘಟ್ಟ | ಹೆಸರ್ಘಟ್ಟ |  | candidate | same |
-| Sampangi Ramanagar | ಸಂಪಂಗಿ ರಾಮ್ನಗರ್ |  | candidate | spoken form not corrected on the places probe, 2026-12-13; confirm before approving |
-| ಸಂಪಂಗಿ ರಾಮನಗರ | ಸಂಪಂಗಿ ರಾಮ್ನಗರ್ |  | candidate | same |
-| Sadashivanagar | ಸದಾಶಿವ್ನಗರ್ |  | candidate | spoken form not corrected on the places probe, 2026-12-13; confirm before approving |
-| ಸದಾಶಿವನಗರ | ಸದಾಶಿವ್ನಗರ್ |  | candidate | same |
-| Shivajinagar | ಶಿವಾಜಿನಗರ್ |  | candidate | spoken form not corrected on the places probe, 2026-12-13; confirm before approving |
-| ಶಿವಾಜಿನಗರ | ಶಿವಾಜಿನಗರ್ |  | candidate | same |
-| Gandhinagar | ಗಾಂಧಿನಗರ್ |  | candidate | spoken form not corrected on the places probe, 2026-12-13; confirm before approving |
-| ಗಾಂಧಿನಗರ | ಗಾಂಧಿನಗರ್ |  | candidate | same |
-| Chickpet | ಚಿಕ್ಪೇಟೆ |  | candidate | spoken form not corrected on the places probe, 2026-12-13; confirm before approving |
-| ಚಿಕ್ಕಪೇಟೆ | ಚಿಕ್ಪೇಟೆ |  | candidate | same |
-| Chamarajpet | ಚಾಮ್ರಾಜ್ಪೇಟೆ |  | candidate | spoken form not corrected on the places probe, 2026-12-13; confirm before approving |
-| ಚಾಮರಾಜಪೇಟೆ | ಚಾಮ್ರಾಜ್ಪೇಟೆ |  | candidate | same |
-| Jayanagar | ಜಯನಗರ್ |  | candidate | spoken form not corrected on the places probe, 2026-12-13; confirm before approving |
-| ಜಯನಗರ | ಜಯನಗರ್ |  | candidate | same |
-| JP Nagar | ಜೆ ಪಿ ನಗರ್ |  | candidate | spoken form not corrected on the places probe, 2026-12-13; confirm before approving |
-| ಜೆ ಪಿ ನಗರ | ಜೆ ಪಿ ನಗರ್ |  | candidate | same |
-| Bannerghatta | ಬನ್ನೇರ್ಘಟ್ಟ |  | candidate | spoken form not corrected on the places probe, 2026-12-13; confirm before approving |
-| ಬನ್ನೇರುಘಟ್ಟ | ಬನ್ನೇರ್ಘಟ್ಟ |  | candidate | same |
-| Domlur | ದೊಮ್ಲೂರು |  | candidate | spoken form not corrected on the places probe, 2026-12-13; confirm before approving |
-| ದೊಮ್ಮಲೂರು | ದೊಮ್ಲೂರು |  | candidate | same |
-| Marathahalli | ಮಾರತ್ಹಳ್ಳಿ |  | candidate | spoken form not corrected on the places probe, 2026-12-13; confirm before approving |
-| ಮಾರತ್ತಹಳ್ಳಿ | ಮಾರತ್ಹಳ್ಳಿ |  | candidate | same |
-| Banaswadi | ಬಾಣಸ್ವಾಡಿ |  | candidate | spoken form not corrected on the places probe, 2026-12-13; confirm before approving |
-| ಬಾಣಸವಾಡಿ | ಬಾಣಸ್ವಾಡಿ |  | candidate | same |
-| Kalyan Nagar | ಕಲ್ಯಾಣ್ನಗರ್ |  | candidate | spoken form not corrected on the places probe, 2026-12-13; confirm before approving |
-| ಕಲ್ಯಾಣನಗರ | ಕಲ್ಯಾಣ್ನಗರ್ |  | candidate | same |
-| Hoskote | ಹೊಸ್ಕೋಟೆ |  | candidate | spoken form not corrected on the places probe, 2026-12-13; confirm before approving |
-| ಹೊಸಕೋಟೆ | ಹೊಸ್ಕೋಟೆ |  | candidate | same |
-| Rajajinagar | ರಾಜಾಜಿನಗರ್ |  | candidate | spoken form not corrected on the places probe, 2026-12-13; confirm before approving |
-| ರಾಜಾಜಿನಗರ | ರಾಜಾಜಿನಗರ್ |  | candidate | same |
-| Vijayanagar | ವಿಜಯನಗರ್ |  | candidate | spoken form not corrected on the places probe, 2026-12-13; confirm before approving |
-| ವಿಜಯನಗರ | ವಿಜಯನಗರ್ |  | candidate | same |
-| Yeshwanthpur | ಯಶ್ವಂತ್ಪುರ |  | candidate | spoken form not corrected on the places probe, 2026-12-13; confirm before approving |
-| ಯಶವಂತಪುರ | ಯಶ್ವಂತ್ಪುರ |  | candidate | same |
-| Nagarbhavi | ನಾಗರ್ಬಾವಿ |  | candidate | spoken form not corrected on the places probe, 2026-12-13; confirm before approving |
-| ನಾಗರಬಾವಿ | ನಾಗರ್ಬಾವಿ |  | candidate | same |
+| Jalahalli | ಜಾಲ್ಹಳ್ಳಿ |  | approved | spoken form, approved by a native speaker on the places probe (Benne), 2026-12-13. |
+| ಜಾಲಹಳ್ಳಿ | ಜಾಲ್ಹಳ್ಳಿ |  | approved | same |
+| Sahakarnagar | ಸಹಕಾರ್ನಗರ್ |  | approved | spoken form, approved by a native speaker on the places probe (Benne), 2026-12-13. |
+| ಸಹಕಾರನಗರ | ಸಹಕಾರ್ನಗರ್ |  | approved | same |
+| RT Nagar | ಆರ್ ಟಿ ನಗರ್ |  | approved | spoken form, approved by a native speaker on the places probe (Benne), 2026-12-13. |
+| ಆರ್ ಟಿ ನಗರ | ಆರ್ ಟಿ ನಗರ್ |  | approved | same |
+| Hesaraghatta | ಹೆಸರ್ಘಟ್ಟ |  | approved | spoken form, approved by a native speaker on the places probe (Benne), 2026-12-13. |
+| ಹೆಸರಘಟ್ಟ | ಹೆಸರ್ಘಟ್ಟ |  | approved | same |
+| Sampangi Ramanagar | ಸಂಪಂಗಿ ರಾಮ್ನಗರ್ |  | approved | spoken form, approved by a native speaker on the places probe (Benne), 2026-12-13. |
+| ಸಂಪಂಗಿ ರಾಮನಗರ | ಸಂಪಂಗಿ ರಾಮ್ನಗರ್ |  | approved | same |
+| Sadashivanagar | ಸದಾಶಿವ್ನಗರ್ |  | approved | spoken form, approved by a native speaker on the places probe (Benne), 2026-12-13. |
+| ಸದಾಶಿವನಗರ | ಸದಾಶಿವ್ನಗರ್ |  | approved | same |
+| Shivajinagar | ಶಿವಾಜಿನಗರ್ |  | approved | spoken form, approved by a native speaker on the places probe (Benne), 2026-12-13. |
+| ಶಿವಾಜಿನಗರ | ಶಿವಾಜಿನಗರ್ |  | approved | same |
+| Gandhinagar | ಗಾಂಧಿನಗರ್ |  | approved | spoken form, approved by a native speaker on the places probe (Benne), 2026-12-13. |
+| ಗಾಂಧಿನಗರ | ಗಾಂಧಿನಗರ್ |  | approved | same |
+| Chickpet | ಚಿಕ್ಪೇಟೆ |  | approved | spoken form, approved by a native speaker on the places probe (Benne), 2026-12-13. |
+| ಚಿಕ್ಕಪೇಟೆ | ಚಿಕ್ಪೇಟೆ |  | approved | same |
+| Chamarajpet | ಚಾಮ್ರಾಜ್ಪೇಟೆ |  | approved | spoken form, approved by a native speaker on the places probe (Benne), 2026-12-13. |
+| ಚಾಮರಾಜಪೇಟೆ | ಚಾಮ್ರಾಜ್ಪೇಟೆ |  | approved | same |
+| Jayanagar | ಜಯನಗರ್ |  | approved | spoken form, approved by a native speaker on the places probe (Benne), 2026-12-13. |
+| ಜಯನಗರ | ಜಯನಗರ್ |  | approved | same |
+| JP Nagar | ಜೆ ಪಿ ನಗರ್ |  | approved | spoken form, approved by a native speaker on the places probe (Benne), 2026-12-13. |
+| ಜೆ ಪಿ ನಗರ | ಜೆ ಪಿ ನಗರ್ |  | approved | same |
+| Bannerghatta | ಬನ್ನೇರ್ಘಟ್ಟ |  | approved | spoken form, approved by a native speaker on the places probe (Benne), 2026-12-13. |
+| ಬನ್ನೇರುಘಟ್ಟ | ಬನ್ನೇರ್ಘಟ್ಟ |  | approved | same |
+| Domlur | ದೊಮ್ಲೂರು |  | approved | spoken form, approved by a native speaker on the places probe (Benne), 2026-12-13. |
+| ದೊಮ್ಮಲೂರು | ದೊಮ್ಲೂರು |  | approved | same |
+| Marathahalli | ಮಾರತ್ಹಳ್ಳಿ |  | approved | spoken form, approved by a native speaker on the places probe (Benne), 2026-12-13. |
+| ಮಾರತ್ತಹಳ್ಳಿ | ಮಾರತ್ಹಳ್ಳಿ |  | approved | same |
+| Banaswadi | ಬಾಣಸ್ವಾಡಿ |  | approved | spoken form, approved by a native speaker on the places probe (Benne), 2026-12-13. |
+| ಬಾಣಸವಾಡಿ | ಬಾಣಸ್ವಾಡಿ |  | approved | same |
+| Kalyan Nagar | ಕಲ್ಯಾಣ್ನಗರ್ |  | approved | spoken form, approved by a native speaker on the places probe (Benne), 2026-12-13. |
+| ಕಲ್ಯಾಣನಗರ | ಕಲ್ಯಾಣ್ನಗರ್ |  | approved | same |
+| Hoskote | ಹೊಸ್ಕೋಟೆ |  | approved | spoken form, approved by a native speaker on the places probe (Benne), 2026-12-13. |
+| ಹೊಸಕೋಟೆ | ಹೊಸ್ಕೋಟೆ |  | approved | same |
+| Rajajinagar | ರಾಜಾಜಿನಗರ್ |  | approved | spoken form, approved by a native speaker on the places probe (Benne), 2026-12-13. |
+| ರಾಜಾಜಿನಗರ | ರಾಜಾಜಿನಗರ್ |  | approved | same |
+| Vijayanagar | ವಿಜಯನಗರ್ |  | approved | spoken form, approved by a native speaker on the places probe (Benne), 2026-12-13. |
+| ವಿಜಯನಗರ | ವಿಜಯನಗರ್ |  | approved | same |
+| Yeshwanthpur | ಯಶ್ವಂತ್ಪುರ |  | approved | spoken form, approved by a native speaker on the places probe (Benne), 2026-12-13. |
+| ಯಶವಂತಪುರ | ಯಶ್ವಂತ್ಪುರ |  | approved | same |
+| Nagarbhavi | ನಾಗರ್ಬಾವಿ |  | approved | spoken form, approved by a native speaker on the places probe (Benne), 2026-12-13. |
+| ನಾಗರಬಾವಿ | ನಾಗರ್ಬಾವಿ |  | approved | same |
