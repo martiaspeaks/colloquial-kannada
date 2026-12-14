@@ -12,10 +12,10 @@ id	area	english	kannada	spoken
 11	North	RT Nagar	ಆರ್ ಟಿ ನಗರ	ಆರ್ ಟಿ ನಗರ್
 12	North	Mathikere	ಮತ್ತಿಕೆರೆ	ಮತ್ತಿಕೆರೆ
 13	North	Hesaraghatta	ಹೆಸರಘಟ್ಟ	ಹೆಸರ್ಘಟ್ಟ
-14	North	Devanahalli	ದೇವನಹಳ್ಳಿ	ದೇವನ್ಹಳ್ಳಿ
+14	North	Devanahalli	ದೇವನಹಳ್ಳಿ	ದೇವ್ನಳ್ಳಿ
 15	Central	Sampangi Ramanagar	ಸಂಪಂಗಿ ರಾಮನಗರ	ಸಂಪಂಗಿ ರಾಮ್ನಗರ್
-16	Central	Malleshwaram	ಮಲ್ಲೇಶ್ವರಂ	ಮಲ್ಲೇಶ್ವರ
-17	Central	Seshadripuram	ಶೇಷಾದ್ರಿಪುರಂ	ಶೇಷಾದ್ರಿಪುರ
+16	Central	Malleshwaram	ಮಲ್ಲೇಶ್ವರಂ	ಮಲ್ಲೇಶ್ವರಂ
+17	Central	Seshadripuram	ಶೇಷಾದ್ರಿಪುರಂ	ಶೇಷಾದ್ರಿಪುರಂ
 18	Central	Sadashivanagar	ಸದಾಶಿವನಗರ	ಸದಾಶಿವ್ನಗರ್
 19	Central	Shivajinagar	ಶಿವಾಜಿನಗರ	ಶಿವಾಜಿನಗರ್
 20	Central	Gandhinagar	ಗಾಂಧಿನಗರ	ಗಾಂಧಿನಗರ್
@@ -31,24 +31,24 @@ id	area	english	kannada	spoken
 30	South	JP Nagar	ಜೆ ಪಿ ನಗರ	ಜೆ ಪಿ ನಗರ್
 31	South	Banashankari	ಬನಶಂಕರಿ	ಬನಶಂಕರಿ
 32	South	Kumaraswamy Layout	ಕುಮಾರಸ್ವಾಮಿ ಲೇಔಟ್	ಕುಮಾರಸ್ವಾಮಿ ಲೇಔಟ್
-33	South	Uttarahalli	ಉತ್ತರಹಳ್ಳಿ	ಉತ್ತರ್ಹಳ್ಳಿ
+33	South	Uttarahalli	ಉತ್ತರಹಳ್ಳಿ	ಉತ್ತರಳ್ಳಿ
 34	South	Bannerghatta	ಬನ್ನೇರುಘಟ್ಟ	ಬನ್ನೇರ್ಘಟ್ಟ
 35	South	Begur	ಬೇಗೂರು	ಬೇಗೂರು
-36	South	Bommanahalli	ಬೊಮ್ಮನಹಳ್ಳಿ	ಬೊಮ್ಮನ್ಹಳ್ಳಿ
+36	South	Bommanahalli	ಬೊಮ್ಮನಹಳ್ಳಿ	ಬೊಮ್ನಳ್ಳಿ
 37	South	Silk Board	ಸಿಲ್ಕ್ ಬೋರ್ಡ್	ಸಿಲ್ಕ್ ಬೋರ್ಡ್
 38	South	Madiwala	ಮಡಿವಾಳ	ಮಡಿವಾಳ
 39	South	Koramangala	ಕೋರಮಂಗಲ	ಕೋರಮಂಗಲ
 40	South	Kanakapura	ಕನಕಪುರ	ಕನಕಪುರ
-41	East	Indiranagar	ಇಂದಿರಾನಗರ	ಇಂದಿರಾನಗರ್
+41	East	Indiranagar	ಇಂದಿರಾನಗರ	ಇಂದ್ರಾನಗರ್
 42	East	Halasuru	ಹಲಸೂರು	ಹಲಸೂರು
 43	East	Domlur	ದೊಮ್ಮಲೂರು	ದೊಮ್ಲೂರು
 44	East	Ejipura	ಈಜಿಪುರ	ಈಜಿಪುರ
 45	East	Bellandur	ಬೆಳ್ಳಂದೂರು	ಬೆಳ್ಳಂದೂರು
 46	East	Marathahalli	ಮಾರತ್ತಹಳ್ಳಿ	ಮಾರತ್ಹಳ್ಳಿ
 47	East	Banaswadi	ಬಾಣಸವಾಡಿ	ಬಾಣಸ್ವಾಡಿ
-48	East	Kammanahalli	ಕಮ್ಮನಹಳ್ಳಿ	ಕಮ್ಮನ್ಹಳ್ಳಿ
+48	East	Kammanahalli	ಕಮ್ಮನಹಳ್ಳಿ	ಕಮ್ನಳ್ಳಿ
 49	East	Kalyan Nagar	ಕಲ್ಯಾಣನಗರ	ಕಲ್ಯಾಣ್ನಗರ್
-50	East	KR Puram	ಕೆ ಆರ್ ಪುರಂ	ಕೆ ಆರ್ ಪುರ
+50	East	KR Puram	ಕೆ ಆರ್ ಪುರಂ	ಕೆ ಆರ್ ಪುರಂ
 51	East	Hoskote	ಹೊಸಕೋಟೆ	ಹೊಸ್ಕೋಟೆ
 52	West	Rajajinagar	ರಾಜಾಜಿನಗರ	ರಾಜಾಜಿನಗರ್
 53	West	Vijayanagar	ವಿಜಯನಗರ	ವಿಜಯನಗರ್

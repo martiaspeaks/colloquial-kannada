@@ -3,7 +3,7 @@ vocalic-r	ೃ	್ರು	rare	candidate	ಋ-sign. Engine says Hindi "ri" (ಕೃ�
 vocalic-r-letter	ಋ	ರು	rare	candidate	Same as vocalic-r, for the independent letter (ಋಷಿ → ರುಷಿ).
 visarga	ಃ		rare	untested	ದುಃಖ came out with a held k (145 ms closure), like ದುಕ್ಖ. Pick the spelling by ear.
 jnya	ಜ್ಞ		rare	untested	ಜ್ಞಾನ and ಜ್ನಾನ sounded alike to the meter; Kannada "jñāna" vs Hindi "gyaan" needs an ear.
-anusvara-final	ಂ(?![ಀ-೿])	ಮ್	rare	untested	Word-final ಂ (ಮೇಡಂ). Compare with ಮೇಡಮ್ by ear.
+anusvara-final	ಂ(?![ಀ-೿])	ಮ್	rare	ok	Word-final ಂ (ಮೇಡಂ). Native ear, places probe 2026-12-13: ಮಲ್ಲೇಶ್ವರಂ, ಶೇಷಾದ್ರಿಪುರಂ, ಕೆ ಆರ್ ಪುರಂ said with the m; keep the ಂ, never clip it.
 schwa-final			common	ok	Final -a kept on ರಾಮ, ಭೀಮ, ಅರ್ಜುನ, ಕರ್ಣ (about 200 ms of a after the last consonant). No Hindi "Raam". Inline IPA gave the same result.
 retroflex			common	ok	ಳ/ಲ, ಟ/ತ, ಡ/ದ contrasts all present (F3 200-800 Hz lower on the retroflex). ಣ retroflex too.
 gemination			common	ok	ಮೊನ್ನೆ nasal 150 ms vs ಮೊನೆ 70 ms; ಹತ್ತು closure 200 ms.
