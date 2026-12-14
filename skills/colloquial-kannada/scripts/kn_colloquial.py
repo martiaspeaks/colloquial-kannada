@@ -196,6 +196,11 @@ CASUAL_RULES = [
 
 LU_RULE = re.compile(f"{SOW}{K}*{C}ಲು{EOW}")
 
+# "can't do X": the purpose form and ಆಗಲ್ಲ fuse into one word, ಹೋಗೋಕ್ಕಾಗಲ್ಲ (not ಹೋಗಕ್ ಆಗಲ್ಲ).
+# Native-checked for ಹೋಗು only (2026-12-13). Add a stem here only after a native speaker confirms it.
+ABILITY_FUSED = "ಹೋಗ"
+ABILITY_RULE = _r(f"{SOW}({ABILITY_FUSED})ಕ್ ಆಗಲ್ಲ{EOW}", r"\1ೋಕ್ಕಾಗಲ್ಲ")
+
 
 def convert_text(text: str, level: str = "casual") -> str:
     text = nfc(text)
@@ -205,6 +210,7 @@ def convert_text(text: str, level: str = "casual") -> str:
     for pat, rep in MORPH_RULES:
         text = pat.sub(rep, text)
     text = LU_RULE.sub(_lu_purpose, text)
+    text = ABILITY_RULE[0].sub(ABILITY_RULE[1], text)
     if LEVELS[level] >= LEVELS["casual"]:
         for pat, rep in CASUAL_RULES:
             text = pat.sub(rep, text)
@@ -248,6 +254,7 @@ NORM_RULES = [
 
 # approximate spoken → formal, for search/analytics. Lossy by design.
 FORMAL_RULES = [
+    _r(f"ೋಕ್ಕಾಗಲ್ಲ{EOW}", "ಲು ಆಗುವುದಿಲ್ಲ"),
     _r(f"ಂತೀನಿ{EOW}", "ನ್ನುತ್ತೇನೆ"),
     _r(f"ೀತೀನಿ{EOW}", "ಿಯುತ್ತೇನೆ"),
     _r(f"್ತಿದೀನಿ{EOW}", "ುತ್ತಿದ್ದೇನೆ"),
@@ -311,6 +318,7 @@ def normalize_text(text: str, to: str) -> str:
         text = pat.sub(rep, text)
     for pat, rep in NORM_RULES:
         text = pat.sub(rep, text)
+    text = ABILITY_RULE[0].sub(ABILITY_RULE[1], text)
     if to == "formal":
         # reverse lexicon (neutral + casual entries, whole words only)
         rev = []

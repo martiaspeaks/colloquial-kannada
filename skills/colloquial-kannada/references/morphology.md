@@ -67,6 +67,7 @@ Stem effects:
 | ಮಾಡಬೇಡಿ | ಮಾಡ್ಬೇಡಿ |
 | ತಿಳಿದಿಲ್ಲ | ಗೊತ್ತಿಲ್ಲ (lexicon) |
 | ಸಾಧ್ಯವಿಲ್ಲ | ಆಗಲ್ಲ (restructure: ನಂಗ್ ಬರಕ್ ಆಗಲ್ಲ) |
+| ಹೋಗಲು ಆಗುವುದಿಲ್ಲ | ಹೋಗೋಕ್ಕಾಗಲ್ಲ (one word; native-checked for ಹೋಗು only, other verbs keep ಮಾಡಕ್ ಆಗಲ್ಲ until checked) |
 | ಇಲ್ಲದಿದ್ದರೆ | ಇಲ್ಲಾಂದ್ರೆ / ಇಲ್ದಿದ್ರೆ |
 
 ## 5. Non-finite forms (auto)
