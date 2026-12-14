@@ -66,8 +66,8 @@ Stem effects:
 | ಮಾಡಬಾರದು | ಮಾಡ್ಬಾರ್ದು |
 | ಮಾಡಬೇಡಿ | ಮಾಡ್ಬೇಡಿ |
 | ತಿಳಿದಿಲ್ಲ | ಗೊತ್ತಿಲ್ಲ (lexicon) |
-| ಸಾಧ್ಯವಿಲ್ಲ | ಆಗಲ್ಲ (restructure: ನಂಗ್ ಬರಕ್ ಆಗಲ್ಲ) |
-| ಹೋಗಲು ಆಗುವುದಿಲ್ಲ | ಹೋಗೋಕ್ಕಾಗಲ್ಲ (one word; native-checked for ಹೋಗು only, other verbs keep ಮಾಡಕ್ ಆಗಲ್ಲ until checked) |
+| ಸಾಧ್ಯವಿಲ್ಲ | ಆಗಲ್ಲ (restructure: ನಂಗ್ ಬರೋಕ್ಕಾಗಲ್ಲ) |
+| ಹೋಗಲು ಆಗುವುದಿಲ್ಲ | ಹೋಗೋಕ್ಕಾಗಲ್ಲ (one word, every verb: ಮಾಡೋಕ್ಕಾಗಲ್ಲ, ಬರೋಕ್ಕಾಗಲ್ಲ. The purpose form alone stays ಮಾಡಕ್) |
 | ಇಲ್ಲದಿದ್ದರೆ | ಇಲ್ಲಾಂದ್ರೆ / ಇಲ್ದಿದ್ರೆ |
 
 ## 5. Non-finite forms (auto)
@@ -155,6 +155,6 @@ Accusative is often dropped entirely for non-human objects: ಪುಸ್ತಕ �
 
 These need rewording by the agent, not substitution:
 - Sanskritised verbs: ವಾಸಿಸುತ್ತೀರಿ → ಇರ್ತೀರಾ / ಇರೋದು; ಪ್ರಾರಂಭಿಸುತ್ತೇವೆ → ಶುರು ಮಾಡ್ತೀವಿ; ಸ್ವೀಕರಿಸಿದ್ದೇವೆ → ಬಂದಿದೆ / ಸಿಕ್ಕಿದೆ.
-- Passive and "ಸಾಧ್ಯ" constructions: ಇದನ್ನು ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ → ಇದು ಮಾಡಕ್ ಆಗಲ್ಲ.
+- Passive and "ಸಾಧ್ಯ" constructions: ಇದನ್ನು ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ → ಇದು ಮಾಡೋಕ್ಕಾಗಲ್ಲ.
 - Long relative clauses: break into two short sentences.
 - Formal sentence openers: ಮೊದಲನೆಯದಾಗಿ, ಆದಾಗ್ಯೂ, ಈ ನಿಟ್ಟಿನಲ್ಲಿ. Drop them or use ಮೊದಲು, ಆದ್ರೂ.

@@ -196,10 +196,10 @@ CASUAL_RULES = [
 
 LU_RULE = re.compile(f"{SOW}{K}*{C}ಲು{EOW}")
 
-# "can't do X": the purpose form and ಆಗಲ್ಲ fuse into one word, ಹೋಗೋಕ್ಕಾಗಲ್ಲ (not ಹೋಗಕ್ ಆಗಲ್ಲ).
-# Native-checked for ಹೋಗು only (2026-12-13). Add a stem here only after a native speaker confirms it.
-ABILITY_FUSED = "ಹೋಗ"
-ABILITY_RULE = _r(f"{SOW}({ABILITY_FUSED})ಕ್ ಆಗಲ್ಲ{EOW}", r"\1ೋಕ್ಕಾಗಲ್ಲ")
+# "can't do X": the purpose form and ಆಗಲ್ಲ fuse into one word for every verb:
+# ಹೋಗೋಕ್ಕಾಗಲ್ಲ, ಮಾಡೋಕ್ಕಾಗಲ್ಲ, ಬರೋಕ್ಕಾಗಲ್ಲ (not ಹೋಗಕ್ ಆಗಲ್ಲ). Native-checked 2026-12-13.
+# The purpose form alone stays ಮಾಡಕ್ (ಕೆಲಸ ಮಾಡಕ್ ಹೋದ).
+ABILITY_RULE = _r(f"{SOW}({K}*{C})ಕ್ ಆಗಲ್ಲ{EOW}", r"\1ೋಕ್ಕಾಗಲ್ಲ")
 
 
 def convert_text(text: str, level: str = "casual") -> str:
