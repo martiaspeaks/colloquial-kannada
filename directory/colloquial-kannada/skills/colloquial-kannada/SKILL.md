@@ -1,6 +1,6 @@
 ---
 name: colloquial-kannada
-description: Write, convert and check spoken, conversational Kannada (ಆಡುಭಾಷೆ) instead of bookish written Kannada, e.g. "ಮುಗಿದ್ಮೇಲೆ" not "ಮುಗಿದ ನಂತರ", "ಮಾಡ್ತೀನಿ" not "ಮಾಡುತ್ತೇನೆ". Use for voice-agent and chatbot replies, TTS scripts, dubbing, reel or ad voiceovers, film or series dialogue, WhatsApp-style or Kanglish (romanized) chat, and for cleaning or normalizing Kannada STT transcripts. Triggers on "colloquial Kannada", "spoken Kannada", "conversational Kannada", "Bengaluru Kannada", "Kanglish", "natural Kannada", "not textbook Kannada", "Kannada voice agent", "Kannada TTS/STT".
+description: Write, convert and check spoken, conversational Kannada (ಆಡುಭಾಷೆ) instead of bookish written Kannada, e.g. "ಮುಗಿದ್ಮೇಲೆ" not "ಮುಗಿದ ನಂತರ", "ಮಾಡ್ತೀನಿ" not "ಮಾಡುತ್ತೇನೆ". Use for voice-agent and chatbot replies, TTS scripts, dubbing, reel or ad voiceovers, film or series dialogue, WhatsApp-style or Kanglish (romanized) chat, for fixing words a Kannada TTS voice mispronounces, and for cleaning or normalizing Kannada STT transcripts. Triggers on "colloquial Kannada", "spoken Kannada", "conversational Kannada", "Bengaluru Kannada", "Kanglish", "natural Kannada", "not textbook Kannada", "Kannada voice agent", "Kannada TTS/STT", "Kannada pronunciation", "mispronounced".
 metadata:
   version: "0.1.0"
 ---
@@ -57,7 +57,9 @@ Most of the bookish feel comes from a small set of forms. Fix these and the text
 3. Add the pragmatic layer sparingly: ಸ್ವಲ್ಪ, ಒಂದ್ ನಿಮಿಷ, ಅಲ್ವಾ, ಅಂತೆ, ಹೂಂ, ಆಯ್ತು, ಸರ್/ಮೇಡಂ (see `references/discourse.md`). One or two per turn, not every line.
 4. Check the draft against the core moves above and `references/morphology.md`. Every bookish form (ುತ್ತೇನೆ, ಲು, ುವುದಿಲ್ಲ, ದ ನಂತರ, ನನಗೆ) gets its spoken form, or is kept on purpose.
 
-5. For a voice pipeline, also follow `references/tts.md` (numbers, English words, virama-final words, pauses).
+5. For a voice pipeline, also follow `references/tts.md` (numbers, English words, virama-final words, pauses) and `references/pronunciation.md`.
+6. Before any TTS call, apply the approved respellings in `references/pronounce.md` and the engine fixes in `references/hazards.md`, and remove every digit, symbol, abbreviation and Kannada word in Latin letters.
+
 
 ### 2. Converting existing formal text
 
@@ -90,5 +92,7 @@ Read `references/agent-prompt.md`: a ready system prompt with few-shot pairs for
 - A user's romanized correction ("madguru", "metrilla") is a pronunciation. Turn it into Kannada script (ಮಾಡ್ ಗುರು, ಮೀಟ್ರಿಲ್ಲ) before it goes to the engine or the lexicon.
 
 ## Keeping it improving
+
+When a word comes out wrong on the engine, read `references/pronunciation.md` first: most mispronunciations are spelling that does not match speech, not the engine. Add the fix to `references/pronounce.md` (status `approved` only once the speaker has heard it right), or to the engine's column in `references/hazards.md` for a letter-level bias.
 
 When the user corrects a word or form, add it to `references/lexicon.md` (formal, spoken, level, note) or to the variant list in `references/variants.md`, and keep using it in this conversation. Corrections can also be sent to the project on GitHub. Native-speaker corrections beat these rules; the tables are a starting point, not an authority.

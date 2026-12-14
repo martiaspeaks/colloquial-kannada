@@ -55,6 +55,8 @@ python3 $S convert input.txt              # rewrite written Kannada as spoken
 python3 $S convert --level mix input.txt  # also swap in everyday English words (ಸಮಯ → ಟೈಮ್)
 python3 $S normalize transcript.txt       # clean STT output: one spelling per word
 python3 $S roman --style chat text.txt    # Kannada script → Kanglish (mugidmele)
+python3 $S tts script.txt                 # pronunciation layer: respell for the TTS engine, list what needs an ear
+python3 $S pls > kannada.pls             # approved respellings as an ElevenLabs pronunciation dictionary
 python3 $S test                           # run the regression cases
 ```
 
@@ -75,19 +77,25 @@ skills/colloquial-kannada/
     discourse.md            particles, fillers, politeness, English code-mixing
     dialects.md             Mandya, North Karnataka, coastal (only when asked)
     tts.md                  writing for TTS, test lines, verified engines
+    pronunciation.md        why TTS mispronounces Kannada, the fix ladder, probing a voice
+    pronounce.tsv           approved respellings sent to the engine (Kanteerava → ಕಂಠೀರವ)
+    hazards.tsv             letter-level engine biases, status per engine (ಋ said "ri")
     stt.md                  normalizing transcripts, evaluation
     romanized.md            Kanglish conventions
     agent-prompt.md         ready system prompt for a voice agent
     variants.tsv            STT spelling variants
-  scripts/kn_colloquial.py  lint / convert / normalize / roman / test
+  scripts/kn_colloquial.py  lint / convert / normalize / roman / tts / pls / test
   tests/cases.tsv           regression cases
+  tests/pronunciation_probe.tsv  15-line probe for a new TTS engine or voice
+tools/probe_measure.py      Praat measurements for a probe take (ri/ru, retroflex, held consonants)
+probes/                     probe takes: word timestamps and the listening sheet
 ```
 
 ## Scope and limits
 
 - **Default variety:** urban Bengaluru / Old Mysore spoken Kannada, polite ನೀವು register, moderate English mixing.
 - **Reviewed by:** one native Bengaluru speaker so far. The regional notes in `dialects.md` are unreviewed. Corrections welcome.
-- **TTS verified on:** ElevenLabs `eleven_v4` with one Kannada voice. Other engines: run the test lines in `tts.md` first.
+- **TTS verified on:** ElevenLabs `eleven_v4` with three Kannada voices; one (Benne) also probed for pronunciation and measured. Other engines: run the probe in `pronunciation.md` first.
 - **Rule-based:** the converter uses hand-written rules, so it will miss forms and occasionally misfire on rare nouns. `lint` shows every change, so review its output.
 
 ## Contributing

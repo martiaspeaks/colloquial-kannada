@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kannada pronunciation probe</title>
+<meta name="claude:search" content="A listening sheet for a Kannada text-to-speech probe. Each row plays one short test line, says what to listen for and what an acoustic measurement found, and takes a verdict: sounds right, wrong, or the respelling is better. Verdicts copy out as a table. Like a QA checklist or an ear-training worksheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;800&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#eceff3);--mute:light-dark(#5b6470,#9aa3ae);--line:light-dark(#e3e6ea,#262b33);--red:#e6261f;--blue:#0a5cff;--amber:#ffb400;--green:#00a05a;--card:light-dark(#f6f7f9,#151a21)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,"Noto Sans Kannada",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 12px;font-weight:800}
+.lede{max-width:66ch;margin:0;color:var(--mute)}
+.lede b{color:var(--ink)}
+.track{position:relative;height:56px;margin:28px 0 8px;display:flex;gap:3px;align-items:stretch}
+.track button{flex:var(--w);border:0;border-radius:6px;background:var(--c);color:#fff;font:600 13px Figtree,sans-serif;cursor:pointer;padding:0}
+.track button:focus-visible,.row button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute)}
+.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.rows{display:grid;gap:12px}
+.row{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;padding:16px;border-radius:12px;background:var(--card);border-left:6px solid var(--c)}
+.play{width:56px;height:56px;border-radius:50%;border:0;background:var(--c);color:#fff;font-size:20px;cursor:pointer}
+.play.on{outline:4px solid var(--ink);outline-offset:2px}
+.kn{font:600 clamp(19px,2.6vw,24px)/1.4 "Noto Sans Kannada",sans-serif;margin:0 0 6px}
+.meta{font-size:15px;margin:0 0 4px}
+.meta span{color:var(--mute)}
+.meter{font-size:15px;margin:0 0 10px}
+.meter b{color:var(--c2)}
+.vote{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.vote label{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:22px;cursor:pointer;background:var(--bg);font-size:15px}
+.vote input{accent-color:var(--blue);width:18px;height:18px}
+.vote input[type=text]{flex:1 1 220px;min-height:44px;font:16px Figtree,"Noto Sans Kannada",sans-serif;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);accent-color:auto;width:auto;height:auto}
+.out{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:20px}
+.out button{min-height:48px;padding:0 22px;border:0;border-radius:24px;background:var(--ink);color:var(--bg);font:700 16px Figtree,sans-serif;cursor:pointer}
+textarea{width:100%;min-height:140px;margin-top:12px;font:14px/1.5 ui-monospace,Menlo,monospace;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.small{font-size:14px;color:var(--mute)}
+@media(max-width:560px){.row{grid-template-columns:44px minmax(0,1fr);padding:12px}.play{width:44px;height:44px;font-size:16px}.track{height:44px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<section class="band"><div class="wrap">
+<h1>Does Benne say it right?</h1>
+<p class="lede">Fifteen test lines on ElevenLabs eleven_v4, voice Benne, one take. Each line isolates one way an engine can get Kannada wrong; where there is a <b>...</b> the first spelling is the plain one and the next is a candidate fix. The meter already checked what it can measure. <b>Your ear decides.</b> Tap a coloured block to hear that line, mark it, then copy the result back to Claude.</p>
+<div class="track" id="track" aria-label="Play a line"></div>
+<div class="key">
+<span style="--c:var(--green)"><i></i>meter: sounds right</span>
+<span style="--c:var(--red)"><i></i>meter: wrong as written</span>
+<span style="--c:var(--amber)"><i></i>meter can't tell, needs your ear</span>
+</div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<div class="rows" id="rows"></div>
+<div class="out">
+<button id="copy" type="button">Copy my verdicts</button>
+<span class="small" id="count"></span>
+</div>
+<textarea id="tsv" readonly aria-label="Verdicts as a table"></textarea>
+<p class="small">Audio: one 68-second take, 331 ElevenLabs credits, 13 Dec 2026. Meter: Praat formant and duration measurements; it confirms contrasts, not accent.</p>
+</div></section>
+
+<audio id="au" src="probe.mp3" preload="auto"></audio>
+<script>
+{
+const L = [
+ ["P01",0,7.25,"ರಾಮ, ಭೀಮ, ಅರ್ಜುನ, ಕರ್ಣ. ... /raːma/, /bʱiːma/, /ard͡ʒuna/, /karɳa/.","Hindi-style dropped final -a: Raam, Bheem, Arjun, Karn?","g","Final a is there on all four (about 0.2 s after the last consonant). The IPA version came out the same."],
+ ["P02",7.2,11.6,"ಕೆಲಸ ಜಾಸ್ತಿ ಇದೆ, ಸಮಯ ಇಲ್ಲ, ಜನ ತುಂಬಾ ಇದಾರೆ.","Final a kept on ಕೆಲಸ, ಸಮಯ, ಜನ, or clipped to kelas, samay, jan?","y","Not measured inside running speech."],
+ ["P03",11.6,17.9,"ಎರಡು, ಏಳು. ಕೊಡು, ಓದು. ಎಲ್ಲಿ, ಒಳ್ಳೆ, ಹೊಸ.","Short ಎ and ಒ stay short, distinct from long ಏ and ಓ?","y","Can't separate vowel length from phrase-final lengthening here."],
+ ["P04",17.9,23.7,"ಹಳ್ಳಿ, ಹಲ್ಲಿ. ಬಾಳೆ, ಬಾಲೆ. ಹೇಳಿ, ಮಳೆ.","ಳ different from ಲ in each pair?","g","ಳ is retroflex: F3 drops 386 Hz (ಹಳ್ಳಿ) and 214 Hz (ಬಾಳೆ) below ಲ."],
+ ["P05",23.7,27.3,"ಕಣ್ಣು, ಕನ್ನಡ. ಹಣ, ಬಾಣ.","ಣ different from ನ?","g","ಣ shows the retroflex dip in all words."],
+ ["P06",27.3,31.2,"ಆಟ, ಆತ. ಕಾಡು, ಕಾದು.","ಟ/ಡ (tongue curled) different from ತ/ದ (teeth)?","g","Strong contrast: about 790 Hz F3 gap in both pairs."],
+ ["P07",31.2,35.8,"ಮೊನೆ, ಮೊನ್ನೆ. ಹತ್ತು, ಗೊತ್ತಿಲ್ಲ, ಅಕ್ಕ.","Double consonants held long?","g","ಮೊನ್ನೆ nasal 150 ms vs ಮೊನೆ 70 ms; ಹತ್ತು closure 200 ms. ಗೊತ್ತಿಲ್ಲ only 90 ms: listen to that one."],
+ ["P08",35.8,41.7,"ಅಂತ, ಹಂಗೆ, ಸಂಬಳ, ಸಿಂಹ. ಮೇಡಂ ... ಮೇಡಮ್.","ಂ a real n/m, or a Hindi-style nasal vowel? ಮೇಡಂ vs ಮೇಡಮ್: any difference?","y","Not measured."],
+ ["P09",41.7,45.8,"ಕೃಷ್ಣ ... ಕ್ರುಷ್ಣ. ಮೃಗ ... ಮ್ರುಗ.","ಋ said 'ru' (Kannada) or 'ri' (Hindi)? Does the ರು spelling fix it?","r","As written it says 'ri' (front vowel, F2 1745 Hz). The ರು spelling gives 'ru' (F2 1258 Hz). Fix works; is 'ru' what you want?"],
+ ["P10",45.8,49.0,"ಜ್ಞಾನ ... ಜ್ನಾನ. ವಿಜ್ಞಾನ.","ಜ್ಞ the Kannada way, or 'gyaan'? Which spelling sounds right?","y","Both spellings measure alike."],
+ ["P11",49.0,52.0,"ದುಃಖ ... ದುಕ್ಖ ... ದುಕ್ಕ.","Which of the three sounds like a Kannada speaker?","y","All three have a held k (145-165 ms)."],
+ ["P12",52.0,54.8,"ಟೈಮ್ ಇಲ್ಲ, ಫೋನ್ ಮಾಡು, ಬಸ್ ಬಂತು.","Any extra vowel (ಟೈಮು) or stall after the ್?","y","Not measured."],
+ ["P13",54.8,58.5,"ಮುಗಿದ್ಮೇಲೆ ಹೋಗ್ಬೇಕು. ಮಾಡ್ಬೋದು. ಹೇಳ್ಕೊಡ್ತೀನಿ.","Contractions said cleanly, no added vowel, no re-expansion?","y","Not measured."],
+ ["P14",58.5,64.1,"ಏನು ... ಯೇನು. ಎಲ್ಲಿ ... ಯೆಲ್ಲಿ. ಒಂದು ... ವೊಂದು.","Which version of each sounds like Bengaluru speech?","y","ಏನು already starts with a y-like glide; ಯೇನು only makes it longer."],
+ ["P15",64.1,67.9,"ಭಾಷೆ ... ಬಾಷೆ. ಧೈರ್ಯ ... ದೈರ್ಯ.","Is the aspirated form too bookish for a casual voice?","y","Not measured."]
+];
+const C = {g:"var(--green)", r:"var(--red)", y:"var(--amber)"};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const KEY = "kn-probe-2026-12-13";
+let saved = {};
+try { saved = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+const au = document.getElementById("au");
+const track = document.getElementById("track"), rows = document.getElementById("rows");
+track.innerHTML = L.map(([id,s,e,,,m]) => `<button type="button" data-id="${id}" style="--w:${(e-s).toFixed(2)};--c:${C[m]}" aria-label="Play ${id}">${id.slice(1)}</button>`).join("");
+rows.innerHTML = L.map(([id,s,e,kn,ask,m,meter]) => `
+<article class="row" id="${id}" style="--c:${C[m]};--c2:${m==="r"?"var(--red)":"inherit"}">
+ <button class="play" type="button" data-id="${id}" aria-label="Play ${id}">▶</button>
+ <div>
+  <p class="kn">${esc(kn)}</p>
+  <p class="meta"><span>${id} · listen for</span> ${esc(ask)}</p>
+  <p class="meter"><b>Meter:</b> ${esc(meter)}</p>
+  <div class="vote">
+   ${[["ok","Sounds right"],["wrong","Wrong"],["fix","Second spelling better"]].map(([v,t]) => `<label><input type="radio" name="v-${id}" id="v-${id}-${v}" value="${v}">${t}</label>`).join("")}
+   <input type="text" id="n-${id}" placeholder="What you heard / how it should sound">
+  </div>
+ </div>
+</article>`).join("");
+for (const [id] of L) {
+  const v = saved[id] || {};
+  if (v.v) { const r = document.getElementById(`v-${id}-${v.v}`); if (r) r.checked = true; }
+  if (v.n) document.getElementById(`n-${id}`).value = v.n;
+}
+let stopAt = 0, cur = null;
+function play(id) {
+  const l = L.find(x => x[0] === id); if (!l) return;
+  document.querySelectorAll(".play.on").forEach(b => b.classList.remove("on"));
+  document.querySelector(`.play[data-id=${id}]`).classList.add("on");
+  cur = id; stopAt = l[2]; au.currentTime = l[1];
+  au.play().catch(() => {});
+}
+au.addEventListener("timeupdate", () => { if (cur && au.currentTime >= stopAt) { au.pause(); cur = null; document.querySelectorAll(".play.on").forEach(b => b.classList.remove("on")); } });
+document.addEventListener("click", e => {
+  const b = e.target.closest("button[data-id]");
+  if (b) { play(b.dataset.id); if (b.parentElement === track) document.getElementById(b.dataset.id).scrollIntoView({block:"nearest"}); }
+});
+const tsv = document.getElementById("tsv"), count = document.getElementById("count");
+function collect() {
+  const out = {}; let n = 0;
+  const lines = ["id\tverdict\tnote"];
+  for (const [id] of L) {
+    const r = document.querySelector(`input[name=v-${id}]:checked`);
+    const note = document.getElementById(`n-${id}`).value.trim();
+    out[id] = {v: r ? r.value : "", n: note};
+    if (r || note) { n++; lines.push(`${id}\t${r ? r.value : ""}\t${note.replace(/\t/g," ")}`); }
+  }
+  try { localStorage.setItem(KEY, JSON.stringify(out)); } catch (e) {}
+  tsv.value = lines.join("\n");
+  count.textContent = `${n} of ${L.length} marked`;
+}
+rows.addEventListener("change", collect);
+rows.addEventListener("input", collect);
+collect();
+document.getElementById("copy").addEventListener("click", async () => {
+  collect();
+  try { await navigator.clipboard.writeText(tsv.value); count.textContent += " · copied"; }
+  catch (e) { tsv.focus(); tsv.select(); count.textContent += " · select the text below and copy it"; }
+});
+}
+</script>
+</body>
+</html>
