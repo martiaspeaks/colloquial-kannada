@@ -40,7 +40,7 @@ Most of the bookish feel comes from a small set of forms. Fix these and the text
 | ಮಾಡಿಕೊಂಡು / ತೆಗೆದುಕೊಳ್ಳಿ / ತೆಗೆದುಕೊಳ್ಳಬೇಡಿ | ಮಾಡ್ಕೊಂಡು / ತಗೊಳ್ಳಿ / ತಗೋಬೇಡಿ | -ಇಕೊ- contracts (ತಗೋಬೇಡಿ preferred; the converter gives ತಗೊಳ್ಬೇಡಿ, also fine) |
 | ನನಗೆ / ನಿನಗೆ / ನಿಮಗೆ / ಅವನು / ಅವರು | ನಂಗ್ / ನಿಂಗ್ / ನಿಮಿಗ್ / ಅವ್ನು / ಅವ್ರು | pronouns contract. Datives drop the final ೆ and say ಗ half before the next word (ನಂಗ್ ಗೊತ್ತಿಲ್ಲ, ನಿಮಿಗ್ ಕಾಲ್ ಮಾಡ್ತೀನಿ); keep ನಂಗೆ / ನಿಮಿಗೆ only at sentence end. Not ನಿಮ್ಗೆ |
 | ನನ್ನ ಹೆಸರು / ನಿಮ್ಮ ಆರ್ಡರ್ | ನನ್ ಹೆಸ್ರು / ನಿಮ್ ಆರ್ಡರ್ | possessive shortens before a noun only |
-| ಮನೆಯಲ್ಲಿ / ಬೆಂಗಳೂರಿನಲ್ಲಿ | ಮನೇಲಿ / ಬೆಂಗಳೂರಲ್ಲಿ | locative contracts |
+| ಮನೆಯಲ್ಲಿ / ಬೀದಿಯಲ್ಲಿ / ಬೆಂಗಳೂರಿನಲ್ಲಿ | ಮನೇಲಿ / ಬೀದೀಲಿ / ಬೆಂಗ್ಳೂರಲ್ಲಿ | locative contracts |
 | ಕೆಲಸವನ್ನು / ಅದನ್ನು | ಕೆಲಸಾನ / ಅದನ್ನ | accusative shortens or drops |
 | ಎಂದು / ಏಕೆಂದರೆ / ಆದ್ದರಿಂದ | ಅಂತ / ಯಾಕಂದ್ರೆ / ಅದಕ್ಕೆ | connectives swap |
 | ತಿಳಿದಿಲ್ಲ / ಇಂದು / ಬಹಳ | ಗೊತ್ತಿಲ್ಲ / ಇವತ್ತು / ತುಂಬಾ | everyday words swap |
