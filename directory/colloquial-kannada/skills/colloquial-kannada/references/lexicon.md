@@ -25,8 +25,8 @@ Word and phrase swaps. `level`: neutral (always), casual (friends), mix (English
 | ಅವನನ್ನು | ಅವ್ನನ್ನ | neutral | word |  |
 | ಅವಳನ್ನು | ಅವ್ಳನ್ನ | neutral | word |  |
 | ಅವರನ್ನು | ಅವ್ರನ್ನ | neutral | word |  |
-| ನನ್ನನ್ನು | ನನ್ನನ್ನ | neutral | word |  |
-| ನಿನ್ನನ್ನು | ನಿನ್ನನ್ನ | neutral | word |  |
+| ನನ್ನನ್ನು | ನನ್ನನ್ನ | neutral | word | same form as ನಿನ್ನನ್ನ |
+| ನಿನ್ನನ್ನು | ನಿನ್ನನ್ನ | neutral | word | native speaker confirmed ನಿನ್ನನ್ನ ನೋಡಿದೆ, 2026-12-25 |
 | ಏನನ್ನು | ಏನ್ | neutral | word |  |
 | ಎಲ್ಲರೂ | ಎಲ್ರೂ | neutral | word |  |
 | ಎಲ್ಲವೂ | ಎಲ್ಲಾ | neutral | word |  |
