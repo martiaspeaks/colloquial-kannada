@@ -199,3 +199,36 @@ Word and phrase swaps. `level`: neutral (always), casual (friends), mix (English
 | ವಾಹನ ಸಂಚಾರ | ಟ್ರಾಫಿಕ್ | casual | phrase | native speaker, 2026-12-26 |
 | ರೈಲು ನಿಲ್ದಾಣ | ರೈಲ್ವೇ ಸ್ಟೇಷನ್ | casual | phrase | native speaker, 2026-12-26 |
 | ಚಹಾ | ಟೀ | casual | word | native speaker, 2026-12-26 |
+| ಹತ್ತಿರ | ಹತ್ರ | casual | word | native speaker, 2026-12-26 |
+| ಹತ್ತಿರದಲ್ಲಿ | ಹತ್ರ | casual | word | native speaker, 2026-12-26 |
+| ಇಲ್ಲದೆ | ಇಲ್ದೆ | casual | word | native speaker, 2026-12-26 |
+| ಓಡಿಸಿ | ಓಡ್ಸಿ | casual | word | native speaker, 2026-12-26 |
+| ಚಿಲ್ಲರೆ | ಚಿಲ್ರೆ | casual | word | native speaker, 2026-12-26 |
+| ನಿಮಿಷದಲ್ಲಿ | ನಿಮ್ಷದಲ್ಲಿ | casual | word | native speaker, 2026-12-26 |
+| ನಾಳೆಯೊಳಗೆ | ನಾಳೆಯೊಳಗ್ | casual | preword | native speaker, 2026-12-26 |
+| ಕಳುಹಿಸಿದ್ದೇನೆ | ಕಳ್ಸಿದ್ದೀನಿ | casual | word | native speaker, 2026-12-26 |
+| ಕಳಿಸಿದ್ದೇನೆ | ಕಳ್ಸಿದ್ದೀನಿ | casual | word | native speaker, 2026-12-26 |
+| ರಜೆಯಲ್ಲಿದ್ದಾರೆ | ರಜೇಲಿದ್ದಾರೆ | casual | word | native speaker, 2026-12-26 |
+| ಸೋಮವಾರ | ಸೋಮ್ವಾರ | casual | word | native speaker, 2026-12-26 |
+| ಸಂಬಳ | ಸಂಬ್ಳ | casual | word | native speaker, 2026-12-26 |
+| ನನಗೆ ಇದು | ನಂಗಿದು | casual | phrase | native speaker, 2026-12-26 |
+| ಅರ್ಥವಾಗಲಿಲ್ಲ | ಅರ್ಥ ಆಗ್ಲಿಲ್ಲ | casual | word | native speaker, 2026-12-26 |
+| ಇನ್ನೊಮ್ಮೆ | ಇನ್ನೊಂದ್ ಸಲ | casual | word | native speaker, 2026-12-26 |
+| ಬಿಟ್ಟು ಹೋದನು | ಬಿಟ್ಟೋದ | casual | phrase | native speaker, 2026-12-26 |
+| ಇದರ | ಇದ್ರ್ | casual | preword | native speaker, 2026-12-26 |
+| ಇದ್ರ | ಇದ್ರ್ | casual | preword | native speaker, 2026-12-26 |
+| ಇದರ | ಇದ್ರ | casual | word | native speaker, 2026-12-26 |
+| ಮಾತನಾಡ | ಮಾತಾಡ | casual | prefix | native speaker, 2026-12-26 |
+| ಕುಳಿತಿಲ್ಲ | ಕೂತಿಲ್ಲ | casual | word | native speaker, 2026-12-26 |
+| ದಾರಿಯಲ್ಲಿ | ದಾರೀಲ್ | casual | preword | native speaker, 2026-12-26 |
+| ಆಟೋದಲ್ಲಿ | ಆಟೋಲ್ | casual | preword | native speaker, 2026-12-26 |
+| ಆಟೋದಲ್ಲಿ | ಆಟೋಲಿ | casual | word | native speaker, 2026-12-26 |
+| ಮೆಟ್ರೋದಲ್ಲಿ | ಮೆಟ್ರೋಲ್ | casual | preword | native speaker, 2026-12-26 |
+| ಮೆಟ್ರೋದಲ್ಲಿ | ಮೆಟ್ರೋಲಿ | casual | word | native speaker, 2026-12-26 |
+| ಸೀಟು | ಸೀಟ್ | casual | word | native speaker, 2026-12-26 |
+| ಕಚೇರಿಗೆ | ಆಫೀಸ್ಗೆ | mix | word | native speaker, 2026-12-26 |
+| ವಿಮಾನ | ಫ್ಲೈಟ್ | mix | word | native speaker, 2026-12-26 |
+| ಸಭೆ | ಮೀಟಿಂಗ್ | mix | word | native speaker, 2026-12-26 |
+| ಮಿಂಚಂಚೆ | ಮೇಲ್ | mix | word | native speaker, 2026-12-26 |
+| ಶಿರಸ್ತ್ರಾಣ | ಹೆಲ್ಮೆಟ್ | mix | word | native speaker, 2026-12-26 |
+| ತಡವಾಗಿದೆ | ಲೇಟಾಗಿದೆ | mix | word | native speaker, 2026-12-26 |

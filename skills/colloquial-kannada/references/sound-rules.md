@@ -16,7 +16,7 @@ If dropping the vowel would put three consonants together, speakers shorten it i
 - The ಇ of the dative: ಯಾರಿಗೆ, ನಿಮಗೆ (ನಿಮಿಗೆ).
 - Next to ಯ: ವಿಷಯ, ಜಯನಗರ್.
 - The ಇ of past verbs: ಹೇಳಿದ, ಮಾಡಿದೆ.
-- Many nouns, including Sanskrit ones: ಗೋಪುರ, ಕಮಲ, ಅಳತೆ, ರಚನೆ. (ತರಕಾರಿ does shorten: ತರ್ಕಾರಿ.)
+- Many nouns, including Sanskrit ones: ಗೋಪುರ, ಕಮಲ, ಅಳತೆ, ರಚನೆ. (ತರಕಾರಿ and ಸಂಬಳ do shorten: ತರ್ಕಾರಿ, ಸಂಬ್ಳ.)
 - ಮನೆ inside another word: ಅರಮನೆ, ನಮ್ಮನೆ.
 - English words: ಮೀಟರು, ನಂಬರು.
 - The plural -ಗಳು (ಗಿಡಗಳು, not ಗಿಡಗ್ಳು), verbs in -ವೆ (ಬರುತ್ತವೆ), and -ನೇ/-ನೂ added for emphasis (ಅಂತನೇ).
