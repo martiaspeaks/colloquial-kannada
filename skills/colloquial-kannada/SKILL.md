@@ -27,7 +27,7 @@ Most of the bookish feel comes from a small set of forms. Fix these and the text
 | Bookish | Spoken | What changes |
 |---|---|---|
 | ಮಾಡುತ್ತೇನೆ / ಮಾಡುತ್ತೇವೆ | ಮಾಡ್ತೀನಿ / ಮಾಡ್ತೀವಿ | -ುತ್ತ- contracts to -್ತ-, -ಏನೆ/-ಏವೆ become -ಈನಿ/-ಈವಿ |
-| ಮಾಡುತ್ತಿದ್ದೇನೆ | ಮಾಡ್ತಿದೀನಿ | progressive contracts, ದ್ದ → ದ |
+| ಮಾಡುತ್ತಿದ್ದೇನೆ | ಮಾಡ್ತಿದ್ದೀನಿ | progressive contracts, ದ್ದ stays double in every verb |
 | ಆಗುತ್ತದೆ / ಬರುತ್ತದೆ | ಆಗುತ್ತೆ / ಬರುತ್ತೆ | -ಅದೆ drops; the ು stays on purpose (not ಆಗ್ತೆ) |
 | ಮಾಡುವುದಿಲ್ಲ | ಮಾಡಲ್ಲ | negative future |
 | ಮಾಡಲಿಲ್ಲ | ಮಾಡ್ಲಿಲ್ಲ | vowel drops before ಲಿಲ್ಲ |

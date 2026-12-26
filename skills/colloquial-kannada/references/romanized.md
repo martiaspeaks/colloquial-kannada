@@ -17,7 +17,7 @@ Used in WhatsApp, Instagram comments, captions and chat agents where users type 
 | Kannada script | Chat Kanglish |
 |---|---|
 | ಊಟ ಆಯ್ತಾ? | oota aytha? / uta ayta? |
-| ಏನ್ ಮಾಡ್ತಿದೀಯ? | en madtidiya? |
+| ಏನ್ ಮಾಡ್ತಿದ್ದೀಯ? | en madtiddiya? |
 | ಕೆಲ್ಸ ಮುಗಿದ್ಮೇಲೆ ಕಾಲ್ ಮಾಡ್ತೀನಿ | kelsa mugid mele call madtini |
 | ನಂಗ್ ಗೊತ್ತಿಲ್ಲ ಗುರು | nang gottilla guru |
 | ಸಖತ್ತಾಗಿದೆ ಮಗಾ | sakkath agide maga |

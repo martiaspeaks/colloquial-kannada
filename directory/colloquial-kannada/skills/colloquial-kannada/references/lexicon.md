@@ -79,7 +79,7 @@ Word and phrase swaps. `level`: neutral (always), casual (friends), mix (English
 | ಚಿಂತೆ ಮಾಡಬೇಡಿ | ಟೆನ್ಷನ್ ತಗೋಬೇಡಿ | mix | phrase |  |
 | ನನ್ನ | ನನ್ | casual | preword | only before a noun: ನನ್ ಹೆಸರು. Review output. |
 | ನಿಮ್ಮ | ನಿಮ್ | casual | preword | only before a noun: ನಿಮ್ ಆರ್ಡರ್. Review output. |
-| ಏನು | ಏನ್ | casual | preword | before a verb: ಏನ್ ಮಾಡ್ತಿದೀರಾ. Keep ಏನು at sentence end. |
+| ಏನು | ಏನ್ | casual | preword | before a verb: ಏನ್ ಮಾಡ್ತಿದ್ದೀರಾ. Keep ಏನು at sentence end. |
 | ಮತ್ತು | ಮತ್ತೆ | casual | word | often better dropped: ನಾನೂ ಅವ್ನೂ |
 | ಸುಮ್ಮನೆ | ಸುಮ್ನೆ | casual | word |  |
 | ಒಂದು ನಿಮಿಷ | ಒಂದ್ ನಿಮಿಷ | casual | phrase |  |

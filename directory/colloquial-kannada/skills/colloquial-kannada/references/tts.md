@@ -7,7 +7,7 @@ A TTS engine reads exactly what you write. If the text says ಮಾಡುತ್�
 - Use Kannada script, NFC normalized, no zero-width joiners (run `normalize` on the final text).
 - Write contracted forms with the virama (್): ಮಾಡ್ತೀನಿ, ಮುಗಿದ್ಮೇಲೆ, ಹೋಗ್ಬೇಕು.
 - **Virama at word end** (ಏನ್, ಒಂದ್, ಟೈಮ್, ಸಖತ್) is where engines differ most: some say it cleanly, some add a vowel ("ಏನು", "ಟೈಮು"), some stall. If your engine adds a vowel:
-  - for Kannada words, join to the next word (ಏನ್ಮಾಡ್ತಿದೀರಾ) or write the full form (ಏನು) and accept the slightly fuller sound;
+  - for Kannada words, join to the next word (ಏನ್ಮಾಡ್ತಿದ್ದೀರಾ) or write the full form (ಏನು) and accept the slightly fuller sound;
   - for English words, ending with -ಉ is authentic Kannada pronunciation anyway (ಟೈಮು, ಫೋನು), so it is acceptable for a casual voice.
 - English words: write them in Kannada script (ಆಫೀಸ್, ಕ್ಯಾನ್ಸಲ್) for one consistent Kannada accent. Write them in Latin only if the engine switches to a natural English accent mid-sentence and you want that. Test both.
 - Avoid abbreviations and symbols: write ರೂಪಾಯಿ not ₹, ಡಾಕ್ಟರ್ not ಡಾ., ಕಿಲೋಮೀಟರ್ not ಕಿ.ಮೀ.

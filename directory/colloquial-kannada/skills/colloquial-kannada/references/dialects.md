@@ -5,7 +5,7 @@ The skill defaults to urban Bengaluru / Old Mysore speech, which most Kannada me
 ## Bengaluru / Old Mysore (default)
 
 - Present: ಮಾಡ್ತೀನಿ, ಮಾಡ್ತೀಯ, ಮಾಡ್ತಾನೆ; neuter ಮಾಡುತ್ತೆ / ಮಾಡತ್ತೆ
-- Existential: ಇದೆ, ಇದೀನಿ
+- Existential: ಇದೆ, ಇದ್ದೀನಿ
 - Heavy English code-mixing in the city; Tamil/Telugu loans in some neighbourhoods (ಮಚ್ಚಾ, ಗುರು)
 - Particles: ಕಣೋ, ಮಗಾ, ಗುರು, ಅಂತೆ
 
