@@ -25,8 +25,8 @@ Word and phrase swaps. `level`: neutral (always), casual (friends), mix (English
 | ಅವನನ್ನು | ಅವ್ನನ್ನ | neutral | word |  |
 | ಅವಳನ್ನು | ಅವ್ಳನ್ನ | neutral | word |  |
 | ಅವರನ್ನು | ಅವ್ರನ್ನ | neutral | word |  |
-| ನನ್ನನ್ನು | ನನ್ನ | neutral | word |  |
-| ನಿನ್ನನ್ನು | ನಿನ್ನ | neutral | word |  |
+| ನನ್ನನ್ನು | ನನ್ನನ್ನ | neutral | word |  |
+| ನಿನ್ನನ್ನು | ನಿನ್ನನ್ನ | neutral | word |  |
 | ಏನನ್ನು | ಏನ್ | neutral | word |  |
 | ಎಲ್ಲರೂ | ಎಲ್ರೂ | neutral | word |  |
 | ಎಲ್ಲವೂ | ಎಲ್ಲಾ | neutral | word |  |
@@ -130,3 +130,4 @@ Word and phrase swaps. `level`: neutral (always), casual (friends), mix (English
 | ಇಲ್ಲವಾ | ಇಲ್ವಾ | neutral | word | A Manual of Modern Kannada, ch. 28, p. 281 |
 | ಅಲ್ಲವಾ | ಅಲ್ವಾ | neutral | word | A Manual of Modern Kannada, ch. 28, p. 281 |
 | ನಮ್ಮ | ನಮ್ | casual | preword | only before a noun: ನಮ್ ಬೀದಿ. Native correction, 2026-12-25 |
+| ನಿನ್ನ | ನಿನ್ | casual | preword | only before a noun: ನಿನ್ ಹೆಸ್ರು. Native speaker, 2026-12-25 |
