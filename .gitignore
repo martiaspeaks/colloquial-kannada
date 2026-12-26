@@ -7,3 +7,4 @@ __pycache__/
 probes/**/*.mp3
 probes/**/*.wav
 corpus/
+drafts/
