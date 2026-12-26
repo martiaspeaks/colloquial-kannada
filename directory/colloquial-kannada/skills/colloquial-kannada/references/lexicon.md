@@ -8,6 +8,7 @@ Word and phrase swaps. `level`: neutral (always), casual (friends), mix (English
 | ನಿನಗೆ | ನಿಂಗೆ | neutral | word |  |
 | ನಮಗೆ | ನಮಿಗೆ | neutral | word | becomes ನಮಿಗ್ before another word |
 | ನಿಮಗೆ | ನಿಮಿಗೆ | neutral | word | becomes ನಿಮಿಗ್ before another word (ನಿಮಿಗ್ ಕಾಲ್ ಮಾಡ್ತೀನಿ) |
+| ಅವನು | ಅವ್ನ್ | casual | preword | native speaker, 2026-12-25 |
 | ಅವನು | ಅವ್ನು | neutral | word |  |
 | ಅವಳು | ಅವ್ಳು | neutral | word |  |
 | ಅವರು | ಅವ್ರು | neutral | word |  |
@@ -156,3 +157,15 @@ Word and phrase swaps. `level`: neutral (always), casual (friends), mix (English
 | ಲೇಟ್ ಆಗುತ್ತಿದೆ | ಲೇಟಾಗ್ತಿದೆ | casual | phrase | native speaker, 2026-12-25 |
 | ಎಷ್ಟು | ಎಷ್ಟ್ | casual | preword | native speaker, 2026-12-25 |
 | ನಮ್ಮ ಮನೆ | ನಮ್ಮನೆ | casual | prefix | native speaker, 2026-12-25 |
+| ನಾನು | ನಾನ್ | casual | preword | native speaker, 2026-12-25 |
+| ನೀರು | ನೀರ್ | casual | preword | native speaker, 2026-12-25 |
+| ಅವ್ನು | ಅವ್ನ್ | casual | preword | native speaker, 2026-12-25 |
+| ಇನ್ನೊಂದು | ಇನ್ನೊಂದ್ | casual | preword | native speaker, 2026-12-25 |
+| ತಮ್ಮನಿಗೆ | ತಮ್ಮಂಗ್ | casual | preword | native speaker, 2026-12-25 |
+| ತಮ್ಮಂಗೆ | ತಮ್ಮಂಗ್ | casual | preword | native speaker, 2026-12-25 |
+| ಮಗುವಿಗೆ | ಮಗೂಗೆ | casual | word | native speaker, 2026-12-25 |
+| ಊರಿನಿಂದ | ಊರಿಂದ | neutral | word | native speaker, 2026-12-25 |
+| ನಿಮ್ಮ ಮನೆ | ನಿಮ್ಮನೆ | casual | prefix | native speaker, 2026-12-25 |
+| ಮಾಡಿದಿರಾ | ಮಾಡಿದ್ರಾ | neutral | word | native speaker, 2026-12-25 |
+| ಕಡಿಮೆಯಾಗಿದೆ | ಕಡ್ಮೆ ಆಗಿದೆ | casual | word | native speaker, 2026-12-25 |
+| ವಿದ್ಯುತ್ ಹೋಗಿದೆ | ಕರೆಂಟ್ ಹೋಗಿದೆ | neutral | phrase | native speaker, 2026-12-25 |

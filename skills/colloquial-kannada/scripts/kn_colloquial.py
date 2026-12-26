@@ -118,6 +118,10 @@ PRE_RULES = [
 ]
 
 MORPH_RULES = [
+    # --- ಮರೆಯಬೇಡ → ಮರೀಬೇಡ, ಹೊಡೆಯಬಾರದು → ಹೊಡೀಬಾರ್ದು, ಕುಡಿಯಬೇಕು → ಕುಡೀಬೇಕು
+    _r(f"(?<={K})[ಿೆ]ಯ(?=ಬೇಕ|ಬೇಡ|ಬಾರ|ಬಹುದ)", "ೀ"),
+    _r(f"ೀಬಾರದು{EOW}", "ೀಬಾರ್ದು"),
+    _r(f"ೀಬಹುದು{EOW}", "ೀಬೋದು"),
     # --- -ಇಯು / -ಎಯು stems: ಕುಡಿಯುತ್ತೇನೆ → ಕುಡೀತೀನಿ
     _r(f"[ಿೆ]ಯುತ್ತ(?!ೆ{EOW}|ದೆ|ಾ *\\?)", "ೀತ"),
     # --- generic -ುತ್ತ- contraction (consonant must not be word-initial: protects ಸುತ್ತು)
@@ -192,6 +196,8 @@ MORPH_RULES = [
     # --- dative pronouns lose the final -ೆ before another word: ನಿಮಿಗ್ ಕಾಲ್, ನಂಗ್ ಗೊತ್ತಿಲ್ಲ, ನಿಂಗ್ ಹೇಳ್ತೀನಿ
     _r(f"{SOW}(ನಿಮಿ|ನಮಿ|ನಂ|ನಿಂ)ಗೆ(?= {K})", r"\1ಗ್"),
     HALF_G,
+    # three verbs confirmed so far: ತಗೊಂಡ್ ಬಾ, ಮಾಡ್ಕೊಂಡ್ ಬರ್ತೀನಿ, ಹಾಕ್ಕೊಂಡ್ ಬಾ
+    _r(f"{SOW}(ತಗೊಂಡ|ಮಾಡ್ಕೊಂಡ|ಹಾಕ್ಕೊಂಡ)ು(?= {K})", r"\1್"),
 
     # --- clean-up: collapse doubled consonant before a contracted cluster, ನ್ತ → ಂತ
     _r(f"({C})್\\1್({C})", r"\1್\2"),
@@ -399,12 +405,16 @@ def normalize_text(text: str, to: str) -> str:
         rev = []
         with (REF / "lexicon.tsv").open(encoding="utf-8") as f:
             for r in csv.DictReader(f, delimiter="\t"):
-                if r.get("kind", "word") != "word" or r.get("level") == "mix":
+                if r.get("kind", "word") not in ("word", "preword") or r.get("level") == "mix":
                     continue
+                if r["spoken"] == "ಅವ್ರ್":
+                    continue  # "his/their" or "they": cannot tell
                 if r["formal"] != r["spoken"]:
                     rev.append((nfc(r["spoken"]), nfc(r["formal"])))
         text = re.sub(SOW + "(ನಿಮಿ|ನಮಿ|ನಂ|ನಿಂ)ಗ್" + EOW, r"\1ಗೆ", text)
-        text = re.sub(SOW + f"({K}{{2,}}[ಿೆ])ಗ್" + EOW, r"\1ಗೆ", text)
+        text = re.sub(SOW + f"({K}{{2,}}[ಿೊ])ಗ್" + EOW, r"\1ಗೆ", text)
+        text = re.sub(SOW + "(ತಗೊಂಡ|ಮಾಡ್ಕೊಂಡ|ಹಾಕ್ಕೊಂಡ)್" + EOW, r"\1ು", text)
+        text = re.sub(SOW + "ನಾನ್(?= ?-?(?:ವೆಜ್|ಸ್ಟಾಪ್|ಸ್ಟಿಕ್|ಎಸಿ))", "ನಾನ\u200c್", text)  # English "non-"
         seen = set(AMBIGUOUS_SPOKEN)
         rev.sort(key=lambda x: -len(x[0]))
         for spoken, formal in rev:
@@ -414,6 +424,7 @@ def normalize_text(text: str, to: str) -> str:
             text = re.sub(SOW + re.escape(spoken) + EOW, formal, text)
         for pat, rep in FORMAL_RULES:
             text = pat.sub(rep, text)
+        text = text.replace("ನಾನ\u200c್", "ನಾನ್")
     elif to == "colloquial":
         text = convert_text(text, "casual")
     return text
