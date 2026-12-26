@@ -68,6 +68,12 @@ python3 "$SKILL_DIR/scripts/kn_colloquial.py" lint draft.txt
 python3 "$SKILL_DIR/scripts/kn_colloquial.py" tts script.txt > for_engine.txt
 ```
 
+7. For voice lines, also run `suggest` before spending credits. It lists the spoken forms the sound patterns predict but no native speaker has approved. Show those words to the user in one list instead of waiting for them to be heard wrong:
+
+```bash
+python3 "$SKILL_DIR/scripts/kn_colloquial.py" suggest script.txt
+```
+
 
 ### 2. Converting existing formal text
 
@@ -115,4 +121,6 @@ Read `references/agent-prompt.md`: a ready system prompt with few-shot pairs for
 
 When a word comes out wrong on the engine, read `references/pronunciation.md` first: most mispronunciations are spelling that does not match speech, not the engine. Add the fix to `references/pronounce.tsv` (status `approved` only once the speaker has heard it right), or to the engine's column in `references/hazards.tsv` for a letter-level bias.
 
-When the user corrects a word or form, add it to `references/lexicon.tsv` (formal, spoken, level, note) or to the variant list in `references/variants.tsv`, then run `python3 "$SKILL_DIR/scripts/kn_colloquial.py" test` to make sure the cases still pass. Native-speaker corrections beat these rules; the tables are a starting point, not an authority.
+When the user corrects a word, record it with `python3 "$SKILL_DIR/scripts/kn_colloquial.py" learn <written> <spoken>`. It adds the lexicon row and a test together, undoes both if any test breaks, and says which sound pattern predicts the form. Use `--kind preword` for a form used only before another word. Spelling variants go in `references/variants.tsv`; run the `test` command after that.
+
+Then look for the pattern behind the correction in `references/sound-rules.md`. Ask the user about the pattern with three or four sibling words, not about one word at a time, and set its row in `references/sound_patterns.tsv` to `approved` only after they agree. Never widen one correction into a rule without that check. Native-speaker corrections beat these rules; the tables are a starting point, not an authority.

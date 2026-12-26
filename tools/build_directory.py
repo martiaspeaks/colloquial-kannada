@@ -38,8 +38,10 @@ EDITS = {
         ("(STT → normalize → LLM → lint/convert → TTS)", "(STT → normalize → LLM → check → TTS)"),
         ('6. Before any TTS call, run the final text through the pronunciation layer, send what it prints, and fix every `[ERROR]` and `[check]` it reports:\n\n```bash\npython3 "$SKILL_DIR/scripts/kn_colloquial.py" tts script.txt > for_engine.txt\n```\n',
          "6. Before any TTS call, apply the approved respellings in `references/pronounce.md` and the engine fixes in `references/hazards.md`, and remove every digit, symbol, abbreviation and Kannada word in Latin letters.\n"),
-        ('or to the variant list in `references/variants.tsv`, then run `python3 "$SKILL_DIR/scripts/kn_colloquial.py" test` to make sure the cases still pass.',
-         "or to the variant list in `references/variants.md`, and keep using it in this conversation. Corrections can also be sent to the project on GitHub."),
+        ('record it with `python3 "$SKILL_DIR/scripts/kn_colloquial.py" learn <written> <spoken>`. It adds the lexicon row and a test together, undoes both if any test breaks, and says which sound pattern predicts the form. Use `--kind preword` for a form used only before another word. Spelling variants go in `references/variants.tsv`; run the `test` command after that.',
+         "keep using the corrected form in this conversation. Corrections can also be sent to the project on GitHub."),
+        ('7. For voice lines, also run `suggest` before spending credits. It lists the spoken forms the sound patterns predict but no native speaker has approved. Show those words to the user in one list instead of waiting for them to be heard wrong:\n\n```bash\npython3 "$SKILL_DIR/scripts/kn_colloquial.py" suggest script.txt\n```\n',
+         "7. For voice lines, also check the draft against the `candidate` rows of `references/sound_patterns.md`. Show the user the words those patterns would change in one list, instead of waiting for them to be heard wrong.\n"),
     ],
     "references/agent-prompt.md": [
         ("  → kn_colloquial.py normalize            # canonical colloquial spelling\n  → LLM with the system prompt below\n  → kn_colloquial.py lint --strict        # on failure: regenerate once, else convert\n  → kn_colloquial.py convert --level mix  # safety net, idempotent\n  → kn_colloquial.py normalize            # NFC, strip joiners\n",
@@ -104,7 +106,7 @@ def build(dest: Path) -> None:
             if n != 1:
                 sys.exit(f"build_directory: {rel}: expected 1 match, found {n}: {old[:60]!r}")
             text = text.replace(old, new)
-        for t in ("lexicon", "variants", "pronounce", "hazards"):
+        for t in ("lexicon", "variants", "pronounce", "hazards", "sound_patterns"):
             text = text.replace(f"{t}.tsv", f"{t}.md")
         for bad in ("kn_colloquial", "python3", "SKILL_DIR", ".tsv"):
             if bad in text:
@@ -126,6 +128,11 @@ def build(dest: Path) -> None:
         SRC / "references" / "hazards.tsv", "Pronunciation hazards by engine",
         "One row per way an engine can get Kannada wrong. `find` is the letter pattern, `fix_to` its respelling, "
         "and each engine column holds a status from pronunciation.md."), encoding="utf-8")
+
+    (skill / "references" / "sound_patterns.md").write_text(tsv_to_md(
+        SRC / "references" / "sound_patterns.tsv", "Sound patterns",
+        "General vowel-dropping patterns (see sound-rules.md). Apply `approved` rows. "
+        "`candidate` rows are suggestions to confirm with a native speaker."), encoding="utf-8")
 
     (dest / ".claude-plugin").mkdir()
     manifest = json.loads((ROOT / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))

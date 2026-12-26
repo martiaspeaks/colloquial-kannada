@@ -8,6 +8,8 @@ Subcommands
   roman      transliterate Kannada script to Latin (plain or chat/Kanglish style)
   tts        prepare text for a TTS engine: approved respellings, engine fixes, hazard report
   pls        export approved respellings as a PLS pronunciation dictionary (ElevenLabs)
+  suggest    list spoken forms the sound patterns predict but nobody has approved yet
+  learn      record one native correction: lexicon row + test case, undone if any test breaks
   test       run the bundled regression cases in tests/cases.tsv
 
 All commands read a file argument or stdin and write stdout.
@@ -21,6 +23,8 @@ import re
 import sys
 import unicodedata
 from pathlib import Path
+
+import kn_sound
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -214,7 +218,67 @@ def convert_text(text: str, level: str = "casual") -> str:
     if LEVELS[level] >= LEVELS["casual"]:
         for pat, rep in CASUAL_RULES:
             text = pat.sub(rep, text)
+        text = kn_sound.apply(text, approved_patterns())
     return text
+
+
+def approved_patterns() -> list:
+    return [pid for pid, r in kn_sound.load_patterns().items() if r["status"] == "approved"]
+
+
+# ---------------------------------------------------------------- suggest / learn
+
+def suggest_text(text: str, level: str = "casual") -> dict:
+    """What the unapproved sound patterns would change: {pattern id: {before: after}}."""
+    pending = [pid for pid, r in kn_sound.load_patterns().items() if r["status"] == "candidate"]
+    log: list = []
+    kn_sound.apply(convert_text(text, level), pending, log)
+    out: dict = {}
+    for pid, a, b in log:
+        out.setdefault(pid, {})[a] = b
+    return out
+
+
+def learn(written: str, spoken: str, kind: str, level: str, note: str) -> int:
+    """Add a correction and its test together. Any failure restores both files."""
+    written, spoken = nfc(written.strip()), nfc(spoken.strip())
+    for label, w in (("written", written), ("spoken", spoken)):
+        if not re.fullmatch(f"{K}+(?: {K}+)*", w):
+            print(f"the {label} form must be Kannada script: {w!r}")
+            return 1
+    if written == spoken or "\t" in note or "\n" in note:
+        print("nothing to learn: the forms are the same, or the note has a tab or line break")
+        return 1
+    lex, cases = REF / "lexicon.tsv", ROOT / "tests" / "cases.tsv"
+    old_lex, old_cases = lex.read_text(encoding="utf-8"), cases.read_text(encoding="utf-8")
+    for line in old_lex.splitlines()[1:]:
+        c = line.split("\t")
+        if len(c) > 1 and nfc(c[0].strip()) == written:
+            if nfc(c[1].strip()) == spoken:
+                print("already in the lexicon")
+                return 0
+            print(f"conflict: the lexicon already says {c[0]} → {c[1]}. Edit that row by hand.")
+            return 1
+    test_level = level if LEVELS[level] >= LEVELS["casual"] else "casual"
+    before = convert_text(written, test_level)
+    pid = kn_sound.explain(written, spoken)
+    src, exp = (f"{written} ಅಂತ", f"{spoken} ಅಂತ") if kind == "preword" else (written, spoken)
+
+    def end(t):
+        return t if t.endswith("\n") else t + "\n"
+    lex.write_text(end(old_lex) + "\t".join([written, spoken, level, kind, note]) + "\n", encoding="utf-8")
+    cases.write_text(end(old_cases) + "\t".join(["convert", test_level, src, exp]) + "\n", encoding="utf-8")
+    if run_tests():
+        lex.write_text(old_lex, encoding="utf-8")
+        cases.write_text(old_cases, encoding="utf-8")
+        print("not saved: a test failed, so both files are back as they were")
+        return 1
+    print(f"saved {written} → {spoken} (it used to come out as {before})")
+    if pid:
+        print(f"sound pattern {pid!r} ({kn_sound.load_patterns()[pid]['status']}) predicts this form")
+    else:
+        print("no sound pattern predicts this form. If more like it turn up, that is a new pattern.")
+    return 0
 
 
 # ---------------------------------------------------------------- lint
@@ -510,6 +574,8 @@ def run_tests() -> int:
                 got = normalize_text(src, "none")
             elif mode == "roman":
                 got = romanize(src, (r.get("level") or "chat").strip())
+            elif mode == "sound":  # every pattern on, approved or not
+                got = kn_sound.apply(src, kn_sound.load_patterns())
             elif mode == "tts":
                 opts = (r.get("level") or "eleven_v4").strip().split("+")
                 got = tts_prep(src, opts[0], candidates="candidates" in opts)[0]
@@ -564,6 +630,16 @@ def main(argv=None) -> int:
     p = sub.add_parser("pls", help="export approved pronounce.tsv rows as a PLS lexicon (ElevenLabs pronunciation dictionary)")
     p.add_argument("--lang", default="kn")
 
+    p = sub.add_parser("suggest", help="list spoken forms predicted by sound patterns still waiting for approval")
+    p.add_argument("file", nargs="?")
+
+    p = sub.add_parser("learn", help="record a native correction with its test case")
+    p.add_argument("written")
+    p.add_argument("spoken")
+    p.add_argument("--kind", choices=["word", "prefix", "phrase", "preword"], default="word")
+    p.add_argument("--level", choices=LEVELS, default="neutral")
+    p.add_argument("--note", default="native correction")
+
     sub.add_parser("test", help="run regression cases")
 
     a = ap.parse_args(argv)
@@ -572,7 +648,17 @@ def main(argv=None) -> int:
     if a.cmd == "pls":
         sys.stdout.write(export_pls(a.lang))
         return 0
+    if a.cmd == "learn":
+        return learn(a.written, a.spoken, a.kind, a.level, a.note)
     text = read_input(a.file)
+    if a.cmd == "suggest":
+        pats, found = kn_sound.load_patterns(), suggest_text(text)
+        for pid, pairs in found.items():
+            print(f"[{pid}] {pats[pid]['what']}")
+            print("  " + ", ".join(f"{x} → {y}" for x, y in pairs.items()))
+        if not found:
+            print("no unapproved sound changes predicted")
+        return 0
     if a.cmd == "convert":
         sys.stdout.write(convert_text(text, a.level))
     elif a.cmd == "normalize":

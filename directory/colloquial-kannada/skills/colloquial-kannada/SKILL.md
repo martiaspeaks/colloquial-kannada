@@ -60,6 +60,8 @@ Most of the bookish feel comes from a small set of forms. Fix these and the text
 5. For a voice pipeline, also follow `references/tts.md` (numbers, English words, virama-final words, pauses) and `references/pronunciation.md`.
 6. Before any TTS call, apply the approved respellings in `references/pronounce.md` and the engine fixes in `references/hazards.md`, and remove every digit, symbol, abbreviation and Kannada word in Latin letters.
 
+7. For voice lines, also check the draft against the `candidate` rows of `references/sound_patterns.md`. Show the user the words those patterns would change in one list, instead of waiting for them to be heard wrong.
+
 
 ### 2. Converting existing formal text
 
@@ -95,4 +97,6 @@ Read `references/agent-prompt.md`: a ready system prompt with few-shot pairs for
 
 When a word comes out wrong on the engine, read `references/pronunciation.md` first: most mispronunciations are spelling that does not match speech, not the engine. Add the fix to `references/pronounce.md` (status `approved` only once the speaker has heard it right), or to the engine's column in `references/hazards.md` for a letter-level bias.
 
-When the user corrects a word or form, add it to `references/lexicon.md` (formal, spoken, level, note) or to the variant list in `references/variants.md`, and keep using it in this conversation. Corrections can also be sent to the project on GitHub. Native-speaker corrections beat these rules; the tables are a starting point, not an authority.
+When the user corrects a word, keep using the corrected form in this conversation. Corrections can also be sent to the project on GitHub.
+
+Then look for the pattern behind the correction in `references/sound-rules.md`. Ask the user about the pattern with three or four sibling words, not about one word at a time, and set its row in `references/sound_patterns.md` to `approved` only after they agree. Never widen one correction into a rule without that check. Native-speaker corrections beat these rules; the tables are a starting point, not an authority.

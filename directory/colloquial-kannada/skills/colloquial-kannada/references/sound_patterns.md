@@ -1,0 +1,13 @@
+# Sound patterns
+
+General vowel-dropping patterns (see sound-rules.md). Apply `approved` rows. `candidate` rows are suggestions to confirm with a native speaker.
+
+| id | status | what | examples | keeps_vowel | source |
+|---|---|---|---|---|---|
+| ru | candidate | the vowel before -ರು, -ರೂ, -ರೇ, -ರಿಗೆ drops | ಅವರು → ಅವ್ರು, ಹೆಸರು → ಹೆಸ್ರು, ಇಬ್ಬರು → ಇಬ್ರು | ಗೋಪುರ, ನಗರ (bare -ರ) | native corrections; reels; Schiffman 1983 1.3.6 |
+| lu-nu | candidate | the vowel before -ಲು, -ಳು, -ನು, -ನೆ, -ಲೇ drops | ಅವಳು → ಅವ್ಳು, ಕತ್ತಲು → ಕತ್ಲು, ಸುಮ್ಮನೆ → ಸುಮ್ನೆ | ಕಮಲ, ಸಂಬಳ (bare -ಲ, -ಳ, -ನ) | native corrections; reels; Bhat 2001 (ಬಾಗಿಲು → ಬಾಗ್ಲು) |
+| du | candidate | the vowel before -ದು, -ದೇ (whose, which one) drops | ಯಾರದು → ಯಾರ್ದು, ಯಾವುದು → ಯಾವ್ದು, ಹೊಸದು → ಹೊಸ್ದು | ದೊಡ್ಡದು (after a double consonant) | native corrections; reels |
+| ve | candidate | the vowel before -ವೆ drops | ಮದುವೆ → ಮದ್ವೆ, ಸಾಸಿವೆ → ಸಾಸ್ವೆ |  | reels; Bhat 2001 |
+| place | candidate | place names: the vowel at the join drops, -ನಗರ ends in ರ್, -ನಹಳ್ಳಿ and -ರಹಳ್ಳಿ lose the ಹ | ಹೊಸಕೋಟೆ → ಹೊಸ್ಕೋಟೆ, ದೇವನಹಳ್ಳಿ → ದೇವ್ನಳ್ಳಿ, ಜಯನಗರ → ಜಯನಗರ್ | ಜಯನಗರ್, ಗಾಂಧಿನಗರ್ (after ಯ, or ಇ, or a long vowel) | native corrections, places probe |
+| where-g | candidate | ಕೆಳಗೆ, ಒಳಗೆ, ಹೊರಗೆ lose the last vowel before another word | ಕೆಳಗೆ ತಳ್ಳು → ಕೆಳಗ್ ತಳ್ಳು | the full form at a pause | native correction; Schiffman 1983 1.3.3 |
+| number | candidate | numbers lose the last vowel before a counted word | ಮೂರು ದಿನ → ಮೂರ್ ದಿನ, ನೂರು ವರ್ಷ → ನೂರ್ ವರ್ಷ | the full form at a pause, and before a vowel (ಎರಡು ಊರಿಗೂ) | reels; Schiffman 1983 1.3.3 |
