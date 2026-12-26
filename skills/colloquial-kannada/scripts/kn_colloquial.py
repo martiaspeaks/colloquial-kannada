@@ -110,6 +110,8 @@ def _lu_purpose(m: re.Match) -> str:
 
 
 PRE_RULES = [
+    # ಊಟದ is "of the meal", not a verb form (native speaker, 2026-12-26)
+    _r(f"{SOW}ಊಟದ (?:ನಂತರ|ಬಳಿಕ){EOW}", "ಊಟ ಆದ್ಮೇಲೆ"),
     # phrase fusions, applied before the lexicon (which maps a bare ನಂತರ → ಆಮೇಲೆ)
     _r(f"ದ (?:ನಂತರ|ಮೇಲೆ|ಬಳಿಕ){EOW}", "ದ್ಮೇಲೆ"),
     _r(f"ದನಂತರ{EOW}", "ದ್ಮೇಲೆ"),
@@ -182,6 +184,10 @@ MORPH_RULES = [
     _r(f"(?<={K})({C})ಬೇಕ", r"\1್ಬೇಕ"),
     _r(f"(?<={K})({C})ಬೇಡ", r"\1್ಬೇಡ"),
     _r(f"(?<={K})({C})ಬಹುದು{EOW}", r"\1್ಬೋದು"),
+    # yes/no questions: ತರಬೇಕೇ? → ತರ್ಬೇಕಾ?, ಮಾಡಬಹುದೇ? → ಮಾಡ್ಬೋದಾ? (ಬೇಕೇ ಬೇಕು is emphasis, not a question)
+    _r(f"ಬೇಕೇ{EOW}(?! ಬೇಕ)", "ಬೇಕಾ"),
+    _r(f"(?<={K})({C})ಬಹುದೇ{EOW}", r"\1್ಬೋದಾ"),
+    _r(f"ೀಬಹುದೇ{EOW}", "ೀಬೋದಾ"),
     _r(f"(?<={K})({C})ಬಾರದು{EOW}", r"\1್ಬಾರ್ದು"),
 
     # --- case endings
