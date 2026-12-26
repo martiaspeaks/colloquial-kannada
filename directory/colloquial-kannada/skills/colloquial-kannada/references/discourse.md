@@ -56,7 +56,7 @@ Kannada grammar, English content words. The English part is a noun or a verb ste
 
 Words Bengaluru speakers usually say in English: time, phone, office, problem, address, account, payment, number, order, ticket, booking, bill, late, cancel, confirm, check, update, manager, doctor, hospital, school, college, current (electricity), tension, adjust.
 
-Words that usually stay Kannada: ಮನೆ, ಊಟ, ನೀರು, ದುಡ್ಡು, ಕೆಲಸ, ಹೆಸರು, ದಿನ, ನಾಳೆ, ನಿನ್ನೆ, ಇವತ್ತು, ಅಮ್ಮ, ಅಪ್ಪ, family terms, food, body.
+Words that usually stay Kannada: ಮನೆ, ಊಟ, ನೀರು, ದುಡ್ಡು, ಕೆಲ್ಸ, ಹೆಸ್ರು, ದಿನ, ನಾಳೆ, ನಿನ್ನೆ, ಇವತ್ತು, ಅಮ್ಮ, ಅಪ್ಪ, family terms, food, body.
 
 Mix level knob:
 - **low:** elders, rural, devotional, government: almost no English except unavoidable terms.

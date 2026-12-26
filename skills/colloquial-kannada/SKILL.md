@@ -46,7 +46,7 @@ Most of the bookish feel comes from a small set of forms. Fix these and the text
 | ತಿಳಿದಿಲ್ಲ / ಇಂದು / ಬಹಳ | ಗೊತ್ತಿಲ್ಲ / ಇವತ್ತು / ತುಂಬಾ | everyday words swap |
 | ಅಲ್ಲವೇ? / ಹೌದೇ? | ಅಲ್ವಾ? / ಹೌದಾ? | question tags use -ಆ |
 | ಮೀಟರ್ ಇಲ್ಲ | ಮೀಟ್ರಿಲ್ಲ | one approved exception. English words do not fuse with ಇಲ್ಲ: ನಂಬರ್ ಇಲ್ಲ, ಡ್ರೈವರ್ ಇಲ್ಲ stay apart |
-| ಜನರು / ಮಕ್ಕಳು / ಮದುವೆ | ಜನ್ರು / ಮಕ್ಳು / ಮದ್ವೆ | a short vowel after the first syllable drops, by pattern only: see `references/sound-rules.md` |
+| ಜನರು / ಮಕ್ಕಳು / ಮದುವೆ / ಕೆಲಸ / ಕಡಿಮೆ | ಜನ್ರು / ಮಕ್ಳು / ಮದ್ವೆ / ಕೆಲ್ಸ / ಕಡ್ಮೆ | a short vowel after the first syllable drops, by pattern only: see `references/sound-rules.md` |
 | ಒಳಗೆ ಬನ್ನಿ / ಮೂರು ದಿನ | ಒಳಗ್ ಬನ್ನಿ / ಮೂರ್ ದಿನ | the last vowel drops before another word, stays at a pause |
 | ಫಾಲೋ ಮಾಡಿ ಗುರು / ಬನ್ನಿ ಮಗಾ | ಫಾಲೋ ಮಾಡ್ ಗುರು / ಬಾ ಮಗಾ | a friend vocative takes the bare ನೀನು imperative, never polite -ಇ |
 
@@ -109,7 +109,7 @@ Read `references/agent-prompt.md`: a ready system prompt with few-shot pairs for
 
 ## Rules that are easy to get wrong
 
-- Contract the **grammar**, not every word. ನೀರು, ಊಟ, ಕೆಲಸ, ಮನೆ stay as they are.
+- Contract the **grammar**, not every word. ನೀರು, ಊಟ, ಮನೆ stay as they are.
 - Do not mix registers in one turn: ನೀವು with ಬಾ, or ಮಾಡ್ತೀನಿ next to ಮಾಡುತ್ತೇನೆ.
 - English words keep Kannada grammar: ಕ್ಯಾನ್ಸಲ್ ಮಾಡ್ತೀನಿ, never "I will cancel ಮಾಡ್ತೀನಿ".
 - English words stay whole: never fuse or clip them into the next Kannada word (ನಂಬರ್ ಇಲ್ಲ, not ನಂಬ್ರಿಲ್ಲ). The only approved exception so far is ಮೀಟ್ರಿಲ್ಲ.
