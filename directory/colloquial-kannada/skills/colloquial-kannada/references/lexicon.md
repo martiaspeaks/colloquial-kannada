@@ -21,6 +21,7 @@ Word and phrase swaps. `level`: neutral (always), casual (friends), mix (English
 | ಅವನ | ಅವ್ನ | neutral | word |  |
 | ಅವಳ | ಅವ್ಳ | neutral | word |  |
 | ಅದರ | ಅದ್ರ | neutral | word | ನಂಗ್ ಅದ್ರ ಬಗ್ಗೆ ಗೊತ್ತಿಲ್ಲ. Native speaker, 2026-12-13. |
+| ಅವರ | ಅವ್ರ್ | casual | preword | native speaker, 2026-12-25 |
 | ಅವರ | ಅವ್ರ | neutral | word |  |
 | ಅವನನ್ನು | ಅವ್ನನ್ನ | neutral | word |  |
 | ಅವಳನ್ನು | ಅವ್ಳನ್ನ | neutral | word |  |
@@ -144,3 +145,14 @@ Word and phrase swaps. `level`: neutral (always), casual (friends), mix (English
 | ಮನೇಲಿ | ಮನೇಲ್ | casual | preword | native speaker, 2026-12-25: short ಲ್ before a word |
 | ಆಡುತ್ತಿದ್ದಾರೆ | ಆಡ್ತಿದ್ದಾರೆ | neutral | word | native speaker, 2026-12-25 |
 | ಕರೆಯುತ್ತಿದ್ದಾರೆ | ಕರೀತಾ ಇದ್ದಾರೆ | neutral | word | native speaker, 2026-12-25: said with a y between the parts (ಕರೀತಾಯ್); ಕರೀತಿದ್ದಾರೆ is also right |
+| ಅವ್ರ | ಅವ್ರ್ | casual | preword | native speaker, 2026-12-25 |
+| ನೀನು | ನೀನ್ | casual | preword | native speaker, 2026-12-25 |
+| ನಾವು | ನಾವ್ | casual | preword | native speaker, 2026-12-25 |
+| ಯಾವಾಗ | ಯಾವಾಗ್ | casual | preword | native speaker, 2026-12-25 |
+| ಮುಂದಿನ | ಮುಂದಿನ್ | casual | preword | native speaker, 2026-12-25 |
+| ಮಗನ | ಮಗನ್ | casual | preword | native speaker, 2026-12-25 |
+| ಮಲಗಿದ್ದ | ಮಲ್ಗಿದ್ದ | neutral | prefix | native speaker, 2026-12-25 |
+| ಅವಳು ಇನ್ನೂ | ಅವ್ಳಿನ್ನೂ | casual | phrase | native speaker, 2026-12-25 |
+| ಲೇಟ್ ಆಗುತ್ತಿದೆ | ಲೇಟಾಗ್ತಿದೆ | casual | phrase | native speaker, 2026-12-25 |
+| ಎಷ್ಟು | ಎಷ್ಟ್ | casual | preword | native speaker, 2026-12-25 |
+| ನಮ್ಮ ಮನೆ | ನಮ್ಮನೆ | casual | prefix | native speaker, 2026-12-25 |

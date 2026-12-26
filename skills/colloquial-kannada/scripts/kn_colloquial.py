@@ -119,9 +119,9 @@ PRE_RULES = [
 
 MORPH_RULES = [
     # --- -ಇಯು / -ಎಯು stems: ಕುಡಿಯುತ್ತೇನೆ → ಕುಡೀತೀನಿ
-    _r(f"[ಿೆ]ಯುತ್ತ(?!ೆ{EOW}|ದೆ)", "ೀತ"),
+    _r(f"[ಿೆ]ಯುತ್ತ(?!ೆ{EOW}|ದೆ|ಾ *\\?)", "ೀತ"),
     # --- generic -ುತ್ತ- contraction (consonant must not be word-initial: protects ಸುತ್ತು)
-    _r(f"(?<={K})({C})ುತ್ತ(?!ೆ{EOW}|ದೆ)", r"\1್ತ"),
+    _r(f"(?<={K})({C})ುತ್ತ(?!ೆ{EOW}|ದೆ|ಾ *\\?)", r"\1್ತ"),
     # --- 3rd (kept uncontracted) neuter present: ಆಗುತ್ತದೆ → ಆಗುತ್ತೆ ; question ಆಗುತ್ತದೆಯೇ → ಆಗುತ್ತಾ
     _r(f"ುತ್ತದೆಯೇ{EOW}", "ುತ್ತಾ"),
     _r(f"ುತ್ತದೆಯಾ{EOW}", "ುತ್ತಾ"),
