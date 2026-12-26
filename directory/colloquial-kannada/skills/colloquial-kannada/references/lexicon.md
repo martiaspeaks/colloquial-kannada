@@ -139,3 +139,4 @@ Word and phrase swaps. `level`: neutral (always), casual (friends), mix (English
 | ಆಗಲಿ | ಆಗ್ಲಿ | neutral | word | native speaker, 2026-12-25; IndicVoices 28 short, 2 full |
 | ಯಾವ | ಯಾವ್ | casual | preword | native speaker, 2026-12-25; IndicVoices 83 short, 33 full |
 | ಯಾವುದೇ ತೊಂದರೆ ಇಲ್ಲ | ಯಾವ್ದೇ ತೊಂದ್ರೆ ಇಲ್ಲ | neutral | phrase | no problem at all; only the bare phrase means ಪರ್ವಾಗಿಲ್ಲ |
+| ತೊಂದರೆ | ತೊಂದ್ರೆ | neutral | word | native speaker, 2026-12-25; IndicVoices 32 short, 4 full |
