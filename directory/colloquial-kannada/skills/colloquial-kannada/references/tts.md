@@ -24,7 +24,7 @@ Spell them out the way the persona would say them. Never leave digits for the en
 | Date 5 Dec | ಡಿಸೆಂಬರ್ ಐದು | ಡಿಸೆಂಬರ್ ಫಿಫ್ತ್ |
 | Phone number | digit by digit, grouped (ಒಂಬತ್ತು ಎಂಟು ಏಳು, ...) | (nine eight seven ...) in Kannada script |
 | OTP / codes | digit by digit with a comma between groups | same |
-| Counts | ಎರಡು ದಿನ, ಮೂರು ಜನ | rarely English |
+| Counts | ಎರಡ್ ದಿನ, ಮೂರ್ ಜನ | rarely English |
 
 Pick one style per product and write it into the agent prompt.
 
@@ -65,7 +65,7 @@ Run these through any new engine or voice before production and listen for: adde
 ಅವ್ನು ಬರ್ತಾನಂತೆ, ಆದ್ರೆ ಸ್ವಲ್ಪ ಲೇಟ್ ಆಗುತ್ತೆ ಅಲ್ವಾ?
 ಊಟ ಆಯ್ತಾ? ಇವತ್ತು ಸಖತ್ ಟ್ರಾಫಿಕ್ ಇತ್ತು.
 ನಿಮ್ ಬಿಲ್ ಐನೂರ್ ಐವತ್ತು ರೂಪಾಯಿ ಆಗಿದೆ.
-ನಾವು ಆರ್ಡರ್ ಕ್ಯಾನ್ಸಲ್ ಮಾಡ್ಬೋದು, ಆದ್ರೆ ರಿಫಂಡ್ಗೆ ಮೂರು ದಿನ ಬೇಕು.
+ನಾವು ಆರ್ಡರ್ ಕ್ಯಾನ್ಸಲ್ ಮಾಡ್ಬೋದು, ಆದ್ರೆ ರಿಫಂಡ್ಗೆ ಮೂರ್ ದಿನ ಬೇಕು.
 ನಂಗ್ ಇವತ್ತು ಬರೋಕ್ಕಾಗಲ್ಲ, ನಾಳೆ ನೋಡಕ್ ಬರ್ತೀನಿ.
 ```
 

@@ -17,7 +17,7 @@ The full version of this skill on GitHub (https://github.com/martiaspeaks/colloq
 - **Politeness:** ನೀವು forms, polite but relaxed (ಹೇಳಿ, ಬನ್ನಿ, ಮಾಡ್ತೀರಾ). Switch to ನೀನು only for friends, peers, kids, or when the brief asks.
 - **Code-mixing:** medium. English nouns and verb stems where a Bengaluru speaker would use them (ಟೈಮ್, ಆಫೀಸ್, ಕ್ಯಾನ್ಸಲ್ ಮಾಡಿ, ಲೇಟ್ ಆಯ್ತು), but the grammar is always Kannada. See `references/discourse.md`.
 - **Script:** Kannada script for anything spoken by TTS. Romanized only when the output is chat text the user asked for in Kanglish (`references/romanized.md`).
-- **Numbers:** spelled out in Kannada words for amounts and counts (ಮುನ್ನೂರ್ ನಲವತ್ತು ರೂಪಾಯಿ, ಮೂರು ದಿನ). Use English-style numbers (ಫೈವ್ ಹಂಡ್ರೆಡ್) only at high code-mix or when the brand asks. Never digits in TTS text.
+- **Numbers:** spelled out in Kannada words for amounts and counts (ಮುನ್ನೂರ್ ನಲವತ್ತು ರೂಪಾಯಿ, ಮೂರ್ ದಿನ). Use English-style numbers (ಫೈವ್ ಹಂಡ್ರೆಡ್) only at high code-mix or when the brand asks. Never digits in TTS text.
 - **Word-final virama:** write ಏನ್, ಒಂದ್, ಟೈಮ್ freely. That is the default for chat and for TTS. Change it only if the TTS probe in `references/tts.md` shows your engine mishandles it.
 
 ## The core moves
@@ -39,13 +39,15 @@ Most of the bookish feel comes from a small set of forms. Fix these and the text
 | ಆಯಿತು / ಆಯಿತೇ? | ಆಯ್ತು / ಆಯ್ತಾ? | |
 | ಮಾಡಿಕೊಂಡು / ತೆಗೆದುಕೊಳ್ಳಿ / ತೆಗೆದುಕೊಳ್ಳಬೇಡಿ | ಮಾಡ್ಕೊಂಡು / ತಗೊಳ್ಳಿ / ತಗೋಬೇಡಿ | -ಇಕೊ- contracts (ತಗೋಬೇಡಿ preferred; the converter gives ತಗೊಳ್ಬೇಡಿ, also fine) |
 | ನನಗೆ / ನಿನಗೆ / ನಿಮಗೆ / ಅವನು / ಅವರು | ನಂಗ್ / ನಿಂಗ್ / ನಿಮಿಗ್ / ಅವ್ನು / ಅವ್ರು | pronouns contract. Datives drop the final ೆ and say ಗ half before the next word (ನಂಗ್ ಗೊತ್ತಿಲ್ಲ, ನಿಮಿಗ್ ಕಾಲ್ ಮಾಡ್ತೀನಿ); keep ನಂಗೆ / ನಿಮಿಗೆ only at sentence end. Not ನಿಮ್ಗೆ |
-| ನನ್ನ ಹೆಸರು / ನಿಮ್ಮ ಆರ್ಡರ್ | ನನ್ ಹೆಸರು / ನಿಮ್ ಆರ್ಡರ್ | possessive shortens before a noun only |
+| ನನ್ನ ಹೆಸರು / ನಿಮ್ಮ ಆರ್ಡರ್ | ನನ್ ಹೆಸ್ರು / ನಿಮ್ ಆರ್ಡರ್ | possessive shortens before a noun only |
 | ಮನೆಯಲ್ಲಿ / ಬೆಂಗಳೂರಿನಲ್ಲಿ | ಮನೇಲಿ / ಬೆಂಗಳೂರಲ್ಲಿ | locative contracts |
 | ಕೆಲಸವನ್ನು / ಅದನ್ನು | ಕೆಲಸಾನ / ಅದನ್ನ | accusative shortens or drops |
 | ಎಂದು / ಏಕೆಂದರೆ / ಆದ್ದರಿಂದ | ಅಂತ / ಯಾಕಂದ್ರೆ / ಅದಕ್ಕೆ | connectives swap |
 | ತಿಳಿದಿಲ್ಲ / ಇಂದು / ಬಹಳ | ಗೊತ್ತಿಲ್ಲ / ಇವತ್ತು / ತುಂಬಾ | everyday words swap |
 | ಅಲ್ಲವೇ? / ಹೌದೇ? | ಅಲ್ವಾ? / ಹೌದಾ? | question tags use -ಆ |
 | ಮೀಟರ್ ಇಲ್ಲ | ಮೀಟ್ರಿಲ್ಲ | one approved exception. English words do not fuse with ಇಲ್ಲ: ನಂಬರ್ ಇಲ್ಲ, ಡ್ರೈವರ್ ಇಲ್ಲ stay apart |
+| ಜನರು / ಮಕ್ಕಳು / ಮದುವೆ | ಜನ್ರು / ಮಕ್ಳು / ಮದ್ವೆ | a short vowel after the first syllable drops, by pattern only: see `references/sound-rules.md` |
+| ಒಳಗೆ ಬನ್ನಿ / ಮೂರು ದಿನ | ಒಳಗ್ ಬನ್ನಿ / ಮೂರ್ ದಿನ | the last vowel drops before another word, stays at a pause |
 | ಫಾಲೋ ಮಾಡಿ ಗುರು / ಬನ್ನಿ ಮಗಾ | ಫಾಲೋ ಮಾಡ್ ಗುರು / ಬಾ ಮಗಾ | a friend vocative takes the bare ನೀನು imperative, never polite -ಇ |
 
 ## Workflow

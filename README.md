@@ -84,7 +84,8 @@ skills/colloquial-kannada/
     romanized.md            Kanglish conventions
     agent-prompt.md         ready system prompt for a voice agent
     variants.tsv            STT spelling variants
-  scripts/kn_colloquial.py  lint / convert / normalize / roman / tts / pls / test
+  scripts/kn_colloquial.py  lint / convert / normalize / roman / tts / pls / suggest / learn / test
+  scripts/kn_sound.py       general sound patterns (which short vowels drop)
   tests/cases.tsv           regression cases
   tests/pronunciation_probe.tsv  15-line probe for a new TTS engine or voice
 tools/probe_measure.py      Praat measurements for a probe take (ri/ru, retroflex, held consonants)

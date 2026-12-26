@@ -112,7 +112,7 @@ Stem effects:
 | ಅವನಿಗೆ / ಅವಳಿಗೆ / ಅವರಿಗೆ | ಅವ್ನಿಗೆ / ಅವ್ಳಿಗೆ / ಅವ್ರಿಗೆ |
 | ಅವನ / ಅವಳ / ಅವರ | ಅವ್ನ / ಅವ್ಳ / ಅವ್ರ |
 | ನನ್ನನ್ನು / ನಿನ್ನನ್ನು | ನನ್ನ / ನಿನ್ನ |
-| ನನ್ನ / ನಿಮ್ಮ (before a noun) | ನನ್ / ನಿಮ್ (casual level: ನನ್ ಹೆಸರು, ನಿಮ್ ಆರ್ಡರ್) |
+| ನನ್ನ / ನಿಮ್ಮ (before a noun) | ನನ್ / ನಿಮ್ (casual level: ನನ್ ಹೆಸ್ರು, ನಿಮ್ ಆರ್ಡರ್) |
 | ಏನನ್ನು | ಏನ್ |
 | ಎಲ್ಲರೂ / ಎಲ್ಲವೂ | ಎಲ್ರೂ / ಎಲ್ಲಾ |
 | ಯಾವುದು | ಯಾವ್ದು |
@@ -157,4 +157,4 @@ These need rewording by the agent, not substitution:
 - Sanskritised verbs: ವಾಸಿಸುತ್ತೀರಿ → ಇರ್ತೀರಾ / ಇರೋದು; ಪ್ರಾರಂಭಿಸುತ್ತೇವೆ → ಶುರು ಮಾಡ್ತೀವಿ; ಸ್ವೀಕರಿಸಿದ್ದೇವೆ → ಬಂದಿದೆ / ಸಿಕ್ಕಿದೆ.
 - Passive and "ಸಾಧ್ಯ" constructions: ಇದನ್ನು ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ → ಇದು ಮಾಡೋಕ್ಕಾಗಲ್ಲ.
 - Long relative clauses: break into two short sentences.
-- Formal sentence openers: ಮೊದಲನೆಯದಾಗಿ, ಆದಾಗ್ಯೂ, ಈ ನಿಟ್ಟಿನಲ್ಲಿ. Drop them or use ಮೊದಲು, ಆದ್ರೂ.
+- Formal sentence openers: ಮೊದಲನೆಯದಾಗಿ, ಆದಾಗ್ಯೂ, ಈ ನಿಟ್ಟಿನಲ್ಲಿ. Drop them or use ಮೊದ್ಲು, ಆದ್ರೂ.

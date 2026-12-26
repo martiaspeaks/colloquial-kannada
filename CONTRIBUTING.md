@@ -16,6 +16,7 @@ Most fixes touch two files in `skills/colloquial-kannada/`:
 1. **The rule or word.**
    - A single word or phrase swap goes in `references/lexicon.tsv`: `formal`, `spoken`, `level` (`neutral` / `casual` / `mix`), `kind` (`word` / `phrase` / `prefix` / `preword`), `note`.
    - An STT spelling variant goes in `references/variants.tsv`.
+   - A vowel-dropping pattern goes in `references/sound_patterns.tsv` with its rule in `scripts/kn_sound.py`, as `candidate` until a native speaker approves it.
    - A grammar pattern goes in `scripts/kn_colloquial.py` (`MORPH_RULES`). Keep rules ordered and commented.
 2. **A test case** in `tests/cases.tsv`: `mode`, `level`, `input`, `expected`.
 

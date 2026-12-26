@@ -27,4 +27,5 @@ The tendency is not exceptionless, so no one should apply change 1 to every word
 - Harold Schiffman, *A Reference Grammar of Spoken Kannada* (1983), 1.3.3 to 1.3.7, pp. 17-21: final vowel before a pause, vowel deletion, cluster reduction. It also advises keeping the vowel in doubt.
 - William Bright, *An Outline of Colloquial Kannada* (1958): the description Schiffman relies on.
 - D. N. S. Bhat, *Sound Change* (2001), p. 66, for the Mysore dialect (ಕುದುರೆ → ಕುದ್ರೆ, ಬಾಗಿಲು → ಬಾಗ್ಲು); known here only through a quotation.
+- *A Manual of Modern Kannada* (Heidelberg, HASP, open access), ch. 28 "Colloquialisms", pp. 279-284: contracted case and verb endings. It stresses that there is no single standard spoken Kannada, so native corrections win. Example: it gives ನಿಮ್ಗೆ, and this skill uses ನಿಮಿಗೆ on a native speaker's correction.
 - L. Manjulakshi, "A Comparative Phonology of Mysore District Kannada Dialects", *Language in India* 3 (2003): ಅರಿಸಿಣ → ಅರ್ಸ್ಣ. Its other changes (ಹತ್ತು → ಅತ್ತು, ದಿನ → ಜಿನ) are rural and are not used here.

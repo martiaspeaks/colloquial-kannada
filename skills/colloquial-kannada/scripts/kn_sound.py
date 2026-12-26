@@ -22,7 +22,7 @@ SHORT = {"", "ಿ", "ು"}
 
 # English words written in Kannada script stay whole (native rule, 2026-12-13): no clipping before their endings.
 ENGLISH = re.compile("^(?:ಮೀಟರ|ನಂಬರ|ಡ್ರೈವರ|ಆರ್ಡರ|ಪೇಪರ|ಸೂಪರ|ಕಂಪ್ಯೂಟರ|ಓನರ|ಲೀಡರ|ಟೀಚರ|ಆಫೀಸರ|ಮ್ಯಾನೇಜರ|ಕಸ್ಟಮರ|ಲೆಟರ|"
-                     "ಸೆಂಟರ|ಪವರ|ವಾಟರ|ಟವರ|ಸ್ಕೂಟರ|ಮೋಟರ|ಪ್ಲೇಯರ|ಸಿಗ್ನಲ|ಹೋಟೆಲ|ಚಾನಲ|ಚಾನೆಲ|ಮಾಡಲ|ಲೆವೆಲ|ಟ್ಯಾಕ್ಸ|ಬಸ|ರೋಡ|ಟಿಕೆಟ|ಕಂಪನಿ|ಕಂಪೆನಿ)|ಫ|್ಯಾ")
+                     "ಸೆಂಟರ|ಪವರ|ವಾಟರ|ಟವರ|ಸ್ಕೂಟರ|ಮೋಟರ|ಪ್ಲೇಯರ|ಕಲರ|ಡಾಲರ|ಪ್ರಿನ್ಸಿಪಾಲ|ಇಂಜಿನಿಯರ|ಎಂಜಿನಿಯರ|ಡಾಕ್ಟರ|ಲಾಯರ|ನರ್ಸ|ಫಿಲ್ಟರ|ಮಾಸ್ಟರ|ಬ್ಯಾನರ|ಪೋಸ್ಟರ|ಸ್ಟಿಕರ|ಸಿಗ್ನಲ|ಹೋಟೆಲ|ಚಾನಲ|ಚಾನೆಲ|ಮಾಡಲ|ಲೆವೆಲ|ಟ್ಯಾಕ್ಸ|ಬಸ|ರೋಡ|ಟಿಕೆಟ|ಕಂಪನಿ|ಕಂಪೆನಿ)|ಫ|್ಯಾ")
 PLACE_END = ("ಹಳ್ಳಿ", "ನಗರ", "ಪೇಟೆ", "ಪುರ", "ಕೋಟೆ", "ಘಟ್ಟ", "ಬಾವಿ", "ವಾಡಿ", "ಗುಡಿ", "ಪಾಳ್ಯ", "ಕೆರೆ", "ಸಂದ್ರ")
 WHERE = ("ಕೆಳಗೆ", "ಒಳಗೆ", "ಹೊರಗೆ")
 NUMBERS = ("ಒಂದು", "ಎರಡು", "ಮೂರು", "ನಾಲ್ಕು", "ಐದು", "ಆರು", "ಏಳು", "ಎಂಟು", "ಹತ್ತು", "ನೂರು", "ಇನ್ನೂರು", "ಮುನ್ನೂರು",
@@ -125,7 +125,13 @@ def _lu_nu(word: str) -> str:
         if word in ("ನಮ್ಮನೆ", "ನಿಮ್ಮನೆ") or not us or len(us) < 3 or not _is_double(us[-2]):
             return word
         return _ending(word, "ನ", "ೆ", short={""})
+    if word.endswith("ನು") and not word.endswith("ವನು"):
+        return word  # ಅವನು → ಅವ್ನು, but a noun loses the whole -ನು in speech (ಆತನು → ಆತ), never ಆತ್ನು
     return _ending(word, "ಲಳನ", "ುೂೇ", short={"", "ಿ", "ು"})
+
+
+def _iyalli(word: str) -> str:
+    return re.sub("ಿಯಲ್ಲಿ$", "ೀಲಿ", word) if not ENGLISH.search(word) else word
 
 
 RULES = {
@@ -134,6 +140,7 @@ RULES = {
     "du": lambda w: _ending(w, "ದ", "ುೂೇ", short={"", "ು"}, allow_double=False),
     "ve": lambda w: _ending(w, "ವ", "ೆ"),
     "place": _place,
+    "iyalli": _iyalli,
 }
 
 
