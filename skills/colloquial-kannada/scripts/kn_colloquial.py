@@ -386,7 +386,7 @@ FORMAL_RULES = [
 
 # spoken words that are ordinary words too; never reverse-map them
 AMBIGUOUS_SPOKEN = {"ಅದಕ್ಕೆ", "ಹೇಳಿ", "ಜೊತೆ", "ಜೊತೆಗೆ", "ಆಮೇಲೆ", "ತುಂಬಾ", "ಎಲ್ಲಾ", "ಬೇಗ",
-                    "ಆಗಲ್ಲ", "ಆಗುತ್ತೆ", "ಮತ್ತೆ", "ಏನ್", "ನನ್ನ", "ನಿನ್ನ", "ಖಂಡಿತ", "ನಿನ್ನೆ"}
+                    "ಆಗಲ್ಲ", "ಆಗುತ್ತೆ", "ಮತ್ತೆ", "ಏನ್", "ನನ್ನ", "ನಿನ್ನ", "ಖಂಡಿತ", "ನಿನ್ನೆ", "ದಿನದಲ್ಲಿ", "ದಿನ ಆಯ್ತು"}
 
 
 def load_variants():
@@ -423,6 +423,8 @@ def normalize_text(text: str, to: str) -> str:
         text = re.sub(SOW + f"({K}{{2,}}[ಿೊ])ಗ್" + EOW, r"\1ಗೆ", text)
         text = re.sub(SOW + "(ತಗೊಂಡ|ಮಾಡ್ಕೊಂಡ|ಹಾಕ್ಕೊಂಡ)್" + EOW, r"\1ು", text)
         text = re.sub(SOW + "ನಾನ್(?= ?-?(?:ವೆಜ್|ಸ್ಟಾಪ್|ಸ್ಟಿಕ್|ಎಸಿ))", "ನಾನ\u200c್", text)  # English "non-"
+        # ಅವ್ನ್ is "he", but "his" before a postposition: ಅವ್ನ್ ಮೇಲೆ → ಅವನ ಮೇಲೆ
+        text = re.sub(SOW + f"ಅವ್ನ್(?= (?:ಮೇಲೆ|ಹತ್ರ|ಜೊತೆ|ಬಗ್ಗೆ){EOW})", "ಅವನ", text)
         seen = set(AMBIGUOUS_SPOKEN)
         rev.sort(key=lambda x: -len(x[0]))
         for spoken, formal in rev:
