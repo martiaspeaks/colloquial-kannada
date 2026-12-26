@@ -378,7 +378,7 @@ FORMAL_RULES = [
 
 # spoken words that are ordinary words too; never reverse-map them
 AMBIGUOUS_SPOKEN = {"ಅದಕ್ಕೆ", "ಹೇಳಿ", "ಜೊತೆ", "ಜೊತೆಗೆ", "ಆಮೇಲೆ", "ತುಂಬಾ", "ಎಲ್ಲಾ", "ಬೇಗ",
-                    "ಆಗಲ್ಲ", "ಆಗುತ್ತೆ", "ಮತ್ತೆ", "ಏನ್", "ನನ್ನ", "ನಿನ್ನ", "ಖಂಡಿತ"}
+                    "ಆಗಲ್ಲ", "ಆಗುತ್ತೆ", "ಮತ್ತೆ", "ಏನ್", "ನನ್ನ", "ನಿನ್ನ", "ಖಂಡಿತ", "ನಿನ್ನೆ"}
 
 
 def load_variants():

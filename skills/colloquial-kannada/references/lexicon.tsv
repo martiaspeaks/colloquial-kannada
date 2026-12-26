@@ -6,6 +6,7 @@ formal	spoken	level	kind	note
 ಅವನು	ಅವ್ನ್	casual	preword	native speaker, 2026-12-25
 ಅವನು	ಅವ್ನು	neutral	word
 ಅವಳು	ಅವ್ಳು	neutral	word
+ಅವರು	ಅವ್ರ್	casual	preword	native speaker, 2026-12-26
 ಅವರು	ಅವ್ರು	neutral	word
 ಇವನು	ಇವ್ನು	neutral	word
 ಇವಳು	ಇವ್ಳು	neutral	word
@@ -44,6 +45,7 @@ formal	spoken	level	kind	note
 ಹೌದೇ	ಹೌದಾ	neutral	word
 ನಿಮ್ಗೆ	ನಿಮಿಗೆ	neutral	word	older spelling in this skill; ನಿಮಿಗ್ is how it is said
 ನಮ್ಗೆ	ನಮಿಗೆ	neutral	word	
+ಇಂದು	ಇವತ್	casual	preword	native speaker, 2026-12-26
 ಇಂದು	ಇವತ್ತು	neutral	word
 ಇಂದೇ	ಇವತ್ತೇ	neutral	word
 ಈಗಲೇ	ಈಗ್ಲೇ	neutral	word
@@ -79,7 +81,7 @@ formal	spoken	level	kind	note
 ಏನು	ಏನ್	casual	preword	before a verb: ಏನ್ ಮಾಡ್ತಿದ್ದೀರಾ. Keep ಏನು at sentence end.
 ಮತ್ತು	ಮತ್ತೆ	casual	word	often better dropped: ನಾನೂ ಅವ್ನೂ
 ಸುಮ್ಮನೆ	ಸುಮ್ನೆ	casual	word
-ಒಂದು ನಿಮಿಷ	ಒಂದ್ ನಿಮಿಷ	casual	phrase
+ಒಂದು ನಿಮಿಷ	ಒಂದ್ ನಿಮ್ಷ	casual	phrase
 ಹಣ	ದುಡ್ಡು	casual	word
 ತೊಂದರೆ ಇಲ್ಲ	ಪರ್ವಾಗಿಲ್ಲ	casual	phrase
 ಸಮಯ	ಟೈಮ್	mix	word
@@ -170,3 +172,25 @@ formal	spoken	level	kind	note
 ಹೋಟೆಲ್‌ನಲ್ಲಿ	ಹೋಟ್ಲಲ್ಲಿ	casual	word	native speaker, 2026-12-26
 ಹೋಟೆಲ್ನಲ್ಲಿ	ಹೋಟ್ಲಲ್ಲಿ	casual	word	native speaker, 2026-12-26
 ಹೋಟೆಲಲ್ಲಿ	ಹೋಟ್ಲಲ್ಲಿ	casual	word	native speaker, 2026-12-26
+ಅವ್ರು	ಅವ್ರ್	casual	preword	native speaker, 2026-12-26
+ನೀವು	ನೀವ್	casual	preword	native speaker, 2026-12-26
+ಇವತ್ತು	ಇವತ್	casual	preword	native speaker, 2026-12-26
+ಮಾವಿನ	ಮಾವಿನ್	casual	preword	native speaker, 2026-12-26
+ಹಣ್ಣು	ಹಣ್	casual	preword	native speaker, 2026-12-26
+ಚೆನ್ನಾಗಿ ಇದೆ	ಚೆನ್ನಾಗಿದೆ	casual	phrase	native speaker, 2026-12-26
+ಚೆನ್ನಾಗಿ	ಚೆನ್ನಾಗ್	casual	preword	native speaker, 2026-12-26
+ಹೇಗೆ	ಹೇಗ್	casual	preword	native speaker, 2026-12-26
+ಎರಡು	ಎರಡ್	casual	preword	native speaker, 2026-12-26
+ನಿಮಿಷ	ನಿಮ್ಷ	casual	word	native speaker, 2026-12-26
+ತರಕಾರಿ	ತರ್ಕಾರಿ	casual	word	native speaker, 2026-12-26
+ಅಡುಗೆ	ಅಡ್ಗೆ	casual	word	native speaker, 2026-12-26
+ಬಸ್ಸು	ಬಸ್	casual	word	native speaker, 2026-12-26
+ನಿಲ್ಲಿಸಿ	ನಿಲ್ಸಿ	casual	word	native speaker, 2026-12-26
+ಮಾಡದೆ	ಮಾಡ್ದೆ	casual	word	native speaker, 2026-12-26
+ಹೊರಟುಹೋದರು	ಹೊರಟೋದ್ರು	casual	word	native speaker, 2026-12-26
+ನಿನ್ನೆಯ	ನಿನ್ನೆ	casual	word	native speaker, 2026-12-26
+ಮೈಸೂರಿಗೆ	ಮೈಸೂರ್ಗೆ	casual	word	native speaker, 2026-12-26
+ಮಕ್ಕಳಿಗೆ	ಮಕ್ಳಿಗೆ	casual	word	native speaker, 2026-12-26
+ವಾಹನ ಸಂಚಾರ	ಟ್ರಾಫಿಕ್	casual	phrase	native speaker, 2026-12-26
+ರೈಲು ನಿಲ್ದಾಣ	ರೈಲ್ವೇ ಸ್ಟೇಷನ್	casual	phrase	native speaker, 2026-12-26
+ಚಹಾ	ಟೀ	casual	word	native speaker, 2026-12-26

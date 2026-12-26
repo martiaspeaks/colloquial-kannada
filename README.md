@@ -10,7 +10,7 @@ LLMs default to written, bookish Kannada. Put that through a TTS voice and it so
 | ನನಗೆ ಅದರ ಬಗ್ಗೆ ತಿಳಿದಿಲ್ಲ. | ನಂಗ್ ಅದ್ರ ಬಗ್ಗೆ ಗೊತ್ತಿಲ್ಲ. |
 | ನಾನು ಅಲ್ಲಿಗೆ ಹೋಗಲು ಆಗುವುದಿಲ್ಲ. | ನಾನ್ ಅಲ್ಲಿಗ್ ಹೋಗೋಕ್ಕಾಗಲ್ಲ. |
 | ಊಟ ಆಯಿತೇ? | ಊಟ ಆಯ್ತಾ? |
-| ಅವರು ಹೇಳಿದರು ಎಂದು ನಾನು ಮಾಡಲಿಲ್ಲ. | ಅವ್ರು ಹೇಳಿದ್ರು ಅಂತ ನಾನ್ ಮಾಡ್ಲಿಲ್ಲ. |
+| ಅವರು ಹೇಳಿದರು ಎಂದು ನಾನು ಮಾಡಲಿಲ್ಲ. | ಅವ್ರ್ ಹೇಳಿದ್ರು ಅಂತ ನಾನ್ ಮಾಡ್ಲಿಲ್ಲ. |
 
 Use it for voice agents and chatbots, TTS scripts, reels and ad voiceovers, dubbing and dialogue, Kanglish chat, and cleaning up Kannada speech-to-text transcripts.
 

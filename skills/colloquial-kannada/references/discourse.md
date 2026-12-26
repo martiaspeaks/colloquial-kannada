@@ -17,7 +17,7 @@ Vocative endings on imperatives: ಬಾರೋ (to a male friend), ಬಾರೇ (
 
 | Particle | Function | Example |
 |---|---|---|
-| ಅಲ್ವಾ | "isn't it?", seeks agreement | ಇವತ್ತು ಸಂಡೇ ಅಲ್ವಾ? |
+| ಅಲ್ವಾ | "isn't it?", seeks agreement | ಇವತ್ ಸಂಡೇ ಅಲ್ವಾ? |
 | ಅಂತೆ | reportative, "apparently / they say" | ಅವ್ನು ನಾಳೆ ಬರ್ತಾನಂತೆ |
 | ಅಂತ | quotative, "that" | ಬರ್ತೀನಿ ಅಂತ ಹೇಳಿದ |
 | -ಆ (question) | yes/no question | ಊಟ ಆಯ್ತಾ? |
@@ -25,7 +25,7 @@ Vocative endings on imperatives: ಬಾರೋ (to a male friend), ಬಾರೇ (
 | -ಊ (inclusive) | "also / both" | ನಾನೂ ಬರ್ತೀನಿ, ಅವ್ನೂ ಅವ್ಳೂ |
 | ಕಣೋ / ಕಣೇ / ಕಣ್ರೀ | assertive, Old Mysore flavour | ನಿಜ ಕಣೋ |
 | ಸ್ವಲ್ಪ | softener on requests | ಸ್ವಲ್ಪ ಹೇಳ್ತೀರಾ? |
-| ಒಂದ್ | softener, "just" | ಒಂದ್ ನಿಮಿಷ ಇರಿ |
+| ಒಂದ್ | softener, "just" | ಒಂದ್ ನಿಮ್ಷ ಇರಿ |
 | ಬಿಡಿ / ಬಿಡು | dismissive, "never mind / come on" | ಅಯ್ಯೋ ಬಿಡಿ, ಪರ್ವಾಗಿಲ್ಲ |
 | ಹೋಗ್ಲಿ | "let it be / anyway" | ಹೋಗ್ಲಿ ಬಿಡಿ |
 | ಆಯ್ತು | "okay, done, agreed" | ಆಯ್ತು ಸರ್, ಮಾಡ್ತೀನಿ |
@@ -41,7 +41,7 @@ Intensifiers: ತುಂಬಾ (neutral), ಸಖತ್ (casual, "really / great":
 
 Real speech has a few fillers; synthetic speech with none sounds read-out, with many sounds broken. For a voice agent, at most one per turn, mostly at the start:
 
-ಹಾಂ, ... / ಓಕೆ, ... / ಸರಿ, ... / ಅಂದ್ರೆ, ... / ಹೂಂ, ಒಂದ್ ನಿಮಿಷ ...
+ಹಾಂ, ... / ಓಕೆ, ... / ಸರಿ, ... / ಅಂದ್ರೆ, ... / ಹೂಂ, ಒಂದ್ ನಿಮ್ಷ ...
 
 ## Code-mixing (Bengaluru norms)
 
@@ -63,4 +63,4 @@ Mix level knob:
 - **medium (default):** service agents, ads, general content.
 - **high:** IT / startup characters, Gen-Z reels: whole English phrases allowed (ಅದು ಟೋಟಲಿ ವರ್ತ್ ಇಟ್ ಗುರು) but the sentence still ends with a Kannada verb or particle.
 
-Numbers: in Bengaluru, prices, times, phone numbers and dates are often said in English ("ಫೈವ್ ಹಂಡ್ರೆಡ್ ರೂಪೀಸ್", "ಟೆನ್ ಓ ಕ್ಲಾಕ್"), while small counts stay Kannada (ಎರಡು ದಿನ, ಮೂರು ಜನ). Pick one convention per product and keep it. See `tts.md` for how to write them.
+Numbers: in Bengaluru, prices, times, phone numbers and dates are often said in English ("ಫೈವ್ ಹಂಡ್ರೆಡ್ ರೂಪೀಸ್", "ಟೆನ್ ಓ ಕ್ಲಾಕ್"), while small counts stay Kannada (ಎರಡ್ ದಿನ, ಮೂರು ಜನ). Pick one convention per product and keep it. See `tts.md` for how to write them.

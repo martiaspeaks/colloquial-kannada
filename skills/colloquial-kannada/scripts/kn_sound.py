@@ -3,7 +3,7 @@
 Written Kannada keeps short vowels that speech drops. After the first syllable, a short ಅ/ಇ/ಉ between
 two single consonants goes, a double consonant left next to another consonant becomes single
 (ಸುಮ್ಮನೆ → ಸುಮ್ನೆ), and a word-final ಉ/ಎ goes before another word but stays at a pause (ಕೆಳಗ್ ತಳ್ಳು).
-That tendency is too broad to apply blindly (ಗೋಪುರ, ತರಕಾರಿ and ಅಳತೆ keep the vowel), so it is split
+That tendency is too broad to apply blindly (ಗೋಪುರ, ಕಮಲ and ಅಳತೆ keep the vowel), so it is split
 into narrow patterns in references/sound_patterns.tsv. Only `approved` patterns change text;
 `candidate` ones are only suggested. See references/sound-rules.md.
 """

@@ -108,7 +108,8 @@ Stem effects:
 |---|---|
 | ನನಗೆ / ನಿನಗೆ | ನಂಗ್ / ನಿಂಗ್ before another word (half ಗ: ನಂಗ್ ಗೊತ್ತಿಲ್ಲ); ನಂಗೆ / ನಿಂಗೆ at sentence end |
 | ನಮಗೆ / ನಿಮಗೆ | ನಮಿಗ್ / ನಿಮಿಗ್ before another word (half ಗ: ನಿಮಿಗ್ ಕಾಲ್ ಮಾಡ್ತೀನಿ); ನಮಿಗೆ / ನಿಮಿಗೆ at sentence end. Not ನಿಮ್ಗೆ |
-| ಅವನು / ಅವಳು / ಅವರು | ಅವ್ನು / ಅವ್ಳು / ಅವ್ರು |
+| ಅವನು / ಅವಳು / ಅವರು | ಅವ್ನು / ಅವ್ಳು / ಅವ್ರು; ಅವ್ನ್ / ಅವ್ರ್ before another word (ಅವ್ರ್ ಊಟ ಮಾಡಿದ್ರು) |
+| ನಾನು / ನೀನು / ನಾವು / ನೀವು | ನಾನ್ / ನೀನ್ / ನಾವ್ / ನೀವ್ before another word (ನೀವ್ ಕಾಫಿ ಕುಡೀತೀರಾ?); full at a pause |
 | ಇವನು / ಇವಳು / ಇವರು | ಇವ್ನು / ಇವ್ಳು / ಇವ್ರು |
 | ಅವನಿಗೆ / ಅವಳಿಗೆ / ಅವರಿಗೆ | ಅವ್ನಿಗೆ / ಅವ್ಳಿಗೆ / ಅವ್ರಿಗೆ |
 | ಅವನ / ಅವಳ / ಅವರ | ಅವ್ನ / ಅವ್ಳ / ಅವ್ರ |
@@ -130,7 +131,7 @@ Stem effects:
 | ಮನೆಯನ್ನು | ಮನೇನ |
 | ಜೊತೆಯಲ್ಲಿ | ಜೊತೆ (lexicon) |
 | ಮನೆಯಿಂದ | ಮನೆಯಿಂದ / ಮನೇಂದ (not auto) |
-| ಮನೆಗೆ / ಗಂಟೆಗೆ / ಅವರಿಗೆ | ಮನೆಗ್ / ಗಂಟೆಗ್ / ಅವ್ರಿಗ್ before another word (ಮನೆಗ್ ಹೋಗ್ತೀನಿ); ಮನೆಗೆ at a pause. Not words whose ಗೆ is not "to" (ಹೇಗೆ, ಬಾಡಿಗೆ, ಮಜ್ಜಿಗೆ) |
+| ಮನೆಗೆ / ಗಂಟೆಗೆ / ಅವರಿಗೆ | ಮನೆಗ್ / ಗಂಟೆಗ್ / ಅವ್ರಿಗ್ before another word (ಮನೆಗ್ ಹೋಗ್ತೀನಿ); ಮನೆಗೆ at a pause. Not words whose ಗೆ is not "to" (ಬಾಡಿಗೆ, ಮಜ್ಜಿಗೆ) |
 
 Accusative is often dropped entirely for non-human objects: ಪುಸ್ತಕ ತಗೊಂಡ್ ಬಾ (not ಪುಸ್ತಕವನ್ನು ತೆಗೆದುಕೊಂಡು ಬಾ).
 
@@ -143,7 +144,7 @@ Accusative is often dropped entirely for non-human objects: ಪುಸ್ತಕ �
 | ಅಲ್ಲವೇ? | ಅಲ್ವಾ? |
 | ಹೌದೇ? | ಹೌದಾ? |
 | ಏನು? | ಏನು? / ಏನ್? (ಏನ್ before a verb: ಏನ್ ಮಾಡ್ತಿದ್ದೀರಾ?) |
-| ಹೇಗೆ? | ಹೇಗೆ? (ಹೆಂಗೆ in casual / rural speech) |
+| ಹೇಗೆ? | ಹೇಗೆ? / ಹೇಗ್ before another word: ಹೇಗ್ ಮಾಡಿದ್ರಿ? (ಹೆಂಗೆ in casual / rural speech) |
 | ಏಕೆ? | ಯಾಕೆ? |
 
 ## 10. Casual forms (auto, skipped at `--level neutral`)

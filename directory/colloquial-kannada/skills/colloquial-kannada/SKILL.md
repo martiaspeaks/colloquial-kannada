@@ -38,7 +38,7 @@ Most of the bookish feel comes from a small set of forms. Fix these and the text
 | ಮುಗಿದ ನಂತರ / ಮುಗಿದ ಮೇಲೆ | ಮುಗಿದ್ಮೇಲೆ | fuses into one word |
 | ಆಯಿತು / ಆಯಿತೇ? | ಆಯ್ತು / ಆಯ್ತಾ? | |
 | ಮಾಡಿಕೊಂಡು / ತೆಗೆದುಕೊಳ್ಳಿ / ತೆಗೆದುಕೊಳ್ಳಬೇಡಿ | ಮಾಡ್ಕೊಂಡು / ತಗೊಳ್ಳಿ / ತಗೋಬೇಡಿ | -ಇಕೊ- contracts (ತಗೋಬೇಡಿ preferred; the converter gives ತಗೊಳ್ಬೇಡಿ, also fine) |
-| ನನಗೆ / ನಿನಗೆ / ನಿಮಗೆ / ಅವನು / ಅವರು | ನಂಗ್ / ನಿಂಗ್ / ನಿಮಿಗ್ / ಅವ್ನು / ಅವ್ರು | pronouns contract. Datives drop the final ೆ and say ಗ half before the next word (ನಂಗ್ ಗೊತ್ತಿಲ್ಲ, ನಿಮಿಗ್ ಕಾಲ್ ಮಾಡ್ತೀನಿ); keep ನಂಗೆ / ನಿಮಿಗೆ only at sentence end. Not ನಿಮ್ಗೆ |
+| ನನಗೆ / ನಿನಗೆ / ನಿಮಗೆ / ಅವನು / ಅವರು | ನಂಗ್ / ನಿಂಗ್ / ನಿಮಿಗ್ / ಅವ್ನ್ / ಅವ್ರ್ | pronouns contract; ಅವ್ನು / ಅವ್ರು at a pause. Datives drop the final ೆ and say ಗ half before the next word (ನಂಗ್ ಗೊತ್ತಿಲ್ಲ, ನಿಮಿಗ್ ಕಾಲ್ ಮಾಡ್ತೀನಿ); keep ನಂಗೆ / ನಿಮಿಗೆ only at sentence end. Not ನಿಮ್ಗೆ |
 | ನನ್ನ ಹೆಸರು / ನಿಮ್ಮ ಆರ್ಡರ್ / ನಮ್ಮ ಬೀದಿ / ನಿನ್ನ ಜೊತೆ | ನನ್ ಹೆಸ್ರು / ನಿಮ್ ಆರ್ಡರ್ / ನಮ್ ಬೀದಿ / ನಿನ್ ಜೊತೆ | possessive shortens before a noun only |
 | ಮನೆಯಲ್ಲಿ / ಬೀದಿಯಲ್ಲಿ / ಬೆಂಗಳೂರಿನಲ್ಲಿ | ಮನೇಲಿ / ಬೀದೀಲಿ / ಬೆಂಗ್ಳೂರಲ್ಲಿ | locative contracts. ಮನೇಲಿ is ಮನೇಲ್ before another word (ಮನೇಲ್ ಇದ್ದಾರೆ) |
 | ಮನೆಗೆ ಹೋಗು / ಅವರಿಗೆ ಹೇಳಿ | ಮನೆಗ್ ಹೋಗು / ಅವ್ರಿಗ್ ಹೇಳಿ | "to" ends in a half ಗ್ before another word, stays ಗೆ at a pause |
@@ -57,7 +57,7 @@ Most of the bookish feel comes from a small set of forms. Fix these and the text
 
 1. Think the meaning first, then say it the way a Bengaluru person would say it out loud. Do not write formal Kannada and "translate down"; that leaves formal word order and vocabulary behind.
 2. Keep sentences short (one idea, under ~12 words for voice). Spoken Kannada drops subjects when clear, drops ಮತ್ತು (uses -ಊ ... -ಊ or ಆಮೇಲೆ), and puts the verb last.
-3. Add the pragmatic layer sparingly: ಸ್ವಲ್ಪ, ಒಂದ್ ನಿಮಿಷ, ಅಲ್ವಾ, ಅಂತೆ, ಹೂಂ, ಆಯ್ತು, ಸರ್/ಮೇಡಂ (see `references/discourse.md`). One or two per turn, not every line.
+3. Add the pragmatic layer sparingly: ಸ್ವಲ್ಪ, ಒಂದ್ ನಿಮ್ಷ, ಅಲ್ವಾ, ಅಂತೆ, ಹೂಂ, ಆಯ್ತು, ಸರ್/ಮೇಡಂ (see `references/discourse.md`). One or two per turn, not every line.
 4. Check the draft against the core moves above and `references/morphology.md`. Every bookish form (ುತ್ತೇನೆ, ಲು, ುವುದಿಲ್ಲ, ದ ನಂತರ, ನನಗೆ) gets its spoken form, or is kept on purpose.
 
 5. For a voice pipeline, also follow `references/tts.md` (numbers, English words, virama-final words, pauses) and `references/pronunciation.md`.
