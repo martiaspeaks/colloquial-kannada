@@ -19,11 +19,13 @@ If dropping the vowel would put three consonants together, speakers shorten it i
 - Many nouns, including Sanskrit ones: ಗೋಪುರ, ಕಮಲ, ತರಕಾರಿ, ಅಳತೆ, ರಚನೆ.
 - ಮನೆ inside another word: ಅರಮನೆ, ನಮ್ಮನೆ.
 - English words: ಮೀಟರು, ನಂಬರು.
+- The plural -ಗಳು (ಗಿಡಗಳು, not ಗಿಡಗ್ಳು), verbs in -ವೆ (ಬರುತ್ತವೆ), and -ನೇ/-ನೂ added for emphasis (ಅಂತನೇ).
 
 The tendency is not exceptionless, so no one should apply change 1 to every word. `sound_patterns.tsv` cuts it into narrow patterns, each with a status. `approved` patterns change text. `candidate` patterns are only suggestions until a native speaker has approved them. When unsure, keep the vowel: a full vowel sounds careful, a wrongly dropped one sounds wrong.
 
 ## Sources
 
+- IndicVoices (AI4Bharat, CC BY 4.0), "exactly as spoken" transcripts: about 3,200 unscripted clips from Bengaluru and Old Mysore districts, checked 2026-12-25. Shortened forms win where the patterns apply (ಅವ್ರು 136, ಅವರು 26; ಮಕ್ಳು 21, ಮಕ್ಕಳು 4; ಮದ್ವೆ 10, ಮದುವೆ 5) and never appear on most plurals or on ತುಂಬನೇ.
 - Harold Schiffman, *A Reference Grammar of Spoken Kannada* (1983), 1.3.3 to 1.3.7, pp. 17-21: final vowel before a pause, vowel deletion, cluster reduction. It also advises keeping the vowel in doubt.
 - William Bright, *An Outline of Colloquial Kannada* (1958): the description Schiffman relies on.
 - D. N. S. Bhat, *Sound Change* (2001), p. 66, for the Mysore dialect (ಕುದುರೆ → ಕುದ್ರೆ, ಬಾಗಿಲು → ಬಾಗ್ಲು); known here only through a quotation.

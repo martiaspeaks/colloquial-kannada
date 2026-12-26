@@ -119,6 +119,20 @@ def _place(word: str) -> str:
 _AFTER_WORD = f"(?<![{KCH}])(%s)(?= ([{KCH}]))"
 
 
+# Plural -ಗಳು, but not ತಿಂಗಳು "month" or ಮಗಳು "daughter", where ಗಳ belongs to the word.
+PLURAL = re.compile("(?<!ಿಂ)(?<!^ಮ)ಗಳ(?:ು|ೂ|ೇ|ಿಗೆ|ಿಗೂ)$")
+VE_NOUNS = ("ಮದುವೆ", "ಸೇತುವೆ", "ಸಾಸಿವೆ", "ಬಾಳುವೆ")  # verbs keep the vowel: ಬರುತ್ತವೆ, ಇವೆ, ಆಗುವೆ
+KEEP_DU = re.compile("(?:ಬಹುದು|ಬಾರದು|ಇರದು|ಅಂತದು|(?<!ಯಾ)ವುದು)$")
+
+
+def _du(word: str) -> str:
+    return word if KEEP_DU.search(word) else _ending(word, "ದ", "ುೂೇ", short={"", "ು"}, allow_double=False)
+
+
+def _ve(word: str) -> str:
+    return _ending(word, "ವ", "ೆ") if word.endswith(VE_NOUNS) else word
+
+
 def _lu_nu(word: str) -> str:
     # -ನೆ only after a double consonant (ಸುಮ್ಮನೆ, ತಣ್ಣನೆ): ರಚನೆ keeps its vowel, and in ಅರಮನೆ, ನಮ್ಮನೆ the end is ಮನೆ "house"
     if word.endswith("ನೆ"):
@@ -126,20 +140,24 @@ def _lu_nu(word: str) -> str:
         if word in ("ನಮ್ಮನೆ", "ನಿಮ್ಮನೆ") or not us or len(us) < 3 or not _is_double(us[-2]):
             return word
         return _ending(word, "ನ", "ೆ", short={""})
-    if word.endswith("ನು") and not word.endswith("ವನು"):
-        return word  # ಅವನು → ಅವ್ನು, but a noun loses the whole -ನು in speech (ಆತನು → ಆತ), never ಆತ್ನು
+    if word.endswith(("ನು", "ನೂ", "ನೇ")) and word[-3:-2] != "ವ" and word != "ಮೊದಲನೇ":
+        return word  # ಅವನು → ಅವ್ನು, but not ಆತ್ನು, ತುಂಬ್ನೇ or ಎಲ್ನೂ: there -ನೇ/-ನೂ is added for emphasis
+    if PLURAL.search(word) or word == "ತಮಿಳು":
+        return word  # speakers keep the vowel of the plural: ಗಿಡಗಳು, not ಗಿಡಗ್ಳು
     return _ending(word, "ಲಳನ", "ುೂೇ", short={"", "ಿ", "ು"})
 
 
 def _iyalli(word: str) -> str:
-    return re.sub("ಿಯಲ್ಲಿ$", "ೀಲಿ", word) if not ENGLISH.search(word) else word
+    if ENGLISH.search(word) or word.endswith("ರೀತಿಯಲ್ಲಿ"):
+        return word
+    return re.sub("ಿಯಲ್ಲಿ$", "ೀಲಿ", word)
 
 
 RULES = {
     "ru": lambda w: _ending(w, "ರ", "ುೂೇೊ", short={"", "ಿ"}),
     "lu-nu": _lu_nu,
-    "du": lambda w: _ending(w, "ದ", "ುೂೇ", short={"", "ು"}, allow_double=False),
-    "ve": lambda w: _ending(w, "ವ", "ೆ"),
+    "du": _du,
+    "ve": _ve,
     "place": _place,
     "iyalli": _iyalli,
 }

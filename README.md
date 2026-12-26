@@ -88,6 +88,7 @@ skills/colloquial-kannada/
   scripts/kn_sound.py       general sound patterns (which short vowels drop)
   tests/cases.tsv           regression cases
   tests/pronunciation_probe.tsv  15-line probe for a new TTS engine or voice
+tools/spoken_check.py       count how real speakers said a word (needs the IndicVoices text, not in git)
 tools/probe_measure.py      Praat measurements for a probe take (ri/ru, retroflex, held consonants)
 probes/                     probe takes: word timestamps and the listening sheet
 ```
