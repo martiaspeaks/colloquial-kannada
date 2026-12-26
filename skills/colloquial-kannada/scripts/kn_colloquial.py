@@ -129,7 +129,8 @@ MORPH_RULES = [
     _r(f"ದ್ದಾನೆ{EOW}", "ದಾನೆ"),
     _r(f"ದ್ದಾಳೆ{EOW}", "ದಾಳೆ"),
     _r(f"ದ್ದಾರೆ{EOW}", "ದಾರೆ"),
-    _r(f"{SOW}ಇದಾರೆ{EOW}", "ಇದ್ದಾರೆ"),  # native speaker, 2026-12-25; the longer verbs are not confirmed
+    # ದ್ದ stays in the verbs a native speaker has confirmed (2026-12-25); other verbs are still open
+    _r(f"{SOW}(ಇ|ಆಡ್ತಿ|ಕರೀತಿ)ದಾರೆ{EOW}", r"\1ದ್ದಾರೆ"),
     _r(f"ದ್ದೀರಿ{EOW}", "ದೀರಿ"),
     _r(f"ದ್ದೀರಾ{EOW}", "ದೀರಾ"),
     _r(f"ದೆಯೇ{EOW}", "ದ್ಯಾ"),
