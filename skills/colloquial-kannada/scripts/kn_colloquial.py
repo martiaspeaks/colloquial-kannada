@@ -214,6 +214,8 @@ MORPH_RULES = [
 VOCATIVES = "ಗುರು|ಮಗಾ|ಮಚ್ಚಾ|ಮಚ್ಚ|ಬ್ರೋ"
 POLITE_IMPERATIVES = "ಮಾಡಿ|ಹೇಳಿ|ನೋಡಿ|ಕೊಡಿ|ಹೋಗಿ|ಕೇಳಿ|ಬಿಡಿ|ಓದಿ|ಹಾಕಿ|ಇಡಿ"
 CASUAL_RULES = [
+    # questions end in -ರಾ: ಹೇಗಿದ್ದೀರಿ? → ಹೇಗಿದ್ದೀರಾ?, ಎಷ್ಟಕ್ ಕೊಡ್ತೀರಿ? → ಕೊಡ್ತೀರಾ? (native speaker, 2026-12-26)
+    _r(r"(್ತೀ|ೀತೀ|ದ್ದೀ)ರಿ(?= *\?)", r"\1ರಾ"),
     # A friend vocative (ಗುರು, ಮಗಾ) takes the bare ನೀನು imperative, never the polite -ಇ form:
     # ಫಾಲೋ ಮಾಡಿ ಗುರು → ಫಾಲೋ ಮಾಡ್ ಗುರು, ಬನ್ನಿ ಮಗಾ → ಬಾ ಮಗಾ.
     _r(f"{SOW}({'|'.join(w[:-1] for w in POLITE_IMPERATIVES.split('|'))})ಿ (?=(?:{VOCATIVES}){EOW})", r"\1್ "),

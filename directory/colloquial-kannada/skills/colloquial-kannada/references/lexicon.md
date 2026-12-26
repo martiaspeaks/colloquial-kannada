@@ -254,3 +254,21 @@ Word and phrase swaps. `level`: neutral (always), casual (friends), mix (English
 | ಚೀಲ | ಬ್ಯಾಗ್ | mix | word | native speaker, 2026-12-26 |
 | ನಗದು | ಕ್ಯಾಶ್ | mix | word | native speaker, 2026-12-26 |
 | ದುಬಾರಿಯೇ | ಕಾಸ್ಟ್ಲಿನಾ | mix | word | native speaker, 2026-12-26 |
+| ಈಗ | ಈಗ್ | casual | preword | native speaker, 2026-12-26 |
+| ಅಂಗಡಿ | ಅಂಗ್ಡಿ | casual | word | native speaker, 2026-12-26 |
+| ಅಂಗಡಿಯನ್ನು | ಅಂಗ್ಡಿ | casual | word | native speaker, 2026-12-26 |
+| ಸಾವಿರ | ಸಾವ್ರ | casual | preword | native speaker, 2026-12-26 |
+| ಜಾಸ್ತಿಯಾಯಿತು | ಜಾಸ್ತಿ ಆಯ್ತು | casual | word | native speaker, 2026-12-26 |
+| ಯಾರ | ಯಾರ್ | casual | preword | native speaker, 2026-12-26 |
+| ಹತ್ತಿರವೂ | ಹತ್ರಾನೂ | casual | word | native speaker, 2026-12-26 |
+| ಹಳೆಯದು | ಹಳೇದು | casual | word | native speaker, 2026-12-26 |
+| ಸರಿಯಾಗಿ | ಸರಿಯಾಗ್ | casual | preword | native speaker, 2026-12-26 |
+| ಎಷ್ಟಕ್ಕೆ | ಎಷ್ಟಕ್ | casual | preword | native speaker, 2026-12-26 |
+| ಮಾತ್ರೆಯನ್ನು | ಮಾತ್ರೆ | casual | word | native speaker, 2026-12-26 |
+| ನಿದ್ದೆಯೇ | ನಿದ್ದೇನೇ | casual | word | native speaker, 2026-12-26 |
+| ಅಪ್ಪನನ್ನು | ಅಪ್ಪನ್ನ | casual | word | native speaker, 2026-12-26 |
+| ಅಂಗಿ | ಶರ್ಟ್ | mix | word | native speaker, 2026-12-26 |
+| ಖಾತೆಗೆ | ಅಕೌಂಟ್ಗೆ | mix | word | native speaker, 2026-12-26 |
+| ಉಚಿತ | ಫ್ರೀ | mix | word | native speaker, 2026-12-26 |
+| ರಸೀದಿ | ಬಿಲ್ | mix | word | native speaker, 2026-12-26 |
+| ವೈದ್ಯರ | ಡಾಕ್ಟರ್ | mix | word | native speaker, 2026-12-26 |
