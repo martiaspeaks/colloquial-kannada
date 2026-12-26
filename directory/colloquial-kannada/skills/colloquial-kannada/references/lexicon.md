@@ -129,3 +129,4 @@ Word and phrase swaps. `level`: neutral (always), casual (friends), mix (English
 | ಈತನು | ಈತ | neutral | word | A Manual of Modern Kannada, ch. 28, p. 281 |
 | ಇಲ್ಲವಾ | ಇಲ್ವಾ | neutral | word | A Manual of Modern Kannada, ch. 28, p. 281 |
 | ಅಲ್ಲವಾ | ಅಲ್ವಾ | neutral | word | A Manual of Modern Kannada, ch. 28, p. 281 |
+| ನಮ್ಮ | ನಮ್ | casual | preword | only before a noun: ನಮ್ ಬೀದಿ. Native correction, 2026-12-25 |

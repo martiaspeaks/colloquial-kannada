@@ -55,7 +55,7 @@ roman	chat	ಮುಗಿದ್ಮೇಲೆ ಮಾಡ್ತೀನಿ	mugidmele mad
 roman	chat	ಗೊತ್ತಿಲ್ಲ ಗುರು	gottilla guru
 roman	plain	ಊಟ ಆಯ್ತಾ?	oota aaytaa?
 roman	chat	ಬೆಂಗಳೂರು ಸಂಬಳ	bengaluru sambala
-convert	casual	ನಮ್ಮ ತಂಡವು ನಾಳೆ ಬರುತ್ತದೆ.	ನಮ್ಮ ತಂಡ ನಾಳೆ ಬರುತ್ತೆ.
+convert	casual	ನಮ್ಮ ತಂಡವು ನಾಳೆ ಬರುತ್ತದೆ.	ನಮ್ ತಂಡ ನಾಳೆ ಬರುತ್ತೆ.
 convert	casual	ನಾವು ನೀವು ಹಾವು ನೋವು	ನಾವು ನೀವು ಹಾವು ನೋವು
 convert	mix	ನೀವು ಏನನ್ನೂ ಮಾಡಬೇಕಾಗಿಲ್ಲ.	ನೀವು ಏನೂ ಮಾಡ್ಬೇಕಾಗಿಲ್ಲ.
 convert	casual	ಅದನ್ನು ನೋಡಲಿಕ್ಕೆ ಬಂದೆ.	ಅದನ್ನ ನೋಡಕ್ ಬಂದೆ.
@@ -111,3 +111,5 @@ convert	casual	ಡಾಕ್ಟರು ಕಲರು ಕಸ್ಟಮರಿಗೆ.	�
 sound		ಬೀದಿಯಲ್ಲಿ	ಬೀದೀಲಿ
 convert	casual	ಬೀದಿಯಲ್ಲಿ, ದಾರಿಯಲ್ಲಿ, ಹಳ್ಳಿಯಲ್ಲಿ.	ಬೀದೀಲಿ, ದಾರೀಲಿ, ಹಳ್ಳೀಲಿ.
 convert	casual	ಸಿಟಿಯಲ್ಲಿ ಲಾರಿಯಲ್ಲಿ ಕಂಪನಿಯಲ್ಲಿ ಅಂಗಡಿಯಲ್ಲಿ.	ಸಿಟಿಯಲ್ಲಿ ಲಾರಿಯಲ್ಲಿ ಕಂಪನಿಯಲ್ಲಿ ಅಂಗಡೀಲಿ.
+convert	casual	ನಮ್ಮ ದಿನ	ನಮ್ ದಿನ
+convert	casual	ನಮ್ಮ ಮೆಟ್ರೋ ಬಂತು, ಇದು ನಮ್ಮ.	ನಮ್ಮ ಮೆಟ್ರೋ ಬಂತು, ಇದು ನಮ್ಮ.

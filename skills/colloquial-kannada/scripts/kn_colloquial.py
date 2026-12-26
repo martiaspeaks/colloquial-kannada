@@ -68,7 +68,9 @@ def load_lexicon(max_level: str):
         if kind == "prefix":
             pat = re.compile(SOW + re.escape(formal))
         elif kind == "preword":  # only when another Kannada word follows
-            pat = re.compile(SOW + re.escape(formal) + f"(?= (?!ಅಂತ{EOW}|ಅಂದ್ರೆ{EOW}){K})")
+            # ನಮ್ಮ ಮೆಟ್ರೋ is a proper name, so it keeps the full form
+            metro = "|ಮೆಟ್ರೋ" if formal == "ನಮ್ಮ" else ""
+            pat = re.compile(SOW + re.escape(formal) + f"(?= (?!ಅಂತ{EOW}|ಅಂದ್ರೆ{EOW}{metro}){K})")
         else:
             pat = re.compile(SOW + re.escape(formal) + EOW)
         compiled.append((pat, spoken))
@@ -262,7 +264,7 @@ def learn(written: str, spoken: str, kind: str, level: str, note: str) -> int:
     test_level = level if LEVELS[level] >= LEVELS["casual"] else "casual"
     before = convert_text(written, test_level)
     pid = kn_sound.explain(written, spoken)
-    src, exp = (f"{written} ಅಂತ", f"{spoken} ಅಂತ") if kind == "preword" else (written, spoken)
+    src, exp = (f"{written} ದಿನ", f"{spoken} ದಿನ") if kind == "preword" else (written, spoken)
 
     def end(t):
         return t if t.endswith("\n") else t + "\n"
