@@ -272,3 +272,21 @@ Word and phrase swaps. `level`: neutral (always), casual (friends), mix (English
 | ಉಚಿತ | ಫ್ರೀ | mix | word | native speaker, 2026-12-26 |
 | ರಸೀದಿ | ಬಿಲ್ | mix | word | native speaker, 2026-12-26 |
 | ವೈದ್ಯರ | ಡಾಕ್ಟರ್ | mix | word | native speaker, 2026-12-26 |
+| ತೊಳೆದುಕೊಂಡು | ತೊಳ್ಕೊಂಡ್ | casual | preword | native speaker, 2026-12-26 |
+| ತೊಳೆದುಕೊಂಡು | ತೊಳ್ಕೊಂಡು | casual | word | native speaker, 2026-12-26 |
+| ಊಟಕ್ಕೆ | ಊಟಕ್ | casual | preword | native speaker, 2026-12-26 |
+| ದಿನಕ್ಕೆ | ದಿನಕ್ | casual | preword | native speaker, 2026-12-26 |
+| ತೆಗೆದುಕೊಳ್ಳಬೇಕು | ತಗೋಬೇಕು | casual | word | native speaker, 2026-12-26 |
+| ಕಣ್ಣು | ಕಣ್ | casual | preword | native speaker, 2026-12-26 |
+| ಬಿಸಿಲಿನಲ್ಲಿ | ಬಿಸ್ಲಲ್ಲಿ | casual | word | native speaker, 2026-12-26 |
+| ಈಗ ಇಲ್ಲ | ಈಗಿಲ್ಲ | casual | phrase | native speaker, 2026-12-26 |
+| ಸಂಜೆಯೊಳಗೆ | ಸಂಜೆಯೊಳಗ್ | casual | preword | native speaker, 2026-12-26 |
+| ಕಳುಹಿಸಿದ್ದೆ | ಕಳ್ಸಿದ್ದೆ | casual | word | native speaker, 2026-12-26 |
+| ನೋಡಲಿಲ್ಲವೇ | ನೋಡ್ಲಿಲ್ವಾ | casual | word | native speaker, 2026-12-26 |
+| ಧ್ವನಿ | ವಾಯ್ಸ್ | mix | word | native speaker, 2026-12-26 |
+| ವಿಶ್ರಾಂತಿ | ರೆಸ್ಟ್ | mix | word | native speaker, 2026-12-26 |
+| ವಿಳಾಸವನ್ನು | ಅಡ್ರೆಸ್ | mix | word | native speaker, 2026-12-26 |
+| ಔಷಧಿ ಅಂಗಡಿ | ಮೆಡಿಕಲ್ ಶಾಪ್ | mix | phrase | native speaker, 2026-12-26 |
+| ಸಕ್ಕರೆ ಕಾಯಿಲೆ | ಶುಗರ್ | mix | phrase | native speaker, 2026-12-26 |
+| ಕರೆ ಸ್ವೀಕರಿಸುತ್ತಿಲ್ಲ | ಕಾಲ್ ರಿಸೀವ್ ಮಾಡ್ತಿಲ್ಲ | mix | phrase | native speaker, 2026-12-26 |
+| ತಪ್ಪು ಸಂಖ್ಯೆಗೆ | ರಾಂಗ್ ನಂಬರ್‌ಗೆ | mix | phrase | native speaker, 2026-12-26 |
