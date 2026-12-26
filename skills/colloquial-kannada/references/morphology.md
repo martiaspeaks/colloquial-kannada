@@ -130,6 +130,7 @@ Stem effects:
 | ಮನೆಯನ್ನು | ಮನೇನ |
 | ಜೊತೆಯಲ್ಲಿ | ಜೊತೆ (lexicon) |
 | ಮನೆಯಿಂದ | ಮನೆಯಿಂದ / ಮನೇಂದ (not auto) |
+| ಮನೆಗೆ / ಗಂಟೆಗೆ / ಅವರಿಗೆ | ಮನೆಗ್ / ಗಂಟೆಗ್ / ಅವ್ರಿಗ್ before another word (ಮನೆಗ್ ಹೋಗ್ತೀನಿ); ಮನೆಗೆ at a pause. Not words whose ಗೆ is not "to" (ಹೇಗೆ, ಬಾಡಿಗೆ, ಮಜ್ಜಿಗೆ) |
 
 Accusative is often dropped entirely for non-human objects: ಪುಸ್ತಕ ತಗೊಂಡ್ ಬಾ (not ಪುಸ್ತಕವನ್ನು ತೆಗೆದುಕೊಂಡು ಬಾ).
 

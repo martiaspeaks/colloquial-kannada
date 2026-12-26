@@ -41,6 +41,7 @@ Most of the bookish feel comes from a small set of forms. Fix these and the text
 | ನನಗೆ / ನಿನಗೆ / ನಿಮಗೆ / ಅವನು / ಅವರು | ನಂಗ್ / ನಿಂಗ್ / ನಿಮಿಗ್ / ಅವ್ನು / ಅವ್ರು | pronouns contract. Datives drop the final ೆ and say ಗ half before the next word (ನಂಗ್ ಗೊತ್ತಿಲ್ಲ, ನಿಮಿಗ್ ಕಾಲ್ ಮಾಡ್ತೀನಿ); keep ನಂಗೆ / ನಿಮಿಗೆ only at sentence end. Not ನಿಮ್ಗೆ |
 | ನನ್ನ ಹೆಸರು / ನಿಮ್ಮ ಆರ್ಡರ್ / ನಮ್ಮ ಬೀದಿ / ನಿನ್ನ ಜೊತೆ | ನನ್ ಹೆಸ್ರು / ನಿಮ್ ಆರ್ಡರ್ / ನಮ್ ಬೀದಿ / ನಿನ್ ಜೊತೆ | possessive shortens before a noun only |
 | ಮನೆಯಲ್ಲಿ / ಬೀದಿಯಲ್ಲಿ / ಬೆಂಗಳೂರಿನಲ್ಲಿ | ಮನೇಲಿ / ಬೀದೀಲಿ / ಬೆಂಗ್ಳೂರಲ್ಲಿ | locative contracts. ಮನೇಲಿ is ಮನೇಲ್ before another word (ಮನೇಲ್ ಇದ್ದಾರೆ) |
+| ಮನೆಗೆ ಹೋಗು / ಅವರಿಗೆ ಹೇಳಿ | ಮನೆಗ್ ಹೋಗು / ಅವ್ರಿಗ್ ಹೇಳಿ | "to" ends in a half ಗ್ before another word, stays ಗೆ at a pause |
 | ಕೆಲಸವನ್ನು / ಅದನ್ನು | ಕೆಲಸಾನ / ಅದನ್ನ | accusative shortens or drops |
 | ಎಂದು / ಏಕೆಂದರೆ / ಆದ್ದರಿಂದ | ಅಂತ / ಯಾಕಂದ್ರೆ / ಅದಕ್ಕೆ | connectives swap |
 | ತಿಳಿದಿಲ್ಲ / ಇಂದು / ಬಹಳ | ಗೊತ್ತಿಲ್ಲ / ಇವತ್ತು / ತುಂಬಾ | everyday words swap |

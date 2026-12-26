@@ -90,6 +90,14 @@ def _r(p, s):
     return (re.compile(p), s)
 
 
+# "to" loses its last vowel before another word: ಮನೆಗೆ ಹೋಗ್ತೀನಿ → ಮನೆಗ್ ಹೋಗ್ತೀನಿ (native speaker, 2026-12-25).
+# Left alone: words whose ಗೆ is not "to" (ಹೇಗೆ, ಹೀಗೆ, ಬಾಡಿಗೆ), and ಗೆ straight after a consonant (ಸ್ಕೂಲ್ಗೆ).
+GE_NOUNS = ("ಹೇಗೆ|ಹೀಗೆ|ಏಗೆ|ಈಗೆ|ಜೊತೆಗೆ|ಒಟ್ಟಿಗೆ|ಅಡಿಗೆ|ಬಾಡಿಗೆ|ಸಾರಿಗೆ|ಹೊಲಿಗೆ|ಹಾಸಿಗೆ|ಬೇಸಿಗೆ|ಹೋಳಿಗೆ|ಓಳಿಗೆ|ಜೀರಿಗೆ|ಮಲ್ಲಿಗೆ|ಸಂಪಿಗೆ|"
+            "ಪೀಳಿಗೆ|ದೀವಳಿಗೆ|ಮಳಿಗೆ|ಗುಳಿಗೆ|ಒಪ್ಪಿಗೆ|ನಡಿಗೆ|ಸಲಿಗೆ|ಏಳಿಗೆ|ದೇಣಿಗೆ|ಮುತ್ತಿಗೆ|ಘಳಿಗೆ|ಗಳಿಗೆ|ನಂಬಿಗೆ|ಹೊಗೆ|ಬಗೆ|ತೆಗೆ|"
+            "ಮಜ್ಜಿಗೆ|ತೆರಿಗೆ|ಕಟ್ಟಿಗೆ|ಸೇವಂತಿಗೆ|ಶಾವಿಗೆ|ಮಾಳಿಗೆ|ಹೇಸಿಗೆ|ಮೈಲಿಗೆ|ಸಂಡಿಗೆ|ಗಡಿಗೆ|ಹೆಚ್ಚಿಗೆ|ಇತ್ತೀಚ[ಿೆ]ಗೆ|"
+            "{K}*ವಣಿಗೆ|{K}*ವರೆಗೆ|{K}*ೊಂದಿಗೆ|{K}*ೊಟ್ಟಿಗೆ")
+HALF_G = _r(f"{SOW}(?!(?:{GE_NOUNS.replace('{K}', K)}){EOW})({K}+[ಿೀೆೇೈೂೊೋ])ಗೆ(?= (?!ಅಂತ{EOW}|ಅಂದ್ರೆ{EOW}){K})", r"\1ಗ್")
+
 # ಇದಾರೆ, ಮಾಡ್ತಿದೀನಿ → ಇದ್ದಾರೆ, ಮಾಡ್ತಿದ್ದೀನಿ, for text already written with a single ದ
 DOUBLE_D = _r(f"([ಇಿ])ದ(?=(?:ೀನಿ|ೀವಿ|ೀಯಾ?|ೀರಿ|ೀರಾ|ಾನೆ|ಾಳೆ|ಾರೆ){EOW})", r"\1ದ್ದ")
 
@@ -183,6 +191,7 @@ MORPH_RULES = [
 
     # --- dative pronouns lose the final -ೆ before another word: ನಿಮಿಗ್ ಕಾಲ್, ನಂಗ್ ಗೊತ್ತಿಲ್ಲ, ನಿಂಗ್ ಹೇಳ್ತೀನಿ
     _r(f"{SOW}(ನಿಮಿ|ನಮಿ|ನಂ|ನಿಂ)ಗೆ(?= {K})", r"\1ಗ್"),
+    HALF_G,
 
     # --- clean-up: collapse doubled consonant before a contracted cluster, ನ್ತ → ಂತ
     _r(f"({C})್\\1್({C})", r"\1್\2"),
@@ -395,6 +404,7 @@ def normalize_text(text: str, to: str) -> str:
                 if r["formal"] != r["spoken"]:
                     rev.append((nfc(r["spoken"]), nfc(r["formal"])))
         text = re.sub(SOW + "(ನಿಮಿ|ನಮಿ|ನಂ|ನಿಂ)ಗ್" + EOW, r"\1ಗೆ", text)
+        text = re.sub(SOW + f"({K}{{2,}}[ಿೆ])ಗ್" + EOW, r"\1ಗೆ", text)
         seen = set(AMBIGUOUS_SPOKEN)
         rev.sort(key=lambda x: -len(x[0]))
         for spoken, formal in rev:
