@@ -70,6 +70,10 @@ def load_lexicon(max_level: str):
         elif kind == "preword":  # only when another Kannada word follows
             # ನಮ್ಮ ಮೆಟ್ರೋ is a proper name, so it keeps the full form
             metro = "|ಮೆಟ್ರೋ" if formal == "ನಮ್ಮ" else ""
+            # ನಿನ್ನ ಕರೀತಾ ಇದ್ದಾರೆ: "you" as the object of the verb, not "your"
+            metro += "|ಕರೀ|ಕರೆಯು" if formal == "ನಿನ್ನ" else ""
+            # ನಾನು ನಾನ್ ವೆಜ್ ತಿನ್ನಲ್ಲ, so the two ನಾನ್ do not run together
+            metro += "|ಮಾಂಸಾಹಾರ|ನಾನ್" if formal == "ನಾನು" else ""
             pat = re.compile(SOW + re.escape(formal) + f"(?= (?!ಅಂತ{EOW}|ಅಂದ್ರೆ{EOW}{metro}){K})")
         else:
             pat = re.compile(SOW + re.escape(formal) + EOW)
@@ -184,6 +188,7 @@ MORPH_RULES = [
     _r(f"(?<={K})({C})ಬೇಕ", r"\1್ಬೇಕ"),
     _r(f"(?<={K})({C})ಬೇಡ", r"\1್ಬೇಡ"),
     _r(f"(?<={K})({C})ಬಹುದು{EOW}", r"\1್ಬೋದು"),
+    _r(f"(?<={K})({C})ಲಿಲ್ಲವೇ{EOW}", r"\1್ಲಿಲ್ವಾ"),   # ನೋಡಲಿಲ್ಲವೇ? → ನೋಡ್ಲಿಲ್ವಾ?
     _r(f"ೋಣವೇ{EOW}", "ೋಣ್ವಾ"),                # ಸಿಗೋಣವೇ? → ಸಿಗೋಣ್ವಾ?, ಹೋಗೋಣವೇ? → ಹೋಗೋಣ್ವಾ?
     # yes/no questions: ತರಬೇಕೇ? → ತರ್ಬೇಕಾ?, ಮಾಡಬಹುದೇ? → ಮಾಡ್ಬೋದಾ? (ಬೇಕೇ ಬೇಕು is emphasis, not a question)
     _r(f"ಬೇಕೇ{EOW}(?! ಬೇಕ)", "ಬೇಕಾ"),
@@ -217,6 +222,7 @@ POLITE_IMPERATIVES = "ಮಾಡಿ|ಹೇಳಿ|ನೋಡಿ|ಕೊಡಿ|ಹೋ
 CASUAL_RULES = [
     # questions end in -ರಾ: ಹೇಗಿದ್ದೀರಿ? → ಹೇಗಿದ್ದೀರಾ?, ಎಷ್ಟಕ್ ಕೊಡ್ತೀರಿ? → ಕೊಡ್ತೀರಾ? (native speaker, 2026-12-26)
     _r(r"(್ತೀ|ೀತೀ|ದ್ದೀ)ರಿ(?= *\?)", r"\1ರಾ"),
+    _r(r"(ದ್ದೀ)ಯ(?= *\?)", r"\1ಯಾ"),               # ಎಲ್ಲಿದ್ದೀಯ? → ಎಲ್ಲಿದ್ದೀಯಾ?
     # A friend vocative (ಗುರು, ಮಗಾ) takes the bare ನೀನು imperative, never the polite -ಇ form:
     # ಫಾಲೋ ಮಾಡಿ ಗುರು → ಫಾಲೋ ಮಾಡ್ ಗುರು, ಬನ್ನಿ ಮಗಾ → ಬಾ ಮಗಾ.
     _r(f"{SOW}({'|'.join(w[:-1] for w in POLITE_IMPERATIVES.split('|'))})ಿ (?=(?:{VOCATIVES}){EOW})", r"\1್ "),
@@ -377,6 +383,11 @@ FORMAL_RULES = [
     _r(f"(?<={K})({C})ಲ್ಲ{EOW}", r"\1ುವುದಿಲ್ಲ"),  # ಬರಲ್ಲ → ಬರುವುದಿಲ್ಲ
     _r(f"ಯ್ತು{EOW}", "ಯಿತು"),
     _r(f"ಯ್ತಾ{EOW}", "ಯಿತೇ"),
+    # ಮರೀಬೇಡ → ಮರೆಯಬೇಡ, ಕುಡೀಬೇಕು → ಕುಡಿಯಬೇಕು
+    _r(f"{SOW}(ಮರ|ಕರ|ಹೊಡ|ಬರ|ತೊಳ|ನಡ|ಪಡ|ಸೆಳ)ೀ(?=ಬೇಕ|ಬೇಡ|ಬಾರ್|ಬೋದು)", r"\1ೆಯ"),
+    _r(f"(?<={K})ೀ(?=ಬೇಕ|ಬೇಡ|ಬಾರ್ದು|ಬೋದು)", "ಿಯ"),
+    _r(f"ಯಬಾರ್ದು{EOW}", "ಯಬಾರದು"),
+    _r(f"ಯಬೋದು{EOW}", "ಯಬಹುದು"),
     _r("್ಬೇಕ", "ಬೇಕ"),
     _r("್ಬೇಡ", "ಬೇಡ"),
     _r(f"್ಬೋದು{EOW}", "ಬಹುದು"),
@@ -387,7 +398,8 @@ FORMAL_RULES = [
 
 # spoken words that are ordinary words too; never reverse-map them
 AMBIGUOUS_SPOKEN = {"ಅದಕ್ಕೆ", "ಹೇಳಿ", "ಜೊತೆ", "ಜೊತೆಗೆ", "ಆಮೇಲೆ", "ತುಂಬಾ", "ಎಲ್ಲಾ", "ಬೇಗ",
-                    "ಆಗಲ್ಲ", "ಆಗುತ್ತೆ", "ಮತ್ತೆ", "ಏನ್", "ನನ್ನ", "ನಿನ್ನ", "ಖಂಡಿತ", "ನಿನ್ನೆ", "ದಿನದಲ್ಲಿ", "ದಿನ ಆಯ್ತು"}
+                    "ಆಗಲ್ಲ", "ಆಗುತ್ತೆ", "ಮತ್ತೆ", "ಏನ್", "ನನ್ನ", "ನಿನ್ನ", "ಖಂಡಿತ", "ನಿನ್ನೆ", "ದಿನದಲ್ಲಿ", "ದಿನ ಆಯ್ತು",
+                    "ವರ್ಷದಿಂದ"}
 
 
 def load_variants():
@@ -418,6 +430,8 @@ def normalize_text(text: str, to: str) -> str:
                     continue
                 if r["spoken"] == "ಅವ್ರ್":
                     continue  # "his/their" or "they": cannot tell
+                if r["formal"].endswith("ನ್ನು") and not re.search("(ನ್ನ|[ಾೇ]ನ)$", r["spoken"]):
+                    continue  # ಬಿಲ್ is not always the object: never add -ಅನ್ನು back
                 if r["formal"] != r["spoken"]:
                     rev.append((nfc(r["spoken"]), nfc(r["formal"])))
         text = re.sub(SOW + "(ನಿಮಿ|ನಮಿ|ನಂ|ನಿಂ)ಗ್" + EOW, r"\1ಗೆ", text)

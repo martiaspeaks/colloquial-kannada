@@ -127,7 +127,7 @@ Word and phrase swaps. `level`: neutral (always), casual (friends), mix (English
 | ವಿಧಾನ ಸೌಧ | ವಿಧಾನ್ ಸೌಧ | neutral | prefix | place name, said clipped (native speaker, 2026-12-13) |
 | ಮೀಟರ್ ಇಲ್ಲ | ಮೀಟ್ರಿಲ್ಲ | casual | phrase | the one approved exception: English words do not fuse with ಇಲ್ಲ (ನಂಬರ್ ಇಲ್ಲ, ಡ್ರೈವರ್ ಇಲ್ಲ stay apart) (native speaker, 2026-12-13) |
 | ಬೆಂಗಳೂರ | ಬೆಂಗ್ಳೂರ | neutral | prefix | city name, said clipped: ನಮ್ ಬೆಂಗ್ಳೂರಲ್ಲೇ, not ಬೆಂಗಳೂರಲ್ಲೇ (native speaker, 2026-12-14) |
-| ಸೀಮೆ ಎಣ್ಣೆ | ಸೀಮೆಣ್ಣೆ | neutral | word | kerosene; one fused word, as in ಸೀಮೆಣ್ಣೆ ದೀಪ (Kushal 2026-12-15) |
+| ಸೀಮೆ ಎಣ್ಣೆ | ಸೀಮೆಣ್ಣೆ | neutral | word | kerosene; one fused word, as in ಸೀಮೆಣ್ಣೆ ದೀಪ (native speaker, 2026-12-15) |
 | ಯಾರದೇ | ಯಾರ್ದೇ | neutral | word | "yaarde", never yaarade (native correction 2026-12-15) |
 | ಯಾರದು | ಯಾರ್ದು | neutral | word |  |
 | ಆತನು | ಆತ | neutral | word | A Manual of Modern Kannada, ch. 28, p. 281 |
@@ -325,3 +325,26 @@ Word and phrase swaps. `level`: neutral (always), casual (friends), mix (English
 | ಅವರಿಬ್ಬರೂ | ಅವ್ರಿಬ್ರೂ | casual | word | native speaker, 2026-12-26 |
 | ಹುಟ್ಟುಹಬ್ಬಕ್ಕೆ | ಬರ್ತ್‌ಡೇಗ್ | mix | preword | native speaker, 2026-12-26 |
 | ಪಂದ್ಯ | ಮ್ಯಾಚ್ | mix | word | native speaker, 2026-12-26 |
+| ಹಾಡುಗಳು | ಹಾಡ್ಗಳ್ | casual | preword | native speaker, 2026-12-26 |
+| ಹಾಡುಗಳು | ಹಾಡ್ಗಳು | casual | word | the full form at a pause |
+| ಬೀದಿಯಲ್ಲಿ ಇದೆ | ಬೀದೀಲಿದೆ | casual | phrase | native speaker, 2026-12-26 |
+| ವರ್ಷಗಳಿಂದ | ವರ್ಷದಿಂದ | casual | word | native speaker, 2026-12-26 |
+| ಕಸವನ್ನು | ಕಸ | casual | word | native speaker, 2026-12-26 |
+| ಸಾಂಬಾರಿಗೆ | ಸಾಂಬಾರ್ಗೆ | casual | word | native speaker, 2026-12-26 |
+| ಖಾರವಾಗಿದೆ | ಖಾರ ಆಗಿದೆ | casual | word | native speaker, 2026-12-26 |
+| ಬಟ್ಟೆಗಳನ್ನು | ಬಟ್ಟೆ | casual | word | native speaker, 2026-12-26 |
+| ಕೆಲಸವನ್ನು | ಕೆಲ್ಸ | casual | word | native speaker, 2026-12-26 |
+| ಗಾಡಿಯನ್ನು | ಗಾಡಿ | casual | word | native speaker, 2026-12-26 |
+| ಪಲ್ಯವನ್ನು | ಪಲ್ಯ | casual | word | native speaker, 2026-12-26 |
+| ಬಿಲ್ಲನ್ನು | ಬಿಲ್ | casual | word | native speaker, 2026-12-26 |
+| ಸಾರು ಇದೆ | ಸಾರಿದೆ | casual | phrase | native speaker, 2026-12-26 |
+| ಎಲ್ಲಿ ಇಟ್ಟಿದ್ದೀಯ | ಎಲ್ಲಿಟ್ಟಿದ್ದೀಯಾ | casual | phrase | native speaker, 2026-12-26 |
+| ಸಣ್ಣಗಾಗಿದ್ದೀಯ | ಸಣ್ಣ ಆಗಿದ್ದೀಯಾ | casual | word | native speaker, 2026-12-26 |
+| ಮನೆಯ ಕೀಲಿ ಕೈ | ಮನೆ ಕೀ | mix | phrase | native speaker, 2026-12-26 |
+| ಕೋಣೆಯನ್ನು | ರೂಮ್ | mix | word | native speaker, 2026-12-26 |
+| ಸ್ವಚ್ಛ ಮಾಡ | ಕ್ಲೀನ್ ಮಾಡ | mix | prefix | native speaker, 2026-12-26 |
+| ಮೇಣದ ಬತ್ತಿ | ಕ್ಯಾಂಡಲ್ | mix | phrase | native speaker, 2026-12-26 |
+| ದೂರದರ್ಶನದ ಶಬ್ದವನ್ನು | ಟಿವಿ ಸೌಂಡ್ | mix | phrase | native speaker, 2026-12-26 |
+| ತಡವಾಗುತ್ತಿದೆ | ಲೇಟಾಗ್ತಿದೆ | mix | word | native speaker, 2026-12-26 |
+| ಮಾಂಸಾಹಾರ | ನಾನ್ ವೆಜ್ | mix | word | native speaker, 2026-12-26 |
+| ರೈಲು | ಟ್ರೈನ್ | mix | word | native speaker, 2026-12-26 |
